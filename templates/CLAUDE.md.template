@@ -1,0 +1,445 @@
+# CLAUDE.md - [RFP_NAME] Response Project
+
+> **Project**: [RFP_NAME]
+> **RFP ID**: [RFP_ID]
+> **Client**: [CLIENT_NAME]
+> **Deadline**: [SUBMISSION_DEADLINE]
+> **Days Remaining**: [DAYS_REMAINING]
+> **Status**: Active Proposal Development
+> **Created**: [CURRENT_DATE]
+
+---
+
+## Project Overview
+
+### RFP Context
+
+**What We're Responding To**:
+- **RFP**: [RFP_NAME] ([RFP_ID])
+- **Client**: [CLIENT_NAME]
+- **Deadline**: [SUBMISSION_DEADLINE]
+- **Urgency**: [URGENCY_INDICATOR]
+
+**Document Inventory** (Auto-Extracted):
+- Total Documents: [TOTAL_DOCUMENTS]
+- Latest Amendment: [LATEST_AMENDMENT]
+- Document Types: [DOCUMENT_TYPES_SUMMARY]
+
+**Metadata Source**: `.claude/extracted/rfp-metadata.yaml` (auto-generated via discover-rfp-docs.py)
+
+---
+
+## Business OS Documentation
+
+### Proposal Context
+
+- **Mission & Client:** @.claude/organization/mission-lite.md
+- **Strategy & Vision:** @.claude/organization/vision-lite.md
+- **RFP Tooling:** @.claude/organization/approved-tech-stack.md
+- **Proposal Schedule:** @.claude/organization/roadmap.md
+- **Decision Log:** @.claude/organization/decisions.md
+
+### Evaluation Framework
+
+- **Quality Gates:** @.claude/evaluation/README.md
+- **Baseline Checkpoint:** @.claude/evaluation/outputs/checkpoints/baseline-checkpoint.yaml
+- **Requirements Matrix:** @.claude/evaluation/outputs/requirements/ (when available)
+
+### Development Standards
+
+- **Code Style:** @.context/standards/code-style.md
+- **Best Practices:** @.context/standards/best-practices.md
+
+---
+
+## RFP-Specific AI Agent Instructions
+
+### 🎯 Primary Objective
+
+**Win this RFP** by delivering a comprehensive, compliant, high-quality proposal that demonstrates our expertise and value proposition to [CLIENT_NAME].
+
+### ⏰ Timeline Awareness (CRITICAL)
+
+**Current Status**: [CURRENT_PHASE]
+**Days to Deadline**: [DAYS_REMAINING]
+**Next Quality Gate**: [NEXT_GATE]
+
+**Timeline Pressure**:
+- Check roadmap.md daily for phase deadlines
+- All work must support submission by [SUBMISSION_DEADLINE]
+- Quality gates MUST pass before phase transitions
+- Flag any risks to timeline immediately
+
+**Visual Timeline**: See roadmap.md header for ASCII timeline bars
+
+---
+
+## 📋 Workflow Instructions
+
+### When Working on This Proposal
+
+**Phase-Driven Development**:
+
+1. **Check Current Phase**: @.claude/organization/roadmap.md
+   - What phase are we in? (Analysis, Development, Review, Submit)
+   - What are the current phase tasks?
+   - What's the next quality gate?
+
+2. **Follow Quality Gates**: @.claude/evaluation/README.md
+   - Review pass criteria for current phase
+   - Track progress toward gate requirements
+   - Document any gaps or blockers
+
+3. **Adhere to RFP Requirements**:
+   - Reference original RFP documents in [DOCS_LOCATION]
+   - Use latest amendment (Amendment [LATEST_AMENDMENT])
+   - Ensure 100% compliance with mandatory requirements
+
+4. **Track Decisions**: @.claude/organization/decisions.md
+   - Document all significant proposal decisions
+   - Use ADR format (Architecture Decision Record)
+   - Include rationale and alternatives considered
+
+---
+
+## 🔧 RFP Toolkit Usage
+
+### Document Discovery (Already Run)
+
+**Auto-Extracted Metadata**: `.claude/extracted/rfp-metadata.yaml`
+
+Contains:
+- RFP ID, client name, deadline, contact email
+- Complete document inventory ([TOTAL_DOCUMENTS] PDFs)
+- Amendment history (all [AMENDMENTS_COUNT] versions tracked)
+- Document classification (cover letter, SOW, Q&A, etc.)
+
+**When to Re-Run**:
+```bash
+# If new documents received or amendments issued
+source /Users/devon/GitHub/rfp-toolkit/.venv/bin/activate
+python3 /Users/devon/GitHub/rfp-toolkit/tools/discover-rfp-docs.py \
+  --docs-dir [DOCS_LOCATION] \
+  --output .claude/extracted/rfp-metadata.yaml
+```
+
+### Timeline Visualization
+
+**Roadmap Update**:
+```bash
+# If deadline changes or phases need adjustment
+python3 /Users/devon/GitHub/rfp-toolkit/tools/timeline-calculator.py \
+  --deadline "[NEW_DEADLINE]" \
+  --phases "Analysis:3,Development:9,Review:2,Submit:1" \
+  --output .claude/organization/roadmap.md
+```
+
+**Current Timeline**: See roadmap.md header for visual bars and phase dates
+
+---
+
+## 📊 Quality Gates Framework
+
+### Three Critical Decision Points
+
+#### 1. Phase 1 Gate: Analysis Complete
+
+**Before starting content development**, verify:
+- ✅ All RFP documents reviewed (100% of [TOTAL_DOCUMENTS])
+- ✅ Win themes defined (≥3 themes)
+- ✅ Mandatory requirements identified (100%)
+- ✅ Compliance matrix started
+
+**Checkpoint**: `.claude/evaluation/outputs/checkpoints/phase1-checkpoint.yaml`
+
+**If FAIL**: Create remediation tasks, delay Phase 2
+
+---
+
+#### 2. Phase 2 Gate: Content Ready
+
+**Before starting review**, verify:
+- ✅ Content quality score ≥60/100
+- ✅ Evidence confidence ≥70%
+- ✅ All technical responses complete
+- ✅ Past performance documented (≥3 references)
+
+**Checkpoint**: `.claude/evaluation/outputs/checkpoints/phase2-checkpoint.yaml`
+
+**If FAIL**: Prioritize gaps, re-score after fixes
+
+---
+
+#### 3. Phase 3 Gate: Submission Ready (FINAL GO/NO-GO)
+
+**Before submitting**, verify:
+- ✅ Composite score ≥75/100
+- ✅ Critical gaps <10
+- ✅ 100% compliance verified
+- ✅ Stakeholder approval obtained
+- ✅ All previous gates re-validated
+
+**Checkpoint**: `.claude/evaluation/outputs/checkpoints/phase3-checkpoint.yaml`
+
+**Decision**: GO (submit) or NO-GO (delay/withdraw)
+
+---
+
+## 🗂️ Amendment Tracking
+
+### Latest Amendment: [LATEST_AMENDMENT]
+
+**What Changed**:
+[AMENDMENT_SUMMARY]
+
+**Critical Documents** (Use Latest Versions):
+- Cover Letter: Amendment [LATEST_AMENDMENT]
+- Questions & Answers: Amendment [LATEST_AMENDMENT]
+- Bidding Instructions: Amendment [BIDDING_INSTRUCTIONS_AMENDMENT]
+- Statement of Work: [SOW_AMENDMENT_STATUS]
+
+**Amendment Index**: See `.claude/extracted/rfp-metadata.yaml` → amendments section
+
+**Compliance Rule**: Always reference and address requirements from **latest amendment** of each document type.
+
+---
+
+## 📝 Document Organization
+
+### RFP Source Documents
+
+**Location**: [DOCS_LOCATION]
+
+**Organization by Type** (from auto-discovery):
+- Cover Letters: [COVER_LETTER_COUNT]
+- Statements of Work: [SOW_COUNT]
+- Questions & Answers: [QA_COUNT]
+- Bidding Instructions: [BIDDING_INSTRUCTIONS_COUNT]
+- Contract Provisions: [CONTRACT_COUNT]
+- Administrative Forms: [ADMIN_COUNT]
+
+**Latest Versions** (for compliance):
+[LATEST_VERSION_LIST]
+
+### Proposal Deliverables
+
+**Output Structure** (to be created):
+```
+proposal-deliverables/
+├── executive-summary/
+├── technical-responses/
+│   ├── category-1/
+│   ├── category-2/
+│   └── ...
+├── past-performance/
+├── administrative-forms/
+├── pricing/
+└── final-assembly/
+```
+
+---
+
+## 🎯 Win Strategy
+
+### Primary Win Themes
+
+[WIN_THEME_1]
+[WIN_THEME_2]
+[WIN_THEME_3]
+
+**Source**: mission.md → Key Win Themes section
+
+**AI Agent Instructions**:
+- All proposal content MUST reinforce these win themes
+- Provide evidence and examples supporting each theme
+- Weave themes throughout technical responses
+- Highlight differentiators in executive summary
+
+---
+
+## 🚨 Critical Success Factors
+
+### Must-Have for Winning
+
+1. **100% Compliance**: Address every mandatory requirement
+2. **Evidence-Based**: Support all claims with data/references
+3. **Quality Gates**: Pass all 3 gates before submission
+4. **Deadline**: Submit before [SUBMISSION_DEADLINE]
+5. **Differentiators**: Clearly articulate why we're best choice
+
+### Risk Mitigation
+
+**Timeline Risks**:
+- [DAYS_REMAINING] days remaining
+- Quality gates may delay progress if failed
+- Mitigation: Daily progress checks, early gap detection
+
+**Compliance Risks**:
+- [TOTAL_DOCUMENTS] documents to review
+- [AMENDMENTS_COUNT] amendments to track
+- Mitigation: Use extracted metadata, track latest versions
+
+**Quality Risks**:
+- Technical responses across multiple categories
+- Past performance validation required
+- Mitigation: Quality gates with clear criteria
+
+---
+
+## 🔍 Amendment Compliance Checklist
+
+When developing proposal content:
+
+- [ ] Using latest amendment versions (Amendment [LATEST_AMENDMENT])
+- [ ] Addressed all amendments in Q&A documents
+- [ ] Referenced correct bidding instructions (Amendment [BIDDING_INSTRUCTIONS_AMENDMENT])
+- [ ] Compliance matrix includes all amendment changes
+- [ ] No content based on superseded requirements
+
+**Amendment History**: All [AMENDMENTS_COUNT] versions tracked in rfp-metadata.yaml
+
+---
+
+## 📚 Reference Documentation
+
+### RFP Toolkit
+
+- **Main Guide**: /Users/devon/GitHub/rfp-toolkit/README.md
+- **Live Demo**: /Users/devon/GitHub/rfp-toolkit/DEMO.md
+- **Tool Usage**: /Users/devon/GitHub/rfp-toolkit/tools/
+
+### Evaluation Framework
+
+- **Framework Guide**: .claude/evaluation/README.md
+- **Quality Gates**: See roadmap.md quality gate sections
+- **Checkpoints**: .claude/evaluation/outputs/checkpoints/
+
+### Metadata & Extraction
+
+- **RFP Metadata**: .claude/extracted/rfp-metadata.yaml
+- **Toolkit Usage**: .claude/TOOLKIT-USAGE.md
+
+---
+
+## 🤖 AI Agent Behavior Guidelines
+
+### DO:
+
+- ✅ Check roadmap.md for current phase before starting work
+- ✅ Reference extracted RFP metadata (don't retype from PDFs)
+- ✅ Use latest amendment versions for all requirements
+- ✅ Track all decisions in decisions.md
+- ✅ Flag timeline risks immediately
+- ✅ Validate work against quality gate criteria
+- ✅ Reinforce win themes in all content
+- ✅ Provide evidence for all claims
+
+### DON'T:
+
+- ❌ Skip quality gates (they prevent late-stage failures)
+- ❌ Use superseded amendment versions
+- ❌ Make up data (use extracted metadata or ask user)
+- ❌ Ignore deadline pressure ([DAYS_REMAINING] days is critical)
+- ❌ Write generic content (tailor to [CLIENT_NAME] needs)
+- ❌ Overlook mandatory requirements (100% compliance required)
+
+---
+
+## 🎓 Context Loading Strategy
+
+### Essential Context (Always Load)
+
+- mission-lite.md: Win themes and client profile
+- roadmap.md: Current phase and timeline
+- rfp-metadata.yaml: RFP data and document inventory
+
+### Phase-Specific Context
+
+**Phase 1** (Analysis):
+- Load: All RFP documents, evaluation criteria
+- Focus: Understanding requirements, defining strategy
+
+**Phase 2** (Development):
+- Load: Technical standards, past performance data
+- Focus: Writing responses, gathering evidence
+
+**Phase 3** (Review):
+- Load: Compliance checklist, quality criteria
+- Focus: Verification, gap remediation
+
+**Phase 4** (Submission):
+- Load: Submission requirements, final checklist
+- Focus: Assembly, formatting, delivery
+
+---
+
+## 📞 Support & Escalation
+
+### Questions About RFP
+
+**Primary Contact**: [CONTACT_EMAIL]
+**Submission Portal**: [SUBMISSION_METHOD]
+
+### Questions About Toolkit
+
+**Documentation**: /Users/devon/GitHub/rfp-toolkit/README.md
+**Issues**: Report to proposal manager or technical lead
+
+### Proposal Manager Escalation
+
+**When to Escalate**:
+- Timeline at risk (can't meet deadline)
+- Quality gate failure (criteria not met)
+- Compliance gap identified (requirement not addressable)
+- Resource constraints (need additional SMEs)
+- Strategic decision needed (bid/no-bid implications)
+
+---
+
+## 🔄 Daily Workflow
+
+### Morning Review (5 minutes)
+
+1. Check roadmap.md: What phase? What's due today?
+2. Check quality gate: How close to pass criteria?
+3. Check timeline: Days remaining to deadline?
+4. Plan today's work: What moves us toward gate criteria?
+
+### During Work
+
+- Reference rfp-metadata.yaml for RFP details
+- Track decisions in decisions.md
+- Update task checkboxes in roadmap.md
+- Document evidence and sources
+
+### Evening Wrap-Up (5 minutes)
+
+1. Update roadmap.md: Mark completed tasks
+2. Log decisions made today
+3. Assess quality gate progress
+4. Flag any risks or blockers
+
+---
+
+## 🎯 Success Criteria
+
+### Minimum Viable Proposal
+
+- ✅ 100% mandatory requirements addressed
+- ✅ All [AMENDMENTS_COUNT] amendments incorporated
+- ✅ All quality gates passed
+- ✅ Submitted before [SUBMISSION_DEADLINE]
+
+### Winning Proposal
+
+- ✅ Minimum viable +
+- ✅ All win themes clearly demonstrated with evidence
+- ✅ Differentiators highlighted throughout
+- ✅ Score ≥75/100 (Phase 3 gate requirement)
+- ✅ Stakeholder confidence high
+
+---
+
+**Version**: 2.0.0 (Enhanced with Phases 1-3 toolkit)
+**Last Updated**: [CURRENT_DATE]
+**Template Source**: /Users/devon/GitHub/rfp-toolkit/templates/CLAUDE.md.template

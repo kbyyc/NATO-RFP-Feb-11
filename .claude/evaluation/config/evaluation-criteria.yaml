@@ -1,0 +1,79 @@
+# RFP Evaluation Criteria Template
+# Customize this file for each new RFP.
+
+rfp_metadata:
+  rfp_number: "RFP-YYYY-XX"
+  client: "Client Name"
+  project: "Project Title"
+  our_role: "Prime Contractor / Subcontractor"
+  submission_deadline: "YYYY-MM-DDTHH:MM:SS"
+  total_points: 100
+
+evaluation_categories:
+  company_profile:
+    weight: 20
+    points: 20
+    description: "Company Profile and Experience"
+    subcriteria:
+      - relevant_corporate_experience
+      - team_qualifications
+      - references
+
+  understanding_scope:
+    weight: 15
+    points: 15
+    description: "Understanding of Requirements"
+    subcriteria:
+      - clarity_of_objectives
+      - identification_of_challenges
+
+  methodology:
+    weight: 35
+    points: 35
+    description: "Proposed Methodology and Approach (HIGHEST WEIGHT)"
+    subcriteria:
+      - technical_approach
+      - project_management
+      - quality_assurance
+      - innovation
+
+  schedule:
+    weight: 10
+    points: 10
+    description: "Project Schedule"
+    subcriteria:
+      - detailed_timeline
+      - resource_availability
+      - ability_to_meet_deadlines
+
+  pricing:
+    weight: 20
+    points: 20
+    description: "Financial Proposal"
+    formula: "Standard Formula"
+    components:
+      - total_fixed_price
+      - hourly_rates
+
+mandatory_requirements:
+  submission_form:
+    description: "Signed Submission Form"
+    requirement: "Must be included"
+
+  insurance:
+    description: "Proof of Insurability"
+    requirement: "CGL $5M, Auto $2M, WCB"
+
+  security_clearance:
+    description: "Personnel Clearance"
+    requirement: "Reliability Status or higher"
+
+key_deliverables:
+  primary:
+    description: "Main Project Outcome"
+    components:
+      - "Report 1"
+      - "System Implementation"
+      - "Training"
+
+target_completion_date: "YYYY-MM-DD"

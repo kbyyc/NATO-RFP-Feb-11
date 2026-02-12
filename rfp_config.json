@@ -1,0 +1,45 @@
+{
+  "target": {
+    "name": "New City RFP",
+    "base_url": "https://new-city.civicweb.net",
+    "scraping": {
+      "start_url": "/filepro/documents/",
+      "selectors": [
+        "a[href*='.pdf']",
+        "a[href*='.doc']",
+        "a[href*='.docx']",
+        "a[href*='/document/']",
+        "a[href*='filepro']"
+      ]
+    }
+  },
+  "analysis": {
+    "high_priority_keywords": [
+      "scada",
+      "plc",
+      "cybersecurity",
+      "water treatment",
+      "wastewater"
+    ],
+    "medium_priority_keywords": [
+      "infrastructure",
+      "automation",
+      "capital budget",
+      "asset management"
+    ],
+    "relevance_threshold": 3
+  },
+  "packaging": {
+    "output_name": "Lead_Proponent_Package",
+    "documents": [
+      {
+        "src": "01-integration-guide.md",
+        "dest": "01-INTEGRATION-GUIDE"
+      },
+      {
+        "src": "02-methodology.md",
+        "dest": "02-CYBERSECURITY-METHODOLOGY"
+      }
+    ]
+  }
+}

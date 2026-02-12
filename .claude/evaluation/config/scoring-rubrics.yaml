@@ -1,0 +1,223 @@
+# Scoring Rubrics for Camrose SCADA Cybersecurity Proposal
+
+scoring_scale:
+  exceeds:
+    range: [90, 100]
+    percentage: "90-100%"
+    description: "Exceptional - significantly exceeds requirements with innovative approaches"
+    indicators:
+      - "Demonstrates expertise beyond RFP requirements"
+      - "Provides innovative solutions or value-adds"
+      - "Strong, verifiable evidence for all claims"
+      - "Superior regulatory/competitive positioning"
+
+  meets_fully:
+    range: [80, 89]
+    percentage: "80-89%"
+    description: "Fully meets - comprehensive coverage with strong evidence"
+    indicators:
+      - "Addresses all RFP requirements completely"
+      - "Provides solid evidence and examples"
+      - "Professional quality throughout"
+      - "Competitive positioning clear"
+
+  meets_adequately:
+    range: [70, 79]
+    percentage: "70-79%"
+    description: "Adequately meets - satisfactory coverage with adequate evidence"
+    indicators:
+      - "Covers RFP requirements sufficiently"
+      - "Adequate evidence provided"
+      - "Acceptable professional quality"
+      - "Meets competitive baseline"
+
+  developing:
+    range: [50, 69]
+    percentage: "50-69%"
+    description: "Developing - partial coverage, needs strengthening"
+    indicators:
+      - "Some requirements addressed, others incomplete"
+      - "Limited or weak evidence"
+      - "Quality inconsistent"
+      - "Competitive gaps identified"
+
+  gap:
+    range: [0, 49]
+    percentage: "0-49%"
+    description: "Gap - insufficient coverage or missing critical elements"
+    indicators:
+      - "Major requirements not addressed"
+      - "Little or no supporting evidence"
+      - "Quality concerns"
+      - "Significant competitive disadvantages"
+
+evidence_quality:
+  strong:
+    confidence: 0.9
+    description: "Multiple sources, independently verified, current, specific to claim"
+    examples:
+      - "Certifications with expiry dates"
+      - "Specific project examples with measurable outcomes"
+      - "Multiple reference sources confirming capability"
+      - "Current (within 2 years) and relevant evidence"
+
+  adequate:
+    confidence: 0.7
+    description: "Single credible source, relevant to claim, reasonably current"
+    examples:
+      - "Team member credential without independent verification"
+      - "General industry experience applicable to requirement"
+      - "Reasonable inference from documented capability"
+      - "Evidence 2-5 years old but still relevant"
+
+  weak:
+    confidence: 0.5
+    description: "Unverified claim, generic evidence, or outdated information"
+    examples:
+      - "Generic capability claim without specifics"
+      - "Dated evidence (>5 years old)"
+      - "Tangential relevance to requirement"
+      - "Unclear or ambiguous supporting information"
+
+  missing:
+    confidence: 0.0
+    description: "No supporting evidence provided for claim"
+    examples:
+      - "Claim made without any documentation"
+      - "Reference to capability without proof"
+      - "Missing certifications or credentials"
+      - "Unsupported statements of experience"
+
+competitive_positioning:
+  differentiator:
+    advantage: "high"
+    score_impact: "+10 to +20 points"
+    description: "Unique capability competitors unlikely to possess"
+    examples:
+      - "Bill C-8 federal compliance roadmap (most won't mention)"
+      - "Alberta AGLC provincial regulatory board experience"
+      - "October 2024 Cyber Security Readiness Goals integration"
+      - "Continuous Threat Exposure Management innovation"
+
+  strength:
+    advantage: "medium"
+    score_impact: "+5 to +10 points"
+    description: "Strong capability that's competitive but not unique"
+    examples:
+      - "CISSP certification (common but valuable)"
+      - "Large-scale budget management ($60M+)"
+      - "ISA/IEC 62443 framework knowledge"
+      - "Multi-site security architecture experience"
+
+  competitive:
+    advantage: "neutral"
+    score_impact: "0 points"
+    description: "Meets expectations, comparable to competitors"
+    examples:
+      - "Basic cybersecurity assessment methodology"
+      - "Standard network segmentation approach"
+      - "Typical reference project format"
+      - "Expected professional credentials"
+
+  developing:
+    advantage: "low"
+    score_impact: "-5 to -10 points"
+    description: "Weaker than competitors, needs improvement"
+    examples:
+      - "Limited water/wastewater specific experience"
+      - "No ISA/IEC 62443 certification (GICSP)"
+      - "Fewer municipal project references"
+      - "Generic methodology without innovation"
+
+  gap:
+    advantage: "negative"
+    score_impact: "-10 to -20 points"
+    description: "Missing capability that competitors likely have"
+    examples:
+      - "No water treatment SCADA projects"
+      - "Missing required certifications"
+      - "No municipal government experience"
+      - "Lack of Alberta-specific knowledge"
+
+language_alignment_scoring:
+  excellent:
+    score: 5
+    description: "Uses City's exact terminology and policy language"
+    examples:
+      - "Quotes Asset Management Policy verbatim"
+      - "References 'logical, methodical, informed decision-making'"
+      - "Uses City's governance framework terms"
+
+  good:
+    score: 4
+    description: "Aligns with City's language and context"
+    examples:
+      - "References City policies appropriately"
+      - "Municipal governance terminology"
+      - "Professional public sector language"
+
+  adequate:
+    score: 3
+    description: "Professional language appropriate for municipal RFP"
+    examples:
+      - "Standard technical terminology"
+      - "Clear and professional writing"
+      - "Appropriate formality level"
+
+  poor:
+    score: 2
+    description: "Generic or misaligned language"
+    examples:
+      - "Corporate jargon not suited to municipal context"
+      - "Missing local context"
+      - "Overly technical without explanation"
+
+  failing:
+    score: 1
+    description: "Inappropriate language or tone"
+    examples:
+      - "Sales-heavy language"
+      - "Inconsistent terminology"
+      - "Unprofessional tone"
+
+coherency_scoring:
+  excellent:
+    score: 5
+    description: "Perfect alignment across all sections, no contradictions"
+    checks:
+      - "Consistent terminology throughout"
+      - "Cross-references accurate"
+      - "Timeline alignment across sections"
+      - "Budget consistency"
+
+  good:
+    score: 4
+    description: "Good alignment with minor inconsistencies"
+    checks:
+      - "Mostly consistent terminology"
+      - "Cross-references mostly accurate"
+      - "Timeline generally aligned"
+
+  adequate:
+    score: 3
+    description: "Acceptable alignment, some inconsistencies noted"
+    checks:
+      - "Some terminology variations"
+      - "Minor cross-reference errors"
+      - "Timeline discrepancies explainable"
+
+  poor:
+    score: 2
+    description: "Noticeable inconsistencies affecting credibility"
+    checks:
+      - "Conflicting statements"
+      - "Broken cross-references"
+      - "Timeline contradictions"
+
+  failing:
+    score: 1
+    description: "Significant contradictions undermining proposal"
+    checks:
+      - "Major conflicting claims"
+      - "Incompatible timelines or budgets"
+      - "Credibility concerns"
