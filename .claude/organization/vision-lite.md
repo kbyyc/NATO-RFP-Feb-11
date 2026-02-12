@@ -1,38 +1,9 @@
----
-document_type: "document"
-authority_level: "operational"
-version: "1.0.0"
-last_updated: "2026-01-05"
-created_by: "backfill-script"
-status: "active"
-title: "Project Vision (Lite)"
-keywords: ["vision-lite"]
-tags: []
-category: "reference"
-audience: ["developer"]
-related_docs: []
-dependencies: []
-implements: []
-supersedes: []
-review_schedule: "annually"
-owner: ""
-deprecation_date: null
-stability: "stable"
-project: ""
-component: ""
-layer: ""
----
-# Project Vision (Lite)
+# Vision (Lite)
 
-> Context-optimized project vision
-> Project: API Documentation and Tooling Platform
-> Word count: 38 words
+**Vision**: Become NCIA's trusted cybersecurity partner within the Cyber Security Dynamic Marketplace, delivering sustained value through responsive Task Order execution and deep NATO integration.
 
-Transform how development teams approach API development by providing a unified, production-ready platform that makes API documentation, testing, and contract management as seamless and reliable as modern CI/CD pipelines.
+**Goal**: Submit a winning, fully compliant proposal by 26 February 2026, 12:00 CET.
 
-## Strategic Focus
-**Deploy production-ready API tooling platform on Docker Swarm infrastructure with 99.9% uptime, standardizing API development workflows across all teams.**
+**Success**: Selection as a prequalified CSDM Lot 1 contractor across multiple cybersecurity categories.
 
----
-
-*For complete project vision: @.context/organization/vision.md*
+*For complete project vision: @.claude/organization/vision.md*

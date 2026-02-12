@@ -1,0 +1,4561 @@
+================================================================================
+PAGE 1 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 1 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+ 
+ 
+ 
+ 
+ 
+[CO-424296-CSDM] 
+CYBER SECURITY DYNAMIC MARKETPLACE-                                    
+LOT 1 CYBER SECURITY CAPABILITY DELIVERY 
+ 
+STATEMENT OF WORK 
+ 
+ 
+ 
+ 
+
+================================================================================
+PAGE 2 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 2 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+ 
+Table of Amendments 
+Version 
+Date 
+Description 
+1.0 
+12.12.2025 
+Final Version 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+================================================================================
+PAGE 3 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 3 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Contents 
+1. 
+Introduction – Scope of Work ............................................................................................... 7 
+1.1. 
+Conventions and References .................................................................................................................. 7 
+1.1.1. Document Structure ................................................................................................................................. 7 
+1.1.2. Definitions and Conventions .................................................................................................................... 7 
+1.1.3. References ............................................................................................................................................... 8 
+1.2. 
+Background .............................................................................................................................................. 8 
+1.3. 
+Problem Statement .................................................................................................................................. 9 
+1.4. 
+Expected Outcomes................................................................................................................................. 9 
+1.5. 
+Scope Overview ....................................................................................................................................... 9 
+1.6. 
+Schedule of Supplies and Services (SSS) ............................................................................................ 10 
+1.7. 
+Performance Measurement Approach ................................................................................................... 10 
+2. 
+Implementation and Delivery Requirements...................................................................... 11 
+2.1. 
+Task Orders (TO) ................................................................................................................................... 11 
+2.2. 
+Categories .............................................................................................................................................. 11 
+2.3. 
+Work Execution Approach ..................................................................................................................... 11 
+2.3.1. Phase 1 – Discovery and Planning ........................................................................................................ 12 
+2.3.2. Phase 2 Implementation ........................................................................................................................ 13 
+2.3.3. Phase 3 Operations ............................................................................................................................... 14 
+2.4. 
+Execution Requirements ........................................................................................................................ 14 
+2.4.1. Integration in Enterprise Architecture and Service Delivery Model ....................................................... 15 
+2.4.2. Documentation Deliverables .................................................................................................................. 15 
+2.4.3. Purchaser Furnished Property (PFP) .................................................................................................... 15 
+2.5. 
+Key Personnel ........................................................................................................................................ 15 
+2.5.1. Project Manager (PM) ............................................................................................................................ 15 
+2.5.2. Technical Lead ....................................................................................................................................... 15 
+2.6. 
+Locations ................................................................................................................................................ 15 
+2.6.1. Location of Performance ........................................................................................................................ 15 
+2.6.2. Purchaser Facility .................................................................................................................................. 16 
+3. 
+Lot 1 Categories ................................................................................................................... 17 
+3.1. 
+Category 1 -  Identity, Credential, and Access Management (ICAM) .................................................... 17 
+3.2. 
+Category 2 -  Endpoint Protection and Platforms (EPP) ........................................................................ 17 
+3.3. 
+Category 3 -  Network and Perimeter Security ...................................................................................... 18 
+3.4. 
+Category 4 - Cloud Security ................................................................................................................... 19 
+3.5. 
+Category 5 -  Threat Detection & Analytics Platform ............................................................................. 19 
+3.6. 
+Category 6 -  Vulnerability & Exposure Management ............................................................................ 20 
+3.7. 
+Category 7 -  Digital Forensics & Evidence Platforms ........................................................................... 20 
+3.8. 
+Category 8 - Professional Services ....................................................................................................... 21 
+Appendix A Project Management ................................................................................................... 23 
+A.1. 
+General .................................................................................................................................................. 23 
+A.2. 
+Project Management .............................................................................................................................. 23 
+A.2.1. Risk and Issue Management ................................................................................................................. 23 
+A.2.2. Communication ...................................................................................................................................... 23 
+A.2.3. Project Collaboration Portal (PCP) ........................................................................................................ 23 
+A.2.4. Meetings ................................................................................................................................................ 24 
+A.2.5. Site Access Preparation ........................................................................................................................ 25 
+A.3. 
+Configuration Management ................................................................................................................... 25 
+A.4. 
+Quality Assurance .................................................................................................................................. 25 
+A.4.1. Definitions .............................................................................................................................................. 25 
+A.4.2. Introduction ............................................................................................................................................ 26 
+A.4.3. Roles and Responsibilities ..................................................................................................................... 26 
+A.4.4. Quality Assurance Surveillance Plan (QASP) ....................................................................................... 26 
+A.4.5. Defect Management Process ................................................................................................................ 26 
+
+================================================================================
+PAGE 4 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 4 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+A.4.6. Non-Conforming Performance. .............................................................................................................. 27 
+A.4.7. Test Events ............................................................................................................................................ 27 
+A.4.8. Inspections ............................................................................................................................................. 28 
+A.5. 
+Security Management ............................................................................................................................ 29 
+A.5.1. Agency Authorized Software List (A2SL) .............................................................................................. 29 
+Appendix B Work Execution ........................................................................................................... 30 
+B.1. 
+General .................................................................................................................................................. 30 
+B.2. 
+System Development and Integration .................................................................................................... 30 
+B.3. 
+Incremental Planning and Execution ..................................................................................................... 30 
+B.3.1. Increment Planning ................................................................................................................................ 30 
+B.3.2. Increment Release Package .................................................................................................................. 31 
+B.4. 
+Provisional System Acceptance (PSA) ............................................................................................... 31 
+B.5. 
+Final System Acceptance (FSA) ............................................................................................................ 32 
+B.6. 
+Security .................................................................................................................................................. 32 
+B.6.1. Security Requirements .......................................................................................................................... 32 
+B.6.2. Security Accreditation ............................................................................................................................ 32 
+B.6.3. Cyber Security ....................................................................................................................................... 33 
+B.6.4. Safeguarding of NATO RESTRICTED (NR) Information ....................................................................... 33 
+B.6.5. NATO Information Protection ................................................................................................................. 40 
+B.6.6. Cyber Incident Management Plan (CIMP) ............................................................................................. 41 
+Appendix C Service Delivery Management ................................................................................... 42 
+C.1. 
+General .................................................................................................................................................. 42 
+C.1.1. Service Management Framework .......................................................................................................... 42 
+C.1.2. Support to Transition To Operations (T2O) ........................................................................................... 42 
+C.1.3. Contractor Service Desk ........................................................................................................................ 42 
+C.1.4. Support to Defect Management ............................................................................................................. 43 
+C.1.5. Service Request Management .............................................................................................................. 44 
+C.1.6. Knowledge Management ....................................................................................................................... 44 
+C.1.7. Reporting ............................................................................................................................................... 44 
+C.2. 
+Integrated Product Support (IPS) .......................................................................................................... 44 
+C.2.1. General IPS requirements ..................................................................................................................... 44 
+C.2.2. IPS Plan (IPSP) ..................................................................................................................................... 45 
+C.2.3. IPS Documents and Data ...................................................................................................................... 45 
+C.2.4. Operations and Maintenance Technical Manuals ................................................................................. 45 
+C.2.5. Training .................................................................................................................................................. 45 
+C.2.6. Packaging, Handling, Storage and Transportation (PHST) ................................................................... 46 
+C.3. 
+Knowledge Transfer Plan (KTP) ............................................................................................................ 47 
+Appendix D Solution Outcomes ..................................................................................................... 48 
+D.1. 
+General .................................................................................................................................................. 48 
+D.2. 
+Current Technical/Service Landscape ................................................................................................... 48 
+D.3. 
+Technical Requirements ........................................................................................................................ 48 
+D.4. 
+User Stories Requirements .................................................................................................................... 48 
+Appendix E Data Deliverables / Documentation ........................................................................... 49 
+E.1. 
+General .................................................................................................................................................. 49 
+E.1.1. General Requirements ........................................................................................................................... 49 
+E.1.2. Formatting and Naming Conventions .................................................................................................... 49 
+E.1.3. Distribution ............................................................................................................................................. 49 
+E.1.4. CDRL Review Process .......................................................................................................................... 49 
+E.2. 
+Project Management Documentation Package ..................................................................................... 51 
+E.2.1. Project Management Plan (PMP) .......................................................................................................... 51 
+E.2.2. Quality Assurance Plan (QAP) .............................................................................................................. 52 
+E.2.3. Project Status Report (PSR) and Service Delivery Report (SDREP) .................................................... 52 
+E.2.4. Configuration Management Plan (CMP) ................................................................................................ 52 
+E.2.5. Master Test Plan (MTP) ......................................................................................................................... 53 
+
+================================================================================
+PAGE 5 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 5 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+E.2.6. Integrated Product Support Plan (IPSP) ................................................................................................ 54 
+E.2.7. Training Plan (TRNP)............................................................................................................................. 54 
+E.2.8. Certificates of Conformity (COC) ........................................................................................................... 54 
+E.3. 
+Increment Release Delivery Plan Package ........................................................................................... 54 
+E.3.1. Increment Delivery Plan (INCDP) .......................................................................................................... 54 
+E.3.2. Requirements Traceability Matrix (RTM) ............................................................................................... 54 
+E.3.3. Scope and Requirements Analysis (SREQA) ........................................................................................ 55 
+E.3.4. Solution Design Description (SDD) ........................................................................................................ 55 
+E.4. 
+Deployment Release Execution Documentation Package .................................................................... 56 
+E.4.1. Release Note ......................................................................................................................................... 56 
+E.4.2. IPS Case Report .................................................................................................................................... 56 
+E.4.3. Training Needs Analysis (TNA) Report .................................................................................................. 57 
+E.4.4. Operations and Maintenance (O&M) Technical Manuals ...................................................................... 57 
+E.4.5. Training Courseware.............................................................................................................................. 57 
+E.4.6. Deliverable Acceptance Report (DAR) .................................................................................................. 58 
+E.5. 
+Notification of Shipment (NOS) .............................................................................................................. 58 
+E.6. 
+Material Data Sheet (MDS) .................................................................................................................... 58 
+E.7. 
+Packing List (PL) .................................................................................................................................... 58 
+E.8. 
+Cyber Incident Management Plan (CIMP) ............................................................................................. 59 
+Appendix F Abbreviations .............................................................................................................. 61 
+ 
+ 
+ 
+
+================================================================================
+PAGE 6 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 6 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+List of Figures 
+Figure 1 - CDRL for Approval, Review Cycle ................................................................................ 51 
+ 
+List of Tables 
+Table 1 - References ...................................................................................................................... 8 
+Table 2 - Illustrative Mapping of High-Level Objectives ................................................................ 12 
+Table 3 - Classification of Defects Based on Severity .................................................................. 27 
+Table 4 - T2O Services, Software Service Levels ........................................................................ 43 
+Table 5 - T2O Services, Technical Support Service Levels .......................................................... 44 
+Table 6 - T2O Services, PBL DDD Updates Service Levels ......................................................... 44 
+Table 7 - Abbreviations ................................................................................................................. 61 
+ 
+
+================================================================================
+PAGE 7 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 7 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+1. 
+Introduction – Scope of Work 
+1.1. 
+Conventions and References 
+1.1.1. 
+Document Structure 
+[0001] 
+The project’s Statement of Work (SOW) comprises three (3) parts, the content of which is 
+described below: 
+A. 
+Main Body 
+A.1. 
+Introduction – Scope of Work 
+ 
+Implementation and Delivery Requirements
+A.3. 
+Lot 1 Categories 
+B. 
+Appendixes: 
+B.1. 
+Appendix A - Project Management  
+B.2. 
+Appendix B - Work Execution 
+B.3. 
+Appendix C - Service Delivery Management 
+B.4. 
+Appendix D - Solution Outcomes 
+B.5. 
+Appendix E -  Data Deliverables / Documentation 
+B.6. 
+Appendix F - Abbreviations  
+1.1.2. 
+Definitions and Conventions 
+[0002] 
+The SOW is structured with two main styles of content: 
+[0002].A 
+Texts with prefix “[####]”, and any following listed items ([####].A, [####].B…), are 
+statements providing background, information, or context. 
+[0002].B 
+Texts with prefix “SOW-####”, and any following listed items (SOW-####.A, SOW-
+####.B…), are statements of requirements that shall be met by the Contractor. The order 
+of the SOW requirements is not intended to specify the order in which they shall be 
+carried out unless explicitly stated. The SOW defines the activities that the Contractor’s 
+process shall cover, where the Contractor’s implementation plans determine the timing 
+of detailed Contractor activities. 
+[0002].C 
+Text with prefix “[Ref. ###]” list any reference documents. 
+[0003] 
+The headings in this SOW are for ease of reference only and shall not affect its interpretation. 
+[0004] 
+“Shall” statements express Contractor requirements. These statements are contractually 
+binding and express mandatory requirements, departure from such tasks are not permissible 
+without formal agreement between the Purchaser and the Contractor, or unless specified 
+otherwise in the Task Order(s). 
+[0005] 
+“Will” statements express a provision or service by the Purchaser or an intention by the 
+Purchaser in connection with a requirement of the Contractor. The Contractor is implicitly 
+authorized to rely on such service or intention. 
+[0006] 
+“May” statements express a permissible practice or action. It does not express a requirement 
+of the Contractor. 
+[0007] 
+“Should” statements express a conditional requirement that are to be followed unless 
+inappropriate for a particular circumstance. 
+[0008] 
+“Must” statements express legislative or regulatory requirements (e.g. Health and Safety) 
+with which both the Purchaser and The Contractor shall comply. 
+[0009] 
+The term “Purchaser” means the NATO Communications and Information Agency (NCIA) or 
+its authorized representatives. 
+
+================================================================================
+PAGE 8 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 8 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0010] 
+The term “Contractor” means the prime contractor responsible for execution of the 
+Purchaser’s requirements in this contract.   
+[0011] 
+Whenever requirements and statements are stated herein to “include” a group of items, 
+parameters, or other considerations, “include” means “include but not limited to”. 
+[0012] 
+Whenever reference is made to a section or paragraph, the reference includes all subordinate 
+and referenced paragraphs. 
+[0013] 
+The convention to be used for dates appearing in free text (e.g. quoting dates of meetings) 
+is day-month-year (e.g.: 10-Aug-24, or 10-08-24). 
+[0014] 
+All work performed under this Contract shall be in accordance with the requirements specified 
+in this SOW and any associated Task Order. 
+[0015] 
+“Week” shall be understood as five (5) working days, taking into consideration NATO’s latest 
+official holidays list for the working locations as defined in the Task Order(s). 
+1.1.3. 
+References 
+[0016] 
+The following documents, in their latest approved versions, form part of this SOW when 
+specifically referenced herein. 
+Table 1 - References 
+Identifier 
+Document 
+Description 
+[Ref. 001] 
+ 
+STANAG 4427 
+Configuration Management in System Life Cycle Management (ed. 3 
+dated 18-Dec-14). This includes the Underpinning Allied Configuration 
+Management Publications (ACMP). 
+[Ref. 002] 
+ 
+ISO 10007:2017 
+Guideline for Configuration Management 
+[Ref. 003] 
+ 
+ISO/IEC/IEEE 12207:2017 
+Systems and software engineering — Software life cycle processes 
+[Ref. 004] 
+ 
+ISO/IEC/IEEE 1016 
+IEEE Recommended Practice for Software Design Descriptions 
+[Ref. 005] 
+ 
+AI 16.31.03 
+Requirements for the Preparation of Integrated Product Support Plan 
+(IPSP) 
+[Ref. 006] 
+ 
+AI 16.31.04 
+Requirements for the Preparation of Training Plan (TRNP) 
+[Ref. 007] 
+ 
+BiSCD 75-7 
+Education and Individual Training Directive (E&ITD) 075-007 
+[Ref. 008] 
+ 
+C-M(2002)49-REV1 20 Nov 
+2020 
+SECURITY WITHIN THE NORTH ATLANTIC TREATY 
+ORGANIZATION (NATO) and supporting Directives 
+[Ref. 009] 
+ 
+AC/35-D/2003-REV5-COR 
+Directive of Classified Projects and Industrial Security 
+[Ref. 010] 
+ 
+AC/35-C-M (2002)49 
+Safeguarding of NATO RESTRICTED Information 
+1.2. 
+Background 
+[0017] 
+The NATO Communications and Information Agency (NCIA) is dedicated to acquiring, 
+deploying, and defending communication systems for NATO’s political decision-makers and 
+Commands. It operates on the frontlines against cyber-attacks, collaborating closely with 
+governments and industry to prevent future debilitating attacks. NCIA plays a crucial role in 
+maintaining NATO’s technological edge and ensuring the collective defence and crisis 
+management capabilities of the Alliance. 
+[0018] 
+As part of the Agency leading the NATO’s Digital Endeavour, the NATO Cyber Security 
+Centre (NCSC) vision is the centre of technical expertise for Cyber Security within the 
+Alliance by leading the technical collaboration within NATO and with Allied cyber defenders. 
+[0019] 
+The NCSC mission is to:  
+
+================================================================================
+PAGE 9 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 9 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+• 
+provide effective, agile and resilient cyber defences in order to enable the secure 
+execution of the Agency’s Mission and NATO’s Consultation, Operations and Missions, 
+enhancing the Alliance’s collective cyber defence; 
+• 
+maintain and enhance the cyber hygiene of NATO’s Enterprise networks; and  
+• 
+lead the development and delivery of cyber security capabilities and services. 
+1.3. 
+Problem Statement 
+[0020] 
+Faced with an increasing demand for new cyber security capabilities, the Purchaser lacks an 
+adequate contractual framework to provide the full-breadth of capabilities to meet future 
+needs. The Purchaser seeks to create a Cyber Security Dynamic Marketplace (CSDM) of 
+capable suppliers for a broad variety of cyber security capabilities in order to execute NCIA 
+requirements through faster, more agile, and more effective process. 
+1.4. 
+Expected Outcomes 
+[0021] 
+The final outcomes, which the Purchaser seeks to achieve from this CSDM Contract, are: 
+[0021].A Reduce contracting timelines through the use of prequalified Contractors accepted 
+into specific cybersecurity categories based on their areas of expertise and 
+experience; 
+[0021].B Leverage specialized cybersecurity expertise and experience from the Contractor to 
+improve NATO’s cybersecurity equipment and architecture;  
+[0021].C Expert and efficient gathering of cybersecurity requirements and design of 
+cybersecurity components and sites;  
+[0021].D Rapid procurement, installation, and testing of cybersecurity equipment at NATO 
+sites across the Alliance; 
+[0021].E Efficient maintenance of the security of NATO network and information 
+infrastructure; 
+[0021].F The ability to add functional categories to the framework as necessary to adapt to 
+changing demands and needs; 
+[0021].G Rapidly and regularly on-board new contractors and release under-performing/non-
+participating contractors from the framework;  
+[0021].H Free up internal personnel and resources by outsourcing work to industry; 
+[0021].I 
+Reduced overheads, faster administration, and improved value for money.  
+[0022] 
+The final outcomes, which the Contractor should achieve from participation in the CSDM, 
+are: 
+[0022].A Improved understanding of NATO operations and processes including- NATO sites, 
+Communications and Information Systems (CIS) architecture, networks, and 
+cybersecurity systems and services; 
+[0022].B Ability to compete within focused and specialized cybersecurity domains/categories- 
+building corporate expertise and growing integration/alignment with NCSC; 
+[0022].C Ability to provide more competitive bids via focused contracts aligned with industry 
+skills and specialities; 
+[0022].D Reduced barriers to entry through familiarization with NCIA’s procurement and 
+acquisition policies. 
+1.5. 
+Scope Overview 
+[0023] 
+NCIA, the Purchaser, has growing requirements for cybersecurity capabilities and services 
+across several key areas, which are not fully covered by the existing Cyber Security Services. 
+
+================================================================================
+PAGE 10 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 10 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0024] 
+This contract establishes the first of several projected multiple-award contracts across 
+focused functional areas called “Lots.”  
+[0025] 
+This Indefinite Delivery Indefinite Quantity (IDIQ) Contract, Lot 1: Cyber Security Capability 
+Delivery, is a multiple-award IDIQ contract with selected suppliers as the preferred vehicle 
+for the procurement of services as required in support of NCSC capabilities during the Period 
+of Performance. 
+[0026] 
+Under the CSDM, the Purchaser will select contractors, within specific categories (functional 
+domains), based on their demonstrated levels of performance, experience, and expertise.  
+Afterwards, TOs will be released according to future NCIA requirements among the selected 
+contractors. 
+SOW-0001 
+The Contractor shall deliver outcomes by way of task orders (TO), under this IDIQ contract.  
+[0027] 
+The TO and ordering processes are detailed in the “Task Orders and Ordering” Clause of the 
+Contract Special Provisions. 
+[0028] 
+This CSDM SOW details the overarching performance requirements and is applicable to all 
+TOs placed under this framework.   
+SOW-0002 
+The Contractor shall deliver the services and equipment as requested in the TO SOW, to the 
+destination(s) specified in the TO, in accordance with the outlined scope of this CSDM SOW. 
+SOW-0003 
+The Contractor shall deliver the scope of the CSDM SOW and associated TOs to any 
+specified NATO Command Locations as well as any of NATO’s Affiliates and NATO-led 
+Missions, upon issuance of TOs in accordance with the terms of the Contract.  
+[0029] 
+The list of existing affiliates is available at http://www.nato.int/cps/en/natolive/structure.htm. 
+1.6. 
+Schedule of Supplies and Services (SSS) 
+[0030] 
+The SSS is a document that includes all Contract Line Item Numbers (CLINs) that contain all 
+deliverables required by the Purchaser. 
+SOW-0004 
+The Contractor shall deliver all items identified in a SSS included with each TO. 
+1.7. 
+Performance Measurement Approach 
+[0031] 
+The Purchaser will monitor and assess TO performance of the Contractor, based on the 
+quality standards outlined in each TO SOW and its respective Quality Assurance Surveillance 
+Plan (QASP). 
+
+================================================================================
+PAGE 11 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 11 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+2. 
+Implementation and Delivery Requirements 
+2.1. 
+Task Orders (TO) 
+[0032] 
+The TO is the primary contractual vehicle for the Purchaser to communicate detailed project 
+requirements to the Contractor for execution.  
+[0033] 
+A TO will include all project-specific details and deliverables, including the functional areas 
+(aka “Categories”) involved in the work.   
+[0034] 
+Each Task Order will be solicited by the Purchaser to pre-selected Contractors within the 
+Categories named in the TO.  
+[0035] 
+Each Task Order may apply to one or more Categories. 
+2.2. 
+Categories 
+[0036] 
+Categories provided in Section 3 are broad classifications intended to organize Contractors 
+based on their technological skills and functional expertise. They play a critical role in aligning 
+Contractor capabilities with project needs, ensuring that Contractors are evaluated based on 
+technical criteria that match their areas of expertise. This alignment is essential for targeted 
+procurement per TO, where specific skills and technologies are required for project success. 
+[0037] 
+Under this SOW, Contractors may bid within any Categories that reflect their capabilities, 
+then be assessed by the  evaluation criteria in Book 1 to verify their technical proficiency and 
+suitability for specific project areas. This process ensures that only qualified Contractors are 
+considered within each Category, thereby optimizing project outcomes. 
+[0038] 
+When a TO is issued, it will be solicited by the Purchaser among the pre-selected Contractors 
+within the Categories targeted by the TO. 
+2.3. 
+Work Execution Approach 
+SOW-0005 
+Each TO shall be executed in a phased approach: 
+SOW-0005.A Phase 1 - Discovery and Planning: This phase involves refining and clarifying 
+solution requirements. It results in a detailed plan for implementation. Tasks are 
+specified in subsection 2.3.1.; 
+SOW-0005.B Phase 2 - Implementation: This phase focuses on executing the  to achieve 
+specific capabilities. It may include multiple objectives, as detailed in subsection 
+2.3.2.; and/or 
+SOW-0005.C Phase 3 – Operations (Optional): This phase involves ongoing service delivery 
+or support, based on the agreed management plan. Tasks are outlined in 
+subsection 2.3.3. 
+[0039] 
+Each phase contains pre-defined tasks, provided in subsections 2.3.1, 2.3.2, 2.3.3 and  that 
+support the desired outcomes. 
+[0040] 
+TO outcomes are further defined by High-Level Objectives (HLOs) which are performed 
+within each of the three (3) phases. 
+[0041] 
+High-Level Objectives (HLOs) outline the project-specific goals and requirements that need 
+to be met, and they serve as a blueprint for each project’s success. 
+[0042] 
+HLOs will be documented by the Purchaser in each TO, and they ensure that the project’s 
+aims are aligned with project requirements.  
+[0043] 
+An example structure of Phases and their respective HLOs is summarized in Table 2 below, 
+however, each TO will detail the project-specific Phases and HLOs to be implemented. 
+ 
+ 
+ 
+
+================================================================================
+PAGE 12 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 12 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Table 2 - Illustrative Mapping of High-Level Objectives 
+Phase 
+HLO 
+Objective 
+Outcome 
+1 
+1 
+Time-boxed refinement of 
+solution requirements 
+Refined and actualized requirements IAW Appendix D. 
+Low-level designs or requirements identified, accompanied 
+by a high-level project Implementation Plan (IMPLP). 
+2 
+2 
+Implementation of required 
+capability #1 
+Fully functional capability #1 
+2 
+3 
+Implementation of required 
+capability #2 
+Fully functional capability #2 
+3 
+4 (Final HLO) 
+Service Delivery 
+Or 
+Service Delivery Support 
+Services are fully managed by the Contractor IAW the 
+approved Service Delivery Management Plan (SDMP).  
+Or 
+Purchaser’s service delivery is supported by the Contractor 
+IAW the approved Service Delivery Support Plan (SDSP). 
+ 
+2.3.1. 
+Phase 1 – Discovery and Planning 
+SOW-0006 
+Phase 1 may include requirements analysis, solution architecture, design documentation, 
+enterprise integration planning, risk assessment, and related preparatory activities as 
+applicable to the TO. 
+SOW-0007 
+The Contractor shall convene the Kick-off Meeting (KOM) IAW A.2.4.1. 
+SOW-0008 
+During Discovery and Planning phase, the Contactor shall conduct: 
+SOW-0008.A Any activities required to confirm Purchaser’s initial landscape, technical 
+constraints, and footprints.  
+SOW-0008.B Communicate the results to the Purchaser through submission of a Discovery 
+Report. 
+SOW-0009 
+The Contractor shall convene workshops, as necessary, with Purchaser, to refine high level 
+requirements, provided in Appendix D, and develop and refine the required Phase 1 plans 
+below.  
+SOW-0010 
+The Contractor shall ensure that all high level requirements are refined and approved by the 
+Purchaser accordingly. 
+SOW-0010.A The refined requirements shall: 
+A. 
+Be managed by the Contractor via the Purchaser provided Project 
+Collaboration Portal (PCP). Refer to  
+B. 
+Describe the priority, size and testing approach for each group of 
+requirements or user stories; 
+C. 
+Identify new tasks for lower-level requirements as necessary. 
+D. 
+Describe the implementation strategy and risk management approach for 
+sites. 
+E. 
+Describe the Change Control Procedures with impact assessment.  
+F. 
+If not delivered during Phase 2 as originally planned, be re-planned in the 
+PCP for future implementation or removed from scope through the 
+Purchaser’s agreement. 
+G. Be considered approved once the Purchaser confirms the requirements have 
+been delivered and accepted in Phase 2. 
+SOW-0011 
+The Contractor shall detail, and provide to the Purchaser, its execution of refined 
+requirements into the following plans: 
+SOW-0011.A Implementation Plan (IMPLP) which describes: 
+
+================================================================================
+PAGE 13 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 13 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+A. 
+Contractor and Purchaser roles during Phase 2. 
+B. 
+Steps taken to implement the solution and transition it into service.  
+C. 
+Estimated Phase 2, high-level, timelines.  
+D. 
+Availability and accuracy of Purchaser Furnished Properties (PFP). 
+E. 
+Any other criteria necessary to deliver the required outcomes. 
+[0044] 
+The Contractor is encouraged to execute tasks in parallel from multiple Phase 2 HLOs, 
+whenever possible. 
+SOW-0011.B Incremental Development Plan (INCDP) which: 
+A. 
+Shall be provided only if the planned implementation is based on an 
+incremental approach. 
+B. 
+Shall be provided IAW Appendix B.3 and E.3.1.  
+C. 
+Shall describe both the high-level incremental approach as well as the 
+approach for individual increments. 
+D. 
+Shall align refined requirements, designs, or user-story groupings into 
+increments as appropriate. 
+SOW-0011.C Service Delivery Management Plan (SDMP) which describes: 
+A. 
+The Contractor and Purchaser roles during Phase 3, Operations. 
+B. 
+The Contractor’s points of contact for each of the Contractor roles, which must 
+be maintained and updated for ongoing accuracy. 
+C. 
+Communication mechanisms for service support and incident response. 
+D. 
+Hours of availability/time to resolution for both incident response and 
+resolution. 
+E. 
+Approach to reporting, including meeting formats and report formats. 
+[0045] 
+The SDMP is only required if the Contractor is the primary service provider during Phase 3, 
+Operations. 
+SOW-0011.D Master Test Plan (MTP) 
+A. 
+The Contractor shall provide an initial version of the MTP IAW Appendix 
+E.2.5. 
+SOW-0011.E Integrated Product Support Plan (IPSP) 
+A. 
+The Contractor shall deliver a project-specific IPSP IAW Appendix E.2.6 
+Integrated Product Support Plan (IPSP). 
+[0046] 
+Refer to Appendix D.1 for details regarding IPS. 
+SOW-0012 
+The Contractor shall submit and seek Purchaser approval of the IMPLP, INCDP, and IPSP 
+prior to initiating relevant Phase 2 tasks. 
+SOW-0013 
+The Contractor shall convene IMPLP, INCDP, and IPSP acceptance meetings with the 
+Purchaser. 
+2.3.2. 
+Phase 2 Implementation 
+[0047] 
+Phase 2 may include build/configuration, testing, validation, and integration into NATO 
+enterprise environments and other supported systems as applicable to the TO. 
+SOW-0014 
+All Contractor tasks in Phase 2 shall be executed IAW the Purchaser approved IMPLP and 
+any of its subsequent revisions approved by the Purchaser. 
+SOW-0015 
+Execution of each increment shall be done IAW the Purchaser approved INCDP and any 
+subsequent revisions approved. 
+[0048] 
+The Contractor’s implementation of the solution will be approved through the Provisional 
+System Acceptance (PSA) and Final System Acceptance (FSA) processes IAW Appendix B. 
+
+================================================================================
+PAGE 14 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 14 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+2.3.2.1. 
+Installation 
+SOW-0016 
+The Contractor shall provide all necessary installation activities required to provide the 
+required capabilities. 
+2.3.2.2. 
+Testing  
+SOW-0017 
+The Contractor shall provide all required testing activities in IAW Appendix A.4.7.  
+2.3.2.3. 
+Training 
+SOW-0018 
+The Contractor shall provide all necessary training requirements IAW Appendix C.2.5 
+2.3.2.4. 
+Transition to Operations (T2O) 
+SOW-0019 
+The Contractor shall provide T2O services for the solution, once its respective PSA has been 
+achieved. 
+SOW-0020 
+Further details regarding T2O activities are stated in Appendix C. 
+SOW-0021 
+Unless otherwise stated, all T2O services shall be detailed in the approved IMPLP. 
+2.3.2.5. 
+General 
+[0049] 
+All implementation activities not stated here in Section 2.3.2 or in the HLO’s will be further 
+detailed within the Appendix sections. 
+SOW-0022 
+The Contractor shall provide its execution of operation and maintenance support services in 
+the Service Delivery Support Plan (SDSP). 
+SOW-0022.A The SDSP shall include the following: 
+A. 
+The Contractor and Purchaser roles during Phase 3, Operations. 
+B. 
+The Contractor’s points of contact for each of the Contractor roles. 
+C. 
+Communication mechanisms for service support and incident response. 
+D. 
+Hours of availability/time to resolution for both incident response and resolution. 
+E. 
+Approach to reporting, including meeting formats and report formats. 
+[0050] 
+The SDSP is only required if the Purchaser, not the Contractor, is the primary service provider 
+in Phase 3. Otherwise, the SDMP will describe Phase 3 activities by the Contractor. 
+SOW-0022.B The Contractor shall seek final Purchaser approval of the SDMP/SDSP prior to 
+Phase 3. 
+SOW-0022.C The Contractor shall convene SDMP/SDSP acceptance meetings with the 
+Purchaser. 
+SOW-0023 
+Only those tests applicable to the solution type shall be defined in the MTP IAW Appendix 
+E.2.5. 
+SOW-0024 
+Defects shall be managed IAW the Defect Management Process IAW Appendix A.4.5; Table 
+3 - Classification of Defects Based on Severity. 
+2.3.3. 
+Phase 3 Operations 
+SOW-0025 
+Phase 3 may include deployment, cut-over, handover, training, operational enablement, and 
+initial support as applicable to the TO.  The Contractor shall deliver the service or in-service 
+support IAW the Purchaser approved SDMP or SDSP (respectively). 
+SOW-0026 
+The Contractor shall monitor Phase 3 tasks to ensure that required Acceptable Quality Levels 
+(AQLs), detailed in the SOW and its QASP attachment are met and reported through a 
+Service Delivery Report (SDREP) IAW Appendix E.2.3. 
+2.4. 
+Execution Requirements 
+SOW-0027 
+The Contractor shall provide: 
+
+================================================================================
+PAGE 15 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 15 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0027.A Project Management requirements IAW Appendix A. 
+SOW-0027.B Work Execution requirements IAW Appendix B. 
+SOW-0027.C Service Delivery Management requirements IAW Appendix C. 
+SOW-0027.D Solution Outcomes IAW Appendix D. 
+SOW-0027.E Data Deliverables / Documentation requirements IAW Appendix E. 
+2.4.1. 
+Integration in Enterprise Architecture and Service Delivery Model 
+SOW-0028 
+For the performance of each TO, the Contractor shall ensure the implemented solution is 
+integrated with the Purchaser’s existing systems and services, provided in an Initial 
+Landscape Document. 
+SOW-0029 
+Integration depth and interfaces will be defined in the TO. 
+2.4.2. 
+Documentation Deliverables 
+SOW-0030 
+For the performance of each TO, the Contractor shall provide the Data Deliverables / 
+Documentation as listed in a Contract Data Requirements List (CDRL) attachment and IAW 
+Appendix E. 
+SOW-0031 
+The Purchaser may tailor CDRL content and frequency to match the requirement’s scale and 
+duration. 
+2.4.3. 
+Purchaser Furnished Property (PFP) 
+SOW-0032 
+Where applicable, the Purchaser may provide the Contractor with the items listed in a PFP 
+Attachment. 
+SOW-0033 
+PFP remains Purchaser property at all times, even after transfer to the Contractor. 
+SOW-0034 
+Each TO shall define scope, condition, and return requirements for any issued PFP. 
+2.5. 
+Key Personnel 
+SOW-0035 
+Each TO shall identify any additional positions designated as Key Personnel by the 
+Purchaser, based on the complexity or sensitivity of the work.  
+SOW-0036 
+Substitution of Key Personnel shall be subject to Purchaser approval in accordance with the 
+contract’s core general provisions. 
+2.5.1. 
+Project Manager (PM) 
+SOW-0037 
+For the performance of each TO: 
+SOW-0037.A The Contractor shall designate a single Project Manager (PM), who shall direct 
+and coordinate the activities of the Contractor’s project organization.  
+SOW-0037.B The Project Manager shall be solely responsible for the overall control and 
+coordination of the Contractor’s project activities. 
+SOW-0037.C The Project Manager shall be prepared at all times to present and discuss the 
+status of Contract activities with the Contracting Officer, Purchaser’s Project 
+Manager, or Technical Monitor. 
+2.5.2. 
+Technical Lead 
+SOW-0038 
+For the performance of each TO, the Contractor shall designate a Technical Lead for the 
+project who shall be responsible for the analysis, requirements management, architecture, 
+design, implementation, integration, transition, security, safety, performance, 3rd party 
+components and follow-on enhancement efforts of the Contractor. 
+2.6. 
+Locations 
+2.6.1. 
+Location of Performance 
+
+================================================================================
+PAGE 16 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 16 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0039 
+Work may be performed at NATO, national, or Contractor facilities, as defined in each TO. 
+Activities may occur at NATO headquarters, subordinate commands, national military 
+facilities, or other approved sites within any NATO member nation and/or NATO missions. 
+SOW-0040 
+The Purchaser may also authorize remote or hybrid performance when operationally suitable. 
+When required, the Contractor shall perform work on Purchaser premises under applicable 
+site access, security, and safety regulations. 
+2.6.2. 
+Purchaser Facility 
+[0051] 
+Unless otherwise specified in the TO, the definition of the Purchaser’s Facility includes the 
+following locations:  
+[0051].A 
+NCIA in The Hague, The Netherlands;  
+[0051].B 
+NCIA in Brussels, Belgium; 
+[0051].C 
+NCIA in Mons, Belgium; 
+[0051].D 
+NCIA in Braine-L’Alleud, Belgium; 
+[0051].E 
+NCIA in Oeiras, Portugal. 
+[0051].F 
+NCIA in Brunssum, Netherlands. 
+ 
+
+================================================================================
+PAGE 17 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 17 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+3. 
+Lot 1 Categories 
+[0052] 
+The scope of each Task Order (TO) will be limited to one or more of the below Lot 1 
+Categories. Category descriptions are illustrative of the domain and capabilities and may be 
+tailored as applicable to the specific TO. Applicable High-Level Objectives (HLOs), phases, 
+deliverables, and AQLs will be defined in the TO, commensurate with the requirement. 
+Hosting requirements (e.g., on-premises, IaaS, PaaS, etc.) may be indicated within the HLOs 
+as applicable to the specific TO." 
+3.1. 
+Category 1 -  Identity, Credential, and Access Management (ICAM) 
+[0053] 
+The Identity, Credential, and Access Management (ICAM) category encompasses a wide 
+range of solutions aimed at securing and managing user identities, credentials, and access 
+rights within NATO. This includes Multi-factor Authentication (MFA), Single-Sign On (SSO), 
+credential issuance (e.g., smartcards), Public Key Infrastructure (PKI), and directory 
+federation tools. The following scope may be requested by the Purchaser under this category 
+purpose of this HLO: 
+[0054] 
+Identity Management Solutions: Deliver comprehensive strategies for handling user 
+identities, including efficient provisioning, de-provisioning, and maintenance throughout the 
+identity lifecycle. 
+[0055] 
+Authentication Mechanisms: Implement robust authentication protocols such as MFA and 
+biometric authentication to enhance security measures. 
+[0056] 
+Access Control Systems: Provide solutions for managing user access based on various 
+criteria, employing methods such as Role-Based Access Control (RBAC), Attribute-Based 
+Access Control (ABAC), Discretionary Access Control (DAC), Mandatory Access Control 
+(MAC), and Contextual Access Control. 
+[0057] 
+Centralized Identity Platforms: Facilitate streamlined administration, policy enforcement, 
+and auditing of access rights through centralized identity management systems. 
+[0058] 
+Integration Capabilities: Enable seamless integration with other security systems, including 
+endpoint and network security, for comprehensive organizational protection. 
+[0059] 
+Single Sign-On (SSO) Solutions: Offer expertise in implementing SSO solutions to simplify 
+user access while maintaining stringent security protocols. 
+[0060] 
+Privileged Access Management: Provide tools for managing privileged access, ensuring 
+sensitive systems and data are safeguarded against unauthorized use. 
+[0061] 
+Credential Management: Deliver solutions for secure storage, rotation, and revocation of 
+credentials to prevent misuse and unauthorized access. 
+[0062] 
+Analytics and Reporting Tools: Focus on advanced analytics and reporting capabilities to 
+monitor access patterns, detect anomalies, and support compliance requirements. 
+[0063] 
+Continuous Monitoring and Auditing: Offer capabilities for ongoing monitoring and 
+auditing of access activities to ensure adherence to security policies and regulations. 
+[0064] 
+Identity Federation Solutions: Facilitate secure and seamless access across multiple 
+platforms and services through identity federation and integration with external identity 
+providers. 
+[0065] 
+Public Key Infrastructure (PKI) Design and Deployment: Provide expertise in designing, 
+deploying, and enhancing PKI infrastructures to support secure communications and 
+transactions. 
+3.2. 
+Category 2 -  Endpoint Protection and Platforms (EPP) 
+[0066] 
+The Endpoint Protection and Detection (EPP) category includes a range of platforms- such 
+as: Endpoint Protection Platforms (EPP), Endpoint Detection and Response (EDR), 
+
+================================================================================
+PAGE 18 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 18 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Extended Detection and Response (XDR), and mobile security solutions; all designed to 
+provide protection at the endpoint level. The following scope may be requested by the 
+Purchaser under this category purpose of this HLO: 
+[0067] 
+Comprehensive Protection Solutions: Comprehensive endpoint protection solutions 
+capable of defending against threats like malware, ransomware and malicious post-
+compromise activity  
+[0068] 
+Endpoint Management and Security: Managing and securing a variety of endpoints, 
+including desktops, laptops, mobile devices, and Internet of Things (IoT) devices.  
+[0069] 
+Advanced Threat Prevention Technologies: Cutting-edge threat prevention technologies, 
+including behavioural analysis, machine learning, and real-time threat intelligence.  
+[0070] 
+Continuous Monitoring and Rapid Response: Solutions featuring continuous monitoring 
+and rapid response to security incidents, particularly through EDR capabilities.  
+[0071] 
+Centralized Management: Solutions focusing on streamlined deployment, policy 
+enforcement, and monitoring of endpoint security across NATO sites.  
+[0072] 
+Integration with Other Security Systems: Integration capabilities with other security 
+systems, such as network security and identity management, to ensure a holistic protection 
+approach.  
+[0073] 
+Patch Management and Vulnerability Assessment: Capabilities focused on patch 
+management and vulnerability assessment to maintain up-to-date and secure endpoints.  
+[0074] 
+Data Protection and Encryption: Data protection and encryption capabilities on endpoints 
+to prevent unauthorized access and data breaches. 
+3.3. 
+Category 3 -  Network and Perimeter Security 
+[0075] 
+This category is dedicated to protecting network infrastructure and traffic from unauthorized 
+access and cyber threats. Contractors are invited to provide expertise and solutions across 
+various aspects of network security to ensure robust protection and secure communication. 
+The following outlines the potential scope of solutions that may be included:  
+[0076] 
+Traffic Safeguarding Solutions: Includes firewalls, intrusion detection and prevention 
+systems (IDPS), virtual private networks (VPNs), micro-segmentation, data diodes, mail 
+guards, and Network Detection and Response (NDR).  
+[0077] 
+Secure Network Architecture: Provide solutions to protect against unauthorized access 
+and cyber-attacks.  
+[0078] 
+Advanced Threat Detection: Focuses on technologies such as deep packet inspection, 
+anomaly detection, and real-time threat intelligence.  
+[0079] 
+Network Segmentation and Access Control: Provides solutions to limit exposure and 
+reduce the attack surface.  
+[0080] 
+Centralized Management Platforms: Requires platforms for monitoring network security 
+events, enforcing policies, and managing network devices.  
+[0081] 
+Integration with Endpoint and Application Security: Provide solutions that ensure 
+seamless interoperability, enabling real-time threat intelligence sharing, automated incident 
+response, and centralized management.  
+[0082] 
+Secure Remote Access Solutions: Offers solutions to ensure remote users can connect 
+securely without compromising security.  
+[0083] 
+Vulnerability Assessments and Penetration Testing: Contractors should provide tools for 
+regular assessments to identify and remediate security weaknesses.  
+[0084] 
+Encryption Protocols and Secure Communication: Expertise in implementing protocols 
+to protect data in transit.  
+
+================================================================================
+PAGE 19 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 19 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0085] 
+High-Assurance Cryptographic Technologies: Provides support for the deployment of 
+high-assurance cryptographic solutions. 
+3.4. 
+Category 4 - Cloud Security 
+[0086] 
+This category seeks Contractors offering comprehensive security solutions tailored to various 
+cloud models, including IaaS, PaaS, and SaaS. Solutions should encompass advanced 
+threat detection, identity and access management, compliance adherence, and robust data 
+protection to ensure the security and integrity of cloud infrastructures, applications, and data. 
+The following outlines the potential scope of solutions that may be included:   
+[0087] 
+Cloud Security Architectures: Contractors are sought to provide cloud security 
+architectures tailored to various cloud models, including Infrastructure as a Service (IaaS), 
+Platform as a Service (PaaS), and Software as a Service (SaaS).  
+[0088] 
+Advanced Security Measures: Solutions should secure cloud infrastructures, applications, 
+and data through advanced security measures to protect against potential threats.  
+[0089] 
+Threat Detection and Response: Solutions that offer cloud-specific threat detection and 
+response capabilities, ensuring real-time protection and mitigation of vulnerabilities.  
+[0090] 
+Compliance Standards and Frameworks: Contractors should demonstrate expertise in 
+cloud compliance standards and frameworks such as ISO 27001, SOC 2, and GDPR, 
+ensuring regulatory adherence.  
+[0091] 
+Identity and Access Management: Solutions must address identity and access 
+management within cloud environments, including multi-factor authentication and role-based 
+access controls.  
+[0092] 
+Hybrid Cloud Integration: May include capabilities for integration with on-premises systems 
+for hybrid cloud environments, facilitating seamless security management.  
+[0093] 
+Continuous Monitoring and Logging: Offer continuous monitoring and logging of cloud 
+activities to detect anomalies and potential security incidents promptly.  
+[0094] 
+Encryption and Data Protection: Contractors should provide robust encryption and data 
+protection capabilities within cloud environments to safeguard sensitive information.  
+3.5. 
+Category 5 -  Threat Detection & Analytics Platform 
+[0095] 
+This category encompasses a range of solutions designed to enhance security posture 
+through comprehensive threat detection and analytics. Contractors in this category should 
+demonstrate proficiency in deploying and managing these solutions to ensure robust threat 
+detection and analytics capabilities. The following outlines the potential scope of solutions 
+that may be included:  
+[0096] 
+Security Information and Event Management (SIEM) Systems: Traditional Security 
+Information and Event Management (SIEM) systems aggregate and analyze security data 
+across various sites and networks to provide a unified view of security events. Newer 
+advancements, often referred to as Extended SIEM (xSIEM), integrate enhanced features 
+such as advanced contextual analytics, automation, machine learning, and hybrid-cloud 
+support, making detection, response, and threat management more intelligent and effective 
+[0097] 
+Extended Detection and Response (XDR): An emerging solution that offers unified, cross-
+layered detection, response, and correlation across endpoints, networks, and other security 
+layers to reduce alert fatigue and simplify threat investigation workflows. 
+[0098] 
+Security Orchestration, Automation, and Response (SOAR): Platforms that focus on 
+automating responses to security incidents, enabling streamlined workflows, and enhancing 
+collaboration among security teams while reducing incident response times. 
+[0099] 
+Real-Time Monitoring and Analysis: Technologies that offer continuous surveillance of 
+network and system activities to promptly identify potential threats.  
+
+================================================================================
+PAGE 20 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 20 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0100] 
+Advanced Analytics and Machine Learning: Tools that utilize sophisticated analytics and 
+machine learning to detect patterns and anomalies indicative of cyber threats.  
+[0101] 
+Threat Intelligence Integration: Systems that incorporate threat intelligence feeds to keep 
+NATO informed about emerging threats and vulnerabilities.  
+[0102] 
+Centralized Dashboards and Reporting: Platforms that provide comprehensive visibility 
+into security posture, facilitating rapid incident response through centralized dashboards and 
+reporting tools.  
+[0103] 
+Integration Capabilities: Solutions that can seamlessly integrate with other security 
+systems, such as endpoint and network security, to ensure a holistic approach to threat 
+detection and response.  
+[0104] 
+Automated Alerting and Response: Expertise in configuring alerting mechanisms and 
+automated responses to efficiently mitigate threats.  
+[0105] 
+Performance Optimization: Tools for conducting regular assessments and tuning of 
+monitoring systems to enhance performance and accuracy.  
+[0106] 
+Forensic Analysis and Investigation: Solutions that enable detailed examination of 
+security incidents, supporting forensic analysis and compliance requirements.  
+3.6. 
+Category 6 -  Vulnerability & Exposure Management 
+[0107] 
+This category encompasses solutions aimed at identifying, assessing, and managing 
+vulnerabilities and exposures, including vulnerability scanning, attack surface management 
+(ASM), configuration drift detection, and exploit Proof of Concept (PoC) tooling. The following 
+outlines the potential scope of solutions that may be included:  
+[0108] 
+Comprehensive Vulnerability Assessment: Solutions that provide thorough vulnerability 
+assessment tools and methodologies to evaluate security risks.  
+[0109] 
+Security Weakness Identification: Technologies designed to pinpoint security weaknesses 
+across networks, applications, and systems.  
+[0110] 
+Actionable Insights for Remediation: Contractors offering detailed reports and actionable 
+insights to facilitate effective remediation of identified vulnerabilities.  
+[0111] 
+Automated and Manual Evaluation: Tools that include both automated scanning solutions 
+and manual penetration testing capabilities for exhaustive evaluation.  
+[0112] 
+Continuous Monitoring and Updates: Solutions that ensure continuous monitoring and 
+updating of vulnerability databases to incorporate the latest threats.  
+[0113] 
+Integration Capabilities: Systems that can integrate with other security solutions to deliver 
+a comprehensive view of the security posture, enhancing overall threat management. 
+3.7. 
+Category 7 -  Digital Forensics & Evidence Platforms 
+[0114] 
+The "Digital Forensics & Evidence Platforms" category is dedicated to providing 
+comprehensive solutions for the recovery, examination, and management of digital evidence. 
+Contractors are invited to offer cutting-edge tools and technologies that ensure the integrity, 
+reliability, and thorough analysis of digital data across various devices and storage media. 
+The following outlines the potential scope of solutions that may be included:  
+[0115] 
+Forensic Imaging and Memory Analysis: Solutions including platforms and tools 
+specifically designed for forensic imaging and memory analysis, enabling the recovery and 
+examination of data from diverse digital devices and storage media.  
+[0116] 
+Chain-of-Custody Tracking and Evidence Management: Solutions ensuring the integrity 
+and reliability of digital evidence, maintaining chain-of-custody throughout investigations and 
+providing robust evidence management capabilities.  
+
+================================================================================
+PAGE 21 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 21 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0117] 
+Comprehensive Evidence Collection and Analysis: State-of-the-art digital forensics tools 
+and technologies that facilitate thorough evidence collection and analysis, supporting in-
+depth forensic investigations.  
+[0118] 
+In-Depth Forensic Analysis: Tools provided should support detailed forensic analysis, 
+including data carving, file system examination, and artefact recovery, to ensure 
+comprehensive examination of digital evidence.  
+[0119] 
+Automated Reporting and Documentation: Solutions including capabilities for automated 
+reporting and documentation of forensic findings, aiding compliance and meeting legal 
+requirements.  
+[0120] 
+Integration with Security Systems and Endpoint Detection and Response (EDR): 
+Solutions that include robust integration capabilities with other security systems, such as 
+SIEM, threat detection platforms, and EDR technologies. The integration should enable real-
+time data collection, automated incident response, and forensic analysis of endpoint activity 
+to enhance investigations and provide a holistic security approach. 
+[0121] 
+Specialized Tools for Malware and Network Forensics: Offers specialized tools for 
+malware analysis, reverse engineering, and network forensics to understand threat behavior 
+and origin, providing deeper insights into security incidents.  
+[0122] 
+Scalable Solutions: Solutions should be scalable and adaptable to various requirements, 
+catering to both small-scale investigations and large-scale forensic operations. 
+3.8. 
+Category 8 - Professional Services  
+[0123] 
+This category covers the provision of professional expertise and specialized support to assist 
+NATO in the delivery of cybersecurity capabilities. 
+[0124] 
+Professional services are performed under the Contractor’s management and direction, 
+with defined deliverables, measurable outputs, and specific performance expectations 
+established in the respective TO. 
+[0125] 
+All work shall be performed as non-personal services, with Contractor personnel operating 
+independently and without direct supervision by NATO staff. 
+[0126] 
+Professional Services may include the following subcategories: 
+[0127] 
+Consulting Services: 
+[0127].A 
+Strategic advisory on cybersecurity posture and risk management. 
+This service involves providing strategic advice and developing strategic plans that 
+improve security posture based on a risk management approach. The advisory must 
+ensure alignment to business objectives and regulatory requirements while offering 
+guidance and best practices for risk management, cyber hygiene, monitoring, and 
+incident response. 
+[0127].B 
+Design and architecture of comprehensive security solutions and 
+frameworks. 
+Design and architecture of comprehensive security solutions and frameworks 
+involves creating customized, scalable, and resilient cybersecurity strategies and 
+actionable mechanisms to protect organizations against evolving threats.  
+Frameworks establish structured guidelines, principles, and best practices to align 
+cybersecurity operations with strategic plans, business objectives, and regulatory 
+requirements.  
+Solutions encompass the specific technologies and tools used to implement and 
+support these frameworks in order to achieve cybersecurity service delivery that is 
+sustainable and adaptable. 
+[0127].C 
+Policy development and compliance assessments. 
+
+================================================================================
+PAGE 22 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 22 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+This service reviews and evaluates existing cybersecurity policies, develops new 
+ones to address gaps, and conducts compliance assessments. It provides 
+recommendations for achieving compliance and assists in implementing and 
+monitoring compliance frameworks. 
+[0128] 
+Training Services: 
+[0128].A 
+Development and delivery of cybersecurity training programs. 
+This service designs and delivers customized training programs tailored to The 
+Purchaser’s needs, including workshops, seminars, and e-learning modules. It 
+targets various organizational levels. 
+[0128].B 
+Specialized training for IT and security personnel. 
+This service enhances the skills of IT and security teams through advanced training 
+on specific products, tools and methodologies, where possible offering certification 
+courses. It includes hands-on workshops to improve practical skills and ensures 
+training content remains current with the latest trends and threats. 
+ 
+[0129] 
+The Purchaser notes that Category 8 “Professional Services” is fundamentally different from 
+Categories 1-7, and therefore, the Purchaser expects that TOs issued under Category 8 are 
+likely to have a more streamlined approach and level of required documentation. 
+ 
+
+================================================================================
+PAGE 23 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 23 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix A 
+Project Management 
+A.1. 
+General 
+[0130] 
+This Appendix is a template for future Task Orders (TOs). Each TO will include or may vary 
+from the below Appendix A direction/information, commensurate with the requirement.  
+A.2. 
+Project Management 
+[0131] 
+The goal of the Contractor’s Project Management is to guide the project through a controlled, 
+well-managed, visible set of activities to achieve the Purchaser’s desired outcomes and, 
+whenever possible, identify issues early; assess them accurately; and resolved them quickly, 
+in partnership with the Purchaser. 
+SOW-0041 
+The Contractor shall provide and update a Project Management Plan (PMP) to inform the 
+Purchaser about its project management approach IAW E.2.1. 
+A.2.1. 
+Risk and Issue Management 
+SOW-0042 
+The Contractor shall establish a risk management program and perform risk management 
+throughout the period of performance of the TO. A risk management plan, describing how 
+the contractor implements the risk management process, shall be submitted as part of the 
+PMP. 
+SOW-0043 
+The Contractor shall establish an issue management program and perform issue 
+management throughout the period of performance of the TO. The issue management plan 
+describing how the contractor implements the issue management process shall be submitted 
+as part of the PMP. 
+SOW-0044 
+A risk register and issue register shall be submitted regularly as part of the Project Status 
+Report (PSR) and reviewed during formal review meetings. The Contractor shall deliver both 
+risk and issue registers IAW content and format requirements provided in Appendix E. 
+A.2.2. 
+Communication 
+SOW-0045 
+Meetings, phone calls and any correspondence shall be done in English. 
+SOW-0046 
+The Contractor shall provide a monthly PSR or Service Delivery Report (SDREP) to the 
+Purchaser. The PSR and SDREP increase understanding and track progress of Phase 2 and 
+Phase 3 activities, respectively. 
+SOW-0047 
+The Contractor shall deliver the PSR and SDREP IAW content and formatting requirements 
+provided in Appendix E. 
+SOW-0048 
+Other project status content, not covered in the PSR, shall be communicated to the Purchaser 
+through the Project Collaboration Portal (PCP), by way of Purchaser-provided REACH 
+device(s). 
+A.2.3. 
+Project Collaboration Portal (PCP) 
+[0132] 
+The Purchaser will establish a NATO RESTRICTED (NR) PCP on which all relevant up to 
+NR project documentation and datasets will be maintained. 
+[0133] 
+The PCP will be created on the NR network at NCIA by the Purchaser and accessed by the 
+Contractor using the Purchaser provided REACH laptops. 
+SOW-0049 
+The Contractor shall manage the content of the PCP. 
+SOW-0050 
+The Contractor shall make available on the PCP all the data and documentation deliverables 
+within the scope of this contract as outlined in Appendix E. 
+SOW-0051 
+The Contractor shall clearly indicate for each document in the NR Project Portal whether it is 
+part of a baseline. 
+
+================================================================================
+PAGE 24 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 24 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0052 
+The description of how the PCP will be used to exchange data and documentation 
+deliverables between the Purchaser and the Contractor shall be included inside the PMP. 
+A.2.4. 
+Meetings 
+SOW-0053 
+The Contractor shall record meeting minutes and provide the minutes to the Purchaser within 
+three (3) calendar days.  
+SOW-0054 
+The minutes shall not be used as a mechanism to change the terms, conditions or 
+specifications of the Contract nor alter the design or configuration of equipment or systems. 
+SOW-0055 
+Such changes shall only be made by agreement, amendment or by authorized mechanisms 
+as set forth in the contract. 
+SOW-0056 
+The following meetings, requiring minutes, shall include: 
+SOW-0056.A Kick-Off Meeting (KOM), which will take place within four (4) weeks from TO 
+award; 
+SOW-0056.B Monthly Project Status Report Meetings (PSRM) starting from KOM. Prior to each 
+PSRM, for the performance of this TO, the Contractor shall submit a Project 
+Status Report (PSR). 
+SOW-0056.C PSA and FSA meetings IAW Appendix B.4 and B.5 respectively. 
+[0134] 
+The Purchaser reserves the right to convene ad hoc meetings, with the Contractor, when 
+necessary. 
+A.2.4.1. 
+Kick-Off Meeting (KOM) 
+SOW-0057 
+During the KOM, the Contractor shall present the initial IMPLP and include any findings 
+already gathered through Phase 1 - Discovery and Planning. The Contractor shall also 
+present estimated timelines as well as main strategy drivers along with the risks and issues 
+registers IAW SOW-0237.C. 
+SOW-0058 
+The Contractor shall include a presentation of the main requirements for Purchaser support, 
+including PFP identified in the PFP attachment. 
+SOW-0059 
+In collaboration with the Purchaser, the Contractor shall identify all NATO Information 
+associated with the execution and performance IAW SOW-0153. 
+A.2.4.2. 
+Project Status Report Meetings (PSRM) 
+SOW-0060 
+The Contractor shall coordinate and hold Project Status Report Meetings (PSRM) with the 
+Purchaser to occur once a month starting at KOM, or at the request of the Purchaser if the 
+situation requires. 
+[0135] 
+The location of the meetings will ordinarily be at one of the Purchaser’s premises. Other 
+NATO locations, or Contractor's premises may be used if both Purchaser and Contractor 
+consent. 
+[0136] 
+Video-Teleconference (VTC) may be used at PSRM in circumstances where it may be difficult 
+to otherwise ensure attendance by the required personnel. 
+SOW-0061 
+The Contractor shall submit an agenda and a Project Status Report (PSR) five (5) working 
+days prior to each meeting. 
+SOW-0062 
+Project delivery problems shall be identified, discussed and escalated with the Purchaser PM 
+promptly, and shall not be held until PSRMs. 
+SOW-0063 
+The PSRM shall: 
+SOW-0063.A Report project status and progress, ensure tactical governance of project 
+resources, processes and activities; 
+SOW-0063.B Resolve issues or conflicts within the project or escalate them; 
+
+================================================================================
+PAGE 25 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 25 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0063.C Confirm the review status of project deliverables at an early stage to provide 
+progress status assessment. 
+A.2.5. 
+Site Access Preparation 
+[0137] 
+A formal Site Access Procedure will be in place in order to de-conflict the Contractor’s 
+activities with other activities on site, and to ensure that Purchaser representatives are 
+prepared to receive the Contractor’s staff and goods.  
+SOW-0064 
+The Contractor shall be compliant with the Site Access Procedures and Security Access 
+Process relevant to the site. 
+SOW-0065 
+The Contractor’s security officer shall request access to sites when required. 
+SOW-0066 
+The Contractor shall be responsible to obtain timely approvals for administrative procedures 
+concerning site visits for Site Surveys and Site Installations by submitting a Request for Visits 
+(RFV), as needed. 
+[0138] 
+Some locations’ lead times for visit approvals can vary depending on the NATO Nation. 
+SOW-0067 
+RFV for the site access shall be submitted to the Purchaser’s (or Local) Security Office at 
+least 15 working days before the start of the on-site performance. The Purchaser will provide 
+the RFV form to the Contractor upon request (further information is found in the Contractor 
+Access to NATO Security Classification Information or Sites clause of the contract). 
+SOW-0068 
+The RFV shall identify dates and the personnel planned for all site visits including: 
+SOW-0068.A Site survey activities (if applicable); 
+SOW-0068.B Equipment delivery (if applicable);  
+SOW-0068.C Installation and integration activities. 
+SOW-0069 
+The Contractor shall comply with Site Access Procedures applicable to equipment (i.e. 
+equipment delivery, equipment check-in and equipment storage). 
+SOW-0070 
+The Contractor shall comply with national regulations and site-specific Security Access 
+Procedures, in regards to all site activities. 
+SOW-0070.A This shall include full adherence to the working hours of each site, or to the 
+windows of time allocated by each site to carry out activities under the contract. 
+SOW-0071 
+If the Contractor intends to work outside the standard working hours of a site, tasks in SOW-
+0008.A shall be used to assess the feasibility of any such activities. The outcome of that 
+assessment shall be documented in the Discovery Report (when applicable). 
+A.3. 
+Configuration Management 
+SOW-0072 
+The Contractor shall implement Configuration Management processes and procedures IAW 
+STANAG 4427 [Ref. 001] and underpinning ACMPs (ACMP-2000, ACMP- 2009, ACMP-
+2100), and ISO 10007:2017 [Ref. 002]. 
+SOW-0073 
+The Contractor shall deliver a project-specific Configuration Management Plan (CMP) IAW 
+content and format requirements provided in Appendix E. 
+A.4. 
+Quality Assurance 
+A.4.1. 
+Definitions 
+[0139] 
+Quality Assurance (QA) is a process and set of procedures intended to ensure that a product 
+or service, during its definition, design, development, test and deployment phases will meet 
+specified requirements.  
+SOW-0074 
+Unless otherwise specified in this TO, ISO 9001 standard shall apply as well as NATO’s 
+translation in AQAP 2110 for projects that design, develop and implement a solution.  
+
+================================================================================
+PAGE 26 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 26 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0075 
+The term “Purchaser Assurance Engineer (PAE)” shall apply to any of the Purchaser-
+appointed Quality Assurance Representative.  
+SOW-0076 
+The term “Quality Manager (QM)” shall apply to any of the Contractor appointed Quality 
+Assurance Representative. 
+A.4.2. 
+Introduction 
+SOW-0077 
+The Contractor shall establish, execute, document and maintain an effective Quality 
+Assurance (QA) program throughout the Contract’s lifetime.  
+SOW-0078 
+The Contractor‘s QA effort shall apply to all services and products (both management and 
+specialist) to be provided under the Contract. This includes all hardware, software, firmware, 
+services and documentation being developed, designed, acquired, integrated, maintained, or 
+used under the Contract (including deliverable and non-deliverable items like test and support 
+hardware and software), without limitation. 
+SOW-0079 
+The Contractor‘s QA efforts shall ensure that procedures are developed, implemented and 
+maintained to adequately control the design, development, production, purchasing, 
+installation, inspection, testing, configuration management and customer support of all 
+services and all products, IAW the requirements of the Contract. 
+A.4.3. 
+Roles and Responsibilities 
+SOW-0080 
+The QM shall be accountable for the provision of a Quality Assurance Plan (QAP) and 
+compliance with its defined processes.  
+SOW-0081 
+The Contractor shall submit the QAP IAW Appendix E.2.2. 
+SOW-0082 
+The Contractor, through its QM, shall be responsible for product quality control and 
+submitting, for Purchaser acceptance, products, supplies and services which conform to 
+contractual requirements. The Contractor shall maintain and, when required, deliver objective 
+evidence of this conformance. 
+SOW-0083 
+The Contractor shall ensure that all quality requirements, in this contract, are flowed down to 
+its subcontractor(s) accordingly. 
+A.4.4. 
+Quality Assurance Surveillance Plan (QASP) 
+[0140] 
+The Quality Assurance Surveillance Plan (QASP) identifies the methods and procedures the 
+Purchaser will use to ensure it receives the services/products under the Contract as identified 
+in the TO. 
+[0141] 
+The intent of this plan is to hold the Contractor accountable for quality control and to 
+encourage the Contractor to take appropriate steps to control and, when necessary, improve 
+quality. 
+SOW-0084 
+The Contractor shall be responsible to develop an efficient methodology to ensure it meets 
+or exceeds the Acceptable Quality Levels (AQLs) for each HLO/Task as outlined in the 
+Contract.  
+[0142] 
+The Purchaser intends to perform surveillance IAW the QASP provided as an attachment in 
+the TO. 
+[0143] 
+The Purchaser reserves the right to perform Quality Assurance at the subcontract level, if 
+applicable. Non-conforming services discovered with subcontractors will be addressed with 
+the Contractor for resolution. 
+A.4.5. 
+Defect Management Process 
+SOW-0085 
+The Contractor shall provide a defect reporting and management process to be applied 
+throughout the duration of the Project and to be submitted as part of the PMP. 
+SOW-0085.A The proposed process shall describe the Contractor’s approach. 
+
+================================================================================
+PAGE 27 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 27 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0085.B The Contractor shall record and classify all defects IAW the Purchaser’s 
+categorization nomenclature for severity as defined in Table 3 - Classification of 
+Defects Based on Severity, below. 
+SOW-0085.C The defect’s resolution priority shall be defined in accordance to the severity, but 
+ultimately will be determined by the order in the backlog as agreed between the 
+Contractor and the Purchaser. 
+Table 3 - Classification of Defects Based on Severity 
+Severity 
+Impact of defect on the required capability; allowed values; and suggested 
+guidelines 
+Critical 
+Must fix with highest priority. A defect that causes failure or termination of one or more 
+functions, components or the complete system, causes data corruption, jeopardizes 
+safety or security. 
+High 
+A defect that causes failure or termination of one or more functions, components or the 
+complete system. However, an acceptable alternative method exists to achieve 
+required outcomes. 
+Medium 
+A defect that causes the application to produce incorrect, incomplete or inconsistent 
+results, or some undesirable behaviour. However, an acceptable alternative method 
+exists to achieve required results. 
+Low 
+A minor or cosmetic defect that has no effect on achieving the required result. 
+ 
+[0144] 
+Project-specific defect management requirements are located in Appendix C.1.4. 
+A.4.6. 
+Non-Conforming Performance. 
+[0145] 
+The PAE will record and report, to the Purchaser Project Manager (PPM), any non-
+conforming observation. The PPM will send formal notification of the non-conformance to the 
+Contractor. The PPM will record the contract requirement, the specific deficiency to the 
+requirement, the date and time it was discovered, and have the Contractor initial the entry. 
+The Contractor will be given a timeline, after notification to correct the deficiency, IAW 
+requirements of the contract. 
+SOW-0086 
+The Contractor shall correct the problem or re-accomplish the service under supervision by 
+the PPM, as required by the PPM.  
+A.4.7. 
+Test Events 
+SOW-0087 
+The Contractor shall test and provide a live demo of the provided solutions in the Contractor 
+and Purchaser test environment(s) for each HLO. 
+SOW-0088 
+The Contractor shall plan Test Readiness Reviews (TRR), per the Purchaser approved 
+Master Test Plan (MTP), IAW Appendix E.2.5, prior to the test events. This review shall serve 
+as a gate to perform test activities. 
+SOW-0089 
+The Contractor shall configure the Purchaser test environment. 
+SOW-0090 
+The Contractor shall coordinate the following test events:  
+SOW-0090.A Security Test  
+SOW-0090.A.1 
+Tests focused on ensuring the security criteria are met, such as 
+those required for the A2SL (Appendix A.5.1) and security 
+accreditation processes (Appendix B.6.2). 
+SOW-0090.A.2 
+The Contractor’s preparation for all security tests should begin as 
+soon as possible. 
+SOW-0090.B Factory Acceptance Test (FAT) 
+SOW-0090.B.1 
+Test focused on verifying that a system functions properly and IAW 
+the SOW. Typically includes a subset of tests. 
+
+================================================================================
+PAGE 28 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 28 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0090.B.2 
+Tests conducted on Contractor provided test environment. 
+SOW-0090.C System Integration Test (SIT) 
+SOW-0090.C.1 
+Test focused on verifying integration of the different components 
+together and with any external interface IAW the SOW. 
+SOW-0090.C.2 
+Tests conducted on Purchaser provided test environment 
+ensuring that Critical Defects=0; Major Defects < 3 with a defect 
+fix plan. Refer to Table 3 - Classification of Defects Based on 
+Severity. 
+SOW-0090.D User Acceptance Test (UAT) 
+SOW-0090.D.1 
+Scenario based testing, focused on validating the system as per 
+user needs IAW the SOW.  
+SOW-0090.D.2 
+Tests conducted on purchaser production environment ensuring 
+that Critical Defects =0; Major Defects < 3 with a defect fix plan. 
+SOW-0090.E Site Acceptance Test (SAT) 
+SOW-0090.E.1 
+Test focused on ensuring that the system is installed properly on-
+site and the service meets the requirements IAW the SOW. 
+SOW-0090.E.2 
+If applicable, migration related tests are also covered under this 
+test.  
+SOW-0090.E.3 
+Tests conducted on Purchaser production environment ensuring 
+that Critical Defects =0; Major Defects < 3 with a defect fix plan. 
+SOW-0091 
+The Contractor shall provide a Test Event Report, at least one (1) week after the test event, 
+IAW Appendix E.2.5.2. 
+A.4.7.1. 
+Test Readiness Review (TRR) 
+SOW-0092 
+The Contractor shall conduct a Test Readiness Review (TRR) prior to the test events defined 
+in the MTP. 
+SOW-0093 
+The TRR shall ensure that all entry criteria for the test events have been met. 
+SOW-0094 
+Documentation that requires review by the Purchaser prior to a TRR, as defined in the Master 
+Test Plan (MTP), shall be provided for approval no less than 2 (two) weeks prior to TRR. 
+SOW-0095 
+The Purchaser will have the right to cancel the TRR and/or any formal test event if the 
+evidence demonstrates that execution of the test event will not be effective. 
+SOW-0096 
+The Contractor shall demonstrate that all the internal tests and dry runs stated in the MTP 
+are successful with test reports and results delivered to the Purchaser at least 2 (two) weeks 
+prior to start of any formal test event. 
+[0146] 
+The Purchaser will confirm that all TRR exit criteria, IAW the Purchaser approved MTP, are 
+achieved to complete the objectives of the TRR. 
+SOW-0097 
+The Contractor shall provide a TRR report to the Purchaser IAW E.2.5.1, before any 
+associated testing events are performed. 
+A.4.8. 
+Inspections 
+[0147] 
+The Purchaser reserves the right to perform Review and Quality inspections at any of the 
+Contractor (or subcontractor(s)) facilities.  
+[0148] 
+Inspection activities at subcontractor facilities do not relieve the Contractor from any 
+contractual quality responsibilities. 
+SOW-0098 
+The Contractor shall fully support the Purchaser in performing Review and Quality 
+inspections at any Contractor (or subcontractor(s)) facilities including: 
+SOW-0098.A Hosting inspection visits by Purchaser’s auditors; 
+
+================================================================================
+PAGE 29 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 29 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0098.B Making Contractor (or subcontractor personnel) available for answering 
+questions and furnishing information related to the project; 
+SOW-0098.C Allowing the Purchaser’s auditors to inspect and monitor the Contractor’s 
+processes applicable to this project. 
+SOW-0099 
+The Contractor shall transfer, to the Purchaser’s auditors, all information deemed necessary 
+to perform the activities, on its own initiative or upon the Purchaser’s request. 
+A.5. 
+Security Management 
+SOW-0100 
+Task Orders (TOs) implemented under this CSDM IDIQ may include classification levels of 
+NATO UNCLASSIFIED up to NATO COSMIC TOP SECRET.  
+SOW-0101 
+All Contractor personnel performing implementation activities on any NATO site, which 
+requires unescorted access to the site and/or access to classified information, NATO 
+Classified and above, shall have a valid NATO security clearance and an RFV should be 
+submitted.  
+SOW-0102 
+For NATO UNCLASSIFIED/NATO RESTRICTED and escorted access, a Certificate of 
+Security Obligation is sufficient, as per current local Security Access procedures. Reference 
+as per [Ref. 008] and appendix B.6.1. 
+SOW-0103 
+The Contractor shall include details concerning Security Management in the PMP to comply 
+with Part 2 (Special Provisions) Article 28 and the security instructions in Appendix B.6. 
+A.5.1. 
+Agency Authorized Software List (A2SL) 
+[0149] 
+The A2SL is a crucial tool to provide NATO, its agencies and the nations with a managed list 
+of authorized systems configuration baselines in order to assure interoperability between all 
+entities. 
+[0150] 
+The A2SL applies to all NCIA managed networks and serve as a reference for NATO Nations 
+or other NATO Agencies. 
+[0151] 
+All items listed in the A2SL, which showcases a collection of products – software, firmware, 
+and hardware – authorized for use or installation on NCIA-supported networks, has received 
+approval from the Change Advisory Board (CAB).  
+ 
+
+================================================================================
+PAGE 30 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 30 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix B 
+Work Execution 
+B.1. 
+General 
+[0152] 
+This appendix defines the overall technical-management approach applicable to work 
+performed under Lot 1 – Cybersecurity Capability Delivery. 
+[0153] 
+The provisions in this appendix establish the technical-execution baseline for Task Orders 
+(TOs) issued under the framework. 
+[0154] 
+Each TO shall identify the applicable activities, documentation, and acceptance events 
+commensurate with the requirement and scaled to the complexity of the effort. 
+[0155] 
+Activities described herein may be applied in whole or in part as defined in the TO. 
+B.2. 
+System Development and Integration 
+SOW-0104 
+The Contractor shall perform system development and integration activities in compliance 
+with the processes defined in sections 6.4 of IEEE 12207 [Ref. 003] and IEEE 1016 [Ref. 
+004]. 
+SOW-0105 
+The Contractor shall deliver the source code, including internal and external libraries, and the 
+software development environment required to allow future maintenance by the Purchaser. 
+SOW-0106 
+The Contractor shall apply a formally defined and documented object-oriented engineering 
+methodology. 
+SOW-0107 
+The Contractor shall use a Component-Based Architecture for developing the system as it is 
+expected that it will be a combination of custom-developed and off-the-shelf (whether 
+commercially available or developed for other customers). The Contractor shall design, 
+document and implement components supporting well-defined interfaces and supporting 
+reuse, encapsulation and independent deployment. 
+SOW-0108 
+The Contractor shall develop the system as a service-oriented architecture. The Contractor 
+shall identify, document and implement services that can be accessed within the system and 
+by other authorized systems. 
+SOW-0109 
+The Contractor shall utilize available core enterprise services which will be provided either 
+as components of the target operating environment or by the development of other NATO 
+systems with which the system is required to co-operate and communicate. 
+SOW-0110 
+The Contractor shall provide integration with available Functional Services which will be 
+provided either as components of the target operating environment or by the development of 
+other NATO systems with which the system is required to co-operate and communicate. 
+SOW-0111 
+The Contractor shall be responsible for integration of the system. This integration shall 
+include both the integration of the various hardware and software elements that constitute 
+the system and the integration of the system with the existing NATO systems and capabilities 
+specified in the SOW. 
+B.3. 
+Incremental Planning and Execution 
+B.3.1. 
+Increment Planning 
+SOW-0112 
+Prior to starting work related to an increment, The Contractor shall conduct an Increment 
+Start-Up meeting to present the planning artefacts to the Purchaser. 
+SOW-0113 
+The Contractor shall submit an Increment Delivery Plan (INCDP) to the Purchaser at a 
+minimum of two weeks prior to the Increment Start-up meeting.  
+SOW-0114 
+The Contractor shall not progress to increment execution until the Purchaser approves 
+related portions of the INCDP.  
+ 
+
+================================================================================
+PAGE 31 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 31 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+B.3.2. 
+Increment Release Package 
+SOW-0115 
+Once all the activities to deliver an increment have been completed, a review of the INCDP 
+and Increment Release Execution Documentation (INCRED) shall be conducted by the 
+Contractor to formally record acceptance of the incremental release. 
+SOW-0116 
+Acceptance of each increment shall be obtained through acceptance of the corresponding 
+INCRED that include the Deliverable Acceptance Report (DAR). 
+[0156] 
+In case of incomplete delivery of the increment, or lack of sufficient proof of a successful 
+delivery, the delivery will not be accepted and remaining requirements shall be added to a 
+future increment to address the deficiencies. 
+SOW-0117 
+Following a successful increment release package review, the increment release execution 
+will be complete. 
+[0157] 
+Increment acceptance, segregated by site or location, will be referred to as Site Acceptances 
+(SA). 
+SOW-0118 
+T2O services shall be initiated at SA for each respective site or location. Refer to SOW-
+0124.C. 
+B.3.2.1. 
+Increment Delivery Plan (INCDP) Revisions 
+SOW-0119 
+The Contractor shall revise the INCDP after each increment, whenever prior increment 
+activities inform the need to do so (e.g.: Lessons identified or additional requirements to 
+address deficiencies for past increments. 
+SOW-0120 
+The Contractor shall update the INCDP as follows: 
+SOW-0120.A Provide evidence to the Purchaser of the next increment planning by submitting 
+a new revision of the INCDP. 
+SOW-0120.B Seek Purchaser approval of the new revision of the INCDP prior to starting any 
+subsequent increment. 
+B.4. 
+Provisional System Acceptance (PSA) 
+SOW-0121 
+PSA is achieved at the point in which the Purchaser acknowledges in writing that, prima 
+facie, the Contractor has met all requirements and operational capability has been 
+achieved for each corresponding system or service required. 
+SOW-0122 
+The Contractor shall ensure the following project-specific criteria are met for each 
+corresponding system or service required: 
+SOW-0122.A [For information, this section will list the TO’s exit criteria for PSA.] 
+[0158] 
+The final increment release for each required system or service serves as a milestone 
+that triggers the PSA acceptance review process. 
+SOW-0123 
+The Contractor shall convene an PSA acceptance review with the Purchaser to conclude that 
+all SOW-0122 requirements are complete and for each incremental delivery when applicable. 
+SOW-0123.A The Contractor shall request each PSA review in writing, to the Purchaser, and 
+propose a date to conduct the PSA review meeting. 
+SOW-0123.B The Contractor shall provide a PSA Report for each requirement, or group of 
+requirements, for Purchaser approval. 
+SOW-0123.C The PSA Report shall include: 
+SOW-0123.C.1 
+A checklist which confirms resolution of all SOW-0122 
+requirements. 
+SOW-0123.C.2 
+Supporting evidence for meeting acceptance criteria; 
+
+================================================================================
+PAGE 32 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 32 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0123.C.3 
+Requirements traceability showing which requirements have been 
+delivered, in which increment release(s), and their completion 
+statuses. 
+B.5. 
+Final System Acceptance (FSA) 
+SOW-0124 
+FSA is achieved at the point in which the Purchaser acknowledges in writing that, prima facie, 
+the Contractor has:  
+SOW-0124.A Met all defined obligations and all required systems and/or services have 
+received PSA acceptance. 
+SOW-0124.B Resolved all non-conforming observations and deficiencies, noted during all PSA 
+reviews and T2O surveillance activities. 
+SOW-0124.C Successfully delivered all T2O services after PSA acceptance(s). 
+SOW-0125 
+The Contractor shall convene an FSA acceptance review with the Purchaser to conclude that 
+requirements are met. 
+SOW-0125.A The Contractor shall request an FSA review in writing to the Purchaser and 
+propose a date to conduct the FSA review meeting. 
+SOW-0125.B The Contractor shall provide an FSA Report, which shall confirm closure of all 
+tasks and activities in Phase 2 and resolution of all previously identified non-
+confirming observations and deficiencies. 
+B.6. 
+Security 
+B.6.1. 
+Security Requirements 
+SOW-0126 
+The Contractor shall comply with the applicable NATO security policies in “Security Within 
+NATO and Supporting Directives” [Ref. 008] including: 
+SOW-0126.A The NATO Security Policy for Industry [Ref. 009], Directive of Classified Projects 
+and Industrial Security; Annex 1 Appendixes 4 and 5. 
+B.6.2. 
+Security Accreditation  
+[0159] 
+The objective of security accreditation is to ensure that an adequate level of protection is 
+achieved and maintained throughout the life cycle of the project outcome. 
+[0160] 
+In order to achieve this, the proposed solution will undergo a NATO security accreditation 
+process and obtain approval from the relevant NATO Security Accreditation Authority (SAA).  
+SOW-0127 
+The Contractor shall support the security accreditation of the life cycle of its solution’s 
+Communications and Information System (CIS) inputs. 
+SOW-0128 
+The Contractor shall perform and support all testing activities, identified by the Purchaser 
+during performance IAW [Ref. 009] (C-M(2002)49-REV1 20 Nov 2020); this includes 
+providing security test verification reporting in coordination with the Purchaser. 
+SOW-0128.A This reporting includes the coordinated completion of the following Purchaser-
+provided documents: 
+SOW-0128.A.1 
+CIS Description 
+SOW-0128.A.2 
+Security Accreditation Plan 
+SOW-0128.A.3 
+Cloud Security Policy Requirements Traceability Matrix (RTM) 
+SOW-0128.A.4 
+Security Risk Assessment (SRA) report 
+SOW-0128.A.5 
+System-Specific Security Requirements Statement 
+SOW-0128.A.6 
+System Interconnection Security Requirements Statement 
+SOW-0128.A.7 
+Security Operating Procedures 
+
+================================================================================
+PAGE 33 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 33 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0128.A.8 
+Security Test and Validation Plan (STVP) 
+SOW-0128.A.9 
+Security Test and Verification Report 
+B.6.3. 
+Cyber Security 
+SOW-0129 
+The Contractor shall provide all the documentation and support actions required to complete 
+the NATO cyber defence process for the proposed solution. 
+SOW-0130 
+The Contractor shall provide security training, as appropriate, on the proposed solution(s) 
+security tools, to the Purchaser’s security engineers, to ensure the solution is compatible with 
+the Purchaser’s capabilities. 
+SOW-0131 
+The Contractor shall ensure the proposed cybersecurity solutions allow the Purchaser to 
+extend and maintain the solution throughout service delivery. 
+B.6.4. 
+Safeguarding of NATO RESTRICTED (NR) Information 
+[0161] 
+The Contractor shall safeguard NR information IAW [Ref. 010], NATO Security Policy, C-M 
+(2002)49, and its supporting directives. 
+SOW-0132 
+When handling and/or storing NR information, The Contractor shall appoint an individual of 
+suitable seniority who shall act as the Security Officer (SO) of the facility with responsibility 
+for ensuring the protection of NR information IAW B.6.4 and any other additional 
+requirements advised by the Purchaser.  
+SOW-0132.A The SO shall also act as the point of contact with the Purchaser or, if applicable, 
+with the National Security Authority (NSA) or Designated Security Authority 
+(DSA). 
+B.6.4.1. 
+Personnel Security 
+[0162] 
+A Personnel Security Clearance (PSC) is not required for access to information classified 
+NR.  
+SOW-0133 
+Individuals who require access to NR information shall: 
+SOW-0133.A be briefed on security procedures and their responsibilities by the nominated SO,  
+SOW-0133.B have a need-to-know and acknowledge in writing that they fully understand their 
+security responsibilities and the consequences if information passes into 
+unauthorised hands either by intent or through negligence.  
+SOW-0134 
+The SO shall retain a record of the acknowledgement of responsibilities by the Contractor’s 
+employees. 
+B.6.4.2. 
+Physical Security 
+SOW-0135 
+NR information classified NR shall be stored in a locked cabinet or Office Furniture (e.g. office 
+desk drawer) within an Administrative Zone, Class I Security Area, or Class II Security Area. 
+Information classified NR may also be stored in a locked cabinet, vault, or open storage area 
+approved for information classified NATO Classified (NC) or higher shall be stored in a locked 
+container that deters unauthorised access; such as a locked desk or cabinet, or in a room or 
+area to which access is controlled (hereinafter referred to as Administrative Zone1). 
+SOW-0136 
+NR information shall be handled in Administrative Zones or National equivalent to Class I or 
+II security areas. NR information may be also held under personal custody. 
+ 
+1 An Administrative Zone may be established around or leading up to NATO Class I or Class II security areas. Such a zone 
+requires a visibly defined perimeter within which the possibility exists for the control of individuals and vehicles. Only information 
+classified up to and including NR shall be handled and stored in Administrative Zones. 
+
+================================================================================
+PAGE 34 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 34 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+B.6.4.3. 
+Security of Information 
+[0163] 
+Unless a NATO Nation has specifically mandated contractors under their jurisdiction to do 
+so, NR information is not required to be individually recorded or processed through a Registry 
+System. 
+[0164] 
+Access to NR information will be granted only to personnel involved in the contract who fulfil 
+the conditions IAW SOW-0133. 
+[0165] 
+Documents, extracts, and translations of information classified NR may be reproduced by 
+individuals authorised for access to the information and on equipment with controlled access. 
+[0166] 
+NR information shall be physically destroyed in such a manner that ensures it cannot be 
+reconstructed in full or in part. 
+SOW-0137 
+NR information shall be physically destroyed in such a manner that ensures it cannot be 
+reconstructed in full or in part. 
+SOW-0138 
+Destruction of reproduction equipment utilising electronic storage media shall be in 
+accordance with the applicable requirements in B.6.4.5. 
+SOW-0139 
+Information classified NR shall, as a minimum, be transmitted in a single opaque envelope 
+or wrapping. The markings on the package shall not reveal that it contains information 
+classified NR. 
+SOW-0140 
+NR information carried within the perimeter of the site or establishment shall be covered in 
+order to prevent observation of its contents. 
+SOW-0141 
+The carriage of NR material shall, as a minimum, be in a single opaque envelope or packing 
+(no marking shall be visible on the outer envelope) and may be: 
+A. 
+Moved by postal or commercial services; 
+B. 
+Carried by Contractor’s personnel; or 
+C. 
+Transported as freight by commercial services. 
+SOW-0142 
+NR material/data shall not be released to entities not involved in the contract without the prior 
+approval of the contracting authority. 
+SOW-0143 
+Any Incident, which has or may lead to NR information being lost or compromised shall 
+immediately be reported by the SO to the Contracting Authority. 
+B.6.4.4. 
+Subcontracting 
+SOW-0144 
+Subcontracts shall not be let without the prior approval of the Contracting Authority. 
+SOW-0145 
+Subcontractors shall be contractually obliged to comply with the provisions of this document 
+and any other additional security requirements issued by the Contracting Authority. 
+SOW-0146 
+The Contractor and their subcontractors under the jurisdiction of a NATO Nation requiring by 
+their national laws and regulations notification of contracts involving NR shall notify their 
+NSA/DSA about any such contracts they have been awarded. 
+SOW-0147 
+Visits involving NR information will be arranged directly between the SO responsible for the 
+visitor and the SO of the facility to be visited without formal requirements. The SO of the 
+facility to be visited should be asked if a request for visit is required to be provided to its 
+NSA/DSA and if so, the SO of the facility to be visited should submit a visit request to its 
+NSA/DSA on behalf of the visitor. However, visitors are not required to hold a PSC. 
+B.6.4.5. 
+Handling of NATO RESTRICTED Information on Communications and Information Systems 
+(CIS) 
+SOW-0148 
+Security accreditation shall be performed by the National Security Accreditation Authority 
+(SAA) (or their delegated SAA) for the Contractor’s CIS that are used to handling (store, 
+
+================================================================================
+PAGE 35 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 35 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+process or transmit) NATO RESTRICTED (NR) information. The security accreditation 
+process shall ensure that the NATO’s minimum security standards2 are met. 
+SOW-0149 
+This contract security clause contains the rules and regulations that shall be applied by the 
+contractor’s SO or other appropriate officer to address and satisfy the minimum security 
+requirements for the protection of NR information received or produced by the contractor as 
+a result of the contract. This clause includes specific provisions to be satisfied by the 
+contractor under delegation from the Contracting Authority for the accreditation of the 
+contractor’s CIS handling NR information.  Under this delegated authority the contractor shall 
+provide the Contracting Authority with a written statement of compliance confirming that its 
+CIS has been accredited in compliance with the minimum requirements specified below. This 
+written statement may be included in the contractor’s response in acknowledgement of the 
+receipt and requirements of the Security Aspects Letter associated with the contract. 
+SOW-0150 
+It is the responsibility of the contractor to implement these minimum security requirements 
+when handling NR on its CIS. 
+ 
+SOW-0151 
+The SO shall assess and verify the compliance of the CIS over its entire life-cycle, in order 
+to ensure that it continues to be consistent with the requirements of this document. 
+ 
+SOW-0152 
+The following describes the minimum security requirements for handling NR information on 
+contractors’ CIS that shall be met: 
+A. 
+Identification and Authentication 
+A.1. 
+An up-to-date list of authorised users shall be maintained by security 
+management staff. 
+A.2. 
+Credentials shall be established and maintained to identify authorised users. 
+A.3. 
+Users shall themselves authenticate to, and be authenticated by, the system 
+before any access to the CIS will be granted. 
+A.4. 
+Passwords shall be a minimum of 9 characters long and shall include numeric 
+and “special” characters (if permitted by the system) as well as alphabetic 
+characters; 
+A.5. 
+Passwords shall be changed at least every 180 days. Passwords shall be 
+changed as soon as possible if they have, or are suspected to have been 
+compromised or disclosed to an unauthorised person. 
+A.6. 
+The re-use of a number of previous passwords shall be denied. 
+A.7. 
+The system shall provide only limited feedback information to the user during the 
+authentication process. 
+A.8. 
+Accounts that are no longer required shall be locked or deleted. 
+A.9. 
+When the authentication of the person is not enforced by physical security 
+measures surrounding the location where the system is installed (e.g. 
+perimeter/building security) or by non-technical security measures surrounding 
+the office areas where components of system are located (e.g. server rooms, 
+user workstation areas), two-factor authentication shall be used. 
+B. 
+Access Control 
+B.1. 
+The identification and authentication data shall be used by the system to 
+determine user privileges, in accordance with the access control requirements set 
+out in the security-related documentation. 
+B.2. 
+From the user account only, it shall be possible for the security management staff 
+to identify the specific user and/or roles. 
+ 
+2 As described in [Ref. 008] its supporting Directives on CIS Security 
+
+================================================================================
+PAGE 36 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 36 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+B.3. 
+Mechanisms shall be implemented to restrict access to only that information to 
+support a given project or contract, taking into account the need-to-know 
+principle. 
+B.4. 
+Access to security and system information shall be restricted to only authorised 
+security and system administrators. 
+B.5. 
+Access privileges shall be implemented to restrict the type of access that a user 
+may be permitted (e.g., read, write, modify, and delete). 
+B.6. 
+The system (e.g. Operating System) shall lock an interactive session after a 
+specified period of user inactivity by clearing or overwriting display devices, 
+making the current contents unreadable and by disabling any user’s data 
+access/display devices other than unlocking the activity of the session. 
+B.7. 
+The system shall allow user-initiated locking of the user’s own interactive session 
+by clearing or overwriting display devices, making the current contents 
+unreadable and by disabling any user’s data access/display devices other than 
+unlocking the activity of the session. 
+B.8. 
+Security mechanisms and/or procedures to regulate the introduction or 
+connection of removable computer storage media (for example USB, mass 
+storage devices, CD-RWs) to user workstations/portable computing devices shall 
+be implemented. 
+C. 
+Security Audit 
+C.1. 
+An audit log shall be generated and maintained. System Level, Application Level 
+and User Level events shall be included in the log, as required by the relevant 
+Security Authority as a result of a Risk Assessment. For each of the auditable 
+events, it shall associate individual user identities to those events, and shall 
+include date and time of the event, type of event, user identity, and the outcome 
+(success or failure) of the event. The following events shall always be recorded: 
+C.2. 
+all log on attempts whether successful or failed; 
+C.3. 
+log off (including time out where applicable); 
+C.4. 
+the creation, deletion or alteration of access rights and privileges; 
+C.5. 
+the creation, deletion or alteration of passwords. 
+C.6. 
+The audit trail and associated archive shall be protected from unauthorised 
+deletion and/or modification; it shall be presented in human readable format 
+either directly (e.g., storing the audit trail in human-readable format) or indirectly 
+(e.g., using audit reduction tools) or both. 
+C.7. 
+Access to audit information shall be controlled; access permissions shall be 
+established to permit access only by the appropriate security management staffs. 
+C.8. 
+The audit data shall be retained for a period agreed by the Contracting Authority, 
+based, where appropriate, on the requirements established by the NSA or DSA. 
+C.9. 
+A means shall be available to analyse and review system activity and audit data, 
+looking for possible or real security violations (analysis may work in support of 
+intrusion detection/ automatic response to an imminent security violation). 
+D. 
+Protection Against Malicious Software 
+D.1. 
+Virus/malicious code detection software shall be installed on all servers, portable 
+computing devices and workstations dependant upon the vulnerability of the 
+underlying operating system environment. It shall be configured to automatically 
+check on the introduction of removable media (e.g., CDs, USB mass storage 
+devices, flash memory). 
+D.2. 
+The virus/malicious code detection software shall be regularly updated. 
+E. 
+Mobile Code 
+E.1. 
+The source of the mobile code shall be appropriately verified. 
+E.2. 
+The integrity of the mobile code shall be appropriately verified. 
+
+================================================================================
+PAGE 37 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 37 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+E.3. 
+All mobile code shall be verified as being free from malicious software. 
+E.4. 
+Available technical measures shall be enabled to ensure the use of mobile code 
+is appropriately managed. For example, Microsoft Office applications and Internet 
+Browser applications shall be configured to control import/acceptance of mobile 
+code as well as use and creation of mobile code. 
+F. 
+Availability 
+F.1. 
+Security measures ensuring availability of NR information shall be implemented 
+when required by the Contracting Authority. 
+G. 
+Import/Export of Data 
+G.1. 
+Data transfers between machines, virtual or physical, in different security 
+domains shall be controlled and managed to prevent the introduction of NR data 
+to a system not accredited to handle NR data. 
+G.2. 
+All data imported to or exported from the CIS shall be checked for malware. 
+H. 
+Configuration Management 
+H.1. 
+A detailed hardware and software configuration control system shall be available 
+and regularly maintained. 
+H.2. 
+Configuration baselines shall be established for servers, LAN Components, 
+Portable Computing Devices and workstations. 
+H.3. 
+Configuration checks shall be made by appropriate Security Management staff on 
+hardware and software to ensure that unauthorised hardware and software has 
+not been introduced. 
+H.4. 
+An inventory of hardware and software should be maintained, with equipment 
+and cabling labelled as part of the inventory. 
+H.5. 
+The configuration of the security enforcing and security relevant functions of the 
+operating system shall only be subject to change by a limited number of 
+authorised system and security administrators. 
+H.6. 
+The security configuration of the operating system shall be maintained with the 
+implementation of the appropriate security patches and updates. Regression 
+Aspects i.e. any potential adverse effects of the modification on existing security 
+measures, shall be considered and appropriate action taken. 
+H.7. 
+The installation and configuration of application software with security relevant or 
+security-enforcing functions shall be subject to a limited number of authorised 
+system and security administrators. 
+H.8. 
+The configuration of the operating system shall be subject to periodic checks to 
+ensure its security compliance. 
+H.9. 
+Changes to the system or network configuration shall be assessed for their 
+security implications/impacts. 
+H.10. The Basic Input/Output System (BIOS) or similar firmware shall be protected in 
+order to protect access to the system's password data.   
+I. 
+Security Management 
+I.1. 
+Mechanisms shall be implemented which manage security data and functions; 
+only defined authorised users (or roles) may perform security functions and 
+access security relevant data. 
+I.2. 
+The compromise or suspected compromise of NR information shall be 
+immediately reported for inspection and investigation purposes, through the SO, 
+to the Contracting Authority and, if required by national laws and regulations, to 
+the relevant NSA or DSA. 
+J. 
+Approved Products 
+J.1. 
+An approved product is one that has been approved for the protection of NR 
+information either by NATO or by the National CIS Security Authority (NCSA) of a 
+NATO Nation or in accordance with national laws and regulations. 
+
+================================================================================
+PAGE 38 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 38 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+J.2. 
+The relevant NSA, NCSA or DSA shall be consulted, through the Contracting 
+Authority, to determine, whether approved products shall be used, unless already 
+defined by the NATO policies or equivalent national laws and regulations. 
+K. 
+Security Testing 
+K.1. 
+The system shall be subject to initial and periodic security testing to verify that 
+security measures work as expected. 
+L. 
+Transmission Security 
+L.1. 
+NR information transmitted over a CIS not accredited to handle NR information 
+(e.g. Internet) shall be encrypted using approved cryptographic products. 
+M. Wireless Lan 
+M.1. The range of Access Points shall be set to minimise exposure to external attacks, 
+special attention shall be given to the selection of antennae, their location, power 
+and signal propagation. 
+M.2. NR information transmitted over a wireless connection shall be encrypted using 
+an approved cryptographic product. 
+N. 
+Virtualisation 
+N.1. 
+When existing systems are combined using a virtualisation product, the 
+accreditation of each of the systems shall be reviewed to ensure that any 
+mitigations and assumptions previously made are still appropriate. 
+N.2. 
+A deployed virtualisation product itself shall be treated as at least the highest 
+Protective Marking of any of its virtual machines (i.e. NR). 
+N.3. 
+Virtual Machines shall be appropriately configured and managed. System 
+patching, administration of accounts, and maintenance of anti-virus software, 
+shall all be performed as if the machine were a physical machine. The host-
+operating machine shall also be correctly configured and maintained. 
+N.4. 
+Network routing provided internally by the virtualisation product to connect virtual 
+machines shall not be considered as a security measure. For example, a firewall 
+shall not be virtualised. 
+N.5. 
+The administrative interface for the hypervisor, shall only be used for 
+administration of the hypervisor, and shall not be used for the normal 
+administration of services provided by the virtual machines. 
+N.6. 
+Access to the hypervisor functions shall be appropriately controlled. 
+N.7. 
+The ability to “cut-and-paste” between virtual machines shall be appropriately 
+configured and controlled. 
+N.8. 
+The ability to create virtual machines shall be appropriately configured and 
+controlled. 
+N.9. 
+Virtual Machines shall be suitably de-commissioned after use. 
+N.10. Software based virtual networks created between virtual machines shall be 
+appropriately configured, controlled and monitored. 
+N.11. Virtual Servers and Virtual Workstations shall not be located on the same 
+physical host. 
+N.12. Virtual machines operating in different areas of the system architecture shall not 
+be located on the same physical host, for example, virtual machines operating in 
+a De-Militarised Zone (DMZ) shall not be located on the same physical host as 
+those operating in the LAN. 
+N.13. The management of the Virtualisation infrastructure shall be appropriately 
+controlled. Only Virtual Management, patch management, anti malware and 
+Active Directory communication mode shall be allowed. 
+N.14. Management of the Virtualisation infrastructure shall be performed via a 
+dedicated Administrative account. 
+
+================================================================================
+PAGE 39 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 39 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+N.15. The Storage Area Network (SAN) used for Virtualisation shall be isolated and 
+only accessible by the physical host. 
+N.16. The SAN used to host Virtualisation operating at different security classifications 
+shall be isolated onto separate Logical Unit Numbers. 
+N.17. Modifications to the ‘Master Copy/Version’ of a Virtual Machine shall be 
+appropriately controlled. 
+N.18. Network cards shall not be shared across Virtual Machines that are operating in 
+different Security Domains. 
+O. 
+Interconnections to a CIS Not Accredited to Handle NR Information 
+O.1. 
+Security requirements, specific to interconnection scenarios, are listed in the 
+latest versions of the NATO documents entitled “INFOSEC Technical and 
+Implementation Directive for the Interconnection of Communications and 
+Information Systems (CIS)” (current reference AC/322-D/0030-REV5) and 
+“Supporting Document on the Interconnection of NR Communications and 
+Information Systems (CIS) to the Internet” (current reference AC/322-
+D(2010)0058). These Directives may be obtained from the Contracting Authority. 
+O.2. 
+Interconnection to another CIS, especially the internet, will significantly increase 
+the threat to a contractor’s CIS and therefore the risk to the security of the NR 
+information handled by the contractor’s CIS. A security risk assessment shall be 
+performed to identify the additional security requirements that need to be 
+implemented as part of the security accreditation process. Security requirements 
+can also be found in the latest version of the NATO document entitled “Technical 
+and Implementation Directive on CIS Security (current reference AC/322-D/0048-
+REV3). This Directive may be obtained from the Contracting Authority. 
+O.3. 
+When performed, the security risk assessment shall be included with the 
+statement of compliance to the Contracting Authority. 
+P. 
+Disposal of IT Storage Media 
+P.1. 
+For IT storage media that has at any time held NR information the following 
+sanitisation shall be performed to the entire storage media prior to disposal: 
+P.1.A EEPROM and Flash Memory (e.g. USB sticks, SD cards, solid state drives, 
+hybrid hard drives): 
+P.1.B overwrite with random data at least three times, then verify storage content 
+matches the random data; 
+P.1.C Magnetic Media (e.g. hard disks): overwrite or degauss; 
+P.1.D Optical Media (e.g., CDs and DVDs): shred or disintegrate into pieces of 
+10mm2 or less; 
+P.1.E Other storage media: seek security requirements from the Security 
+Accreditation Authority. 
+Q. 
+Portable Computing Devices (laptops, tablets, etc) 
+Q.1. 
+Portable computing devices not using approved encryption shall only be used or 
+stored in an appropriately secure location. Portable computing devices and drives 
+containing NR information that do not use approved encryption shall not be taken 
+outside the contractor’s premises unless held under personal custody. The term 
+“drives” includes all removable media. Any authentication token and/or 
+password(s) associated with the encryption product shall be kept separate from 
+portable computing devices whenever it is not in use, left unattended or in transit. 
+R. 
+Physical Security of CIS Handling NR information 
+R.1. 
+Areas in which CIS are installed to display, store, process, or transmit NR 
+information shall be established, as a minimum, as Administrative Zones. For 
+mobile solutions (e.g. laptop) used outside of Administrative Zones, the user shall 
+ensure that the displayed content is protected in a way that NR information is not 
+exposed to unauthorised individuals. 
+
+================================================================================
+PAGE 40 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 40 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+R.2. 
+CIS areas housing servers, network management system, network controllers 
+and communications controllers should be established as separate and controlled 
+areas with an appropriate access control system. Access to these CIS areas 
+should be limited to only specifically authorised persons. 
+S. 
+Security of NR Removable Computer Storage Media 
+S.1. 
+Removable computer storage media containing NR information are required to be 
+labelled with that classification marking. Measures shall be in place to prevent 
+unauthorised access to NR removable computer storage media in order to 
+maintain the need-to-know principle. 
+T. 
+Use of CIS Equipment Privately Owned by Contractor’s Personnel 
+T.1. 
+The use of privately-owned equipment of contractor’s personnel (hardware and 
+software) for processing NR information shall not be permitted. 
+U. 
+CIS Users’ Responsibilities 
+U.1. 
+CIS users (e.g. end users, administrators) involved in the handling of NR 
+information within the CIS shall be made aware of their responsibilities and the 
+procedures to be followed. The responsibilities and the procedures to be followed 
+shall be documented and acknowledged by CIS users in writing. 
+V. 
+Advice 
+V.1. 
+Advice or clarification of the provisions of this contract security clause shall be 
+obtained from the Contracting Authority. 
+W. Audit/Inspection 
+W.1. At the request of the contracting authority or relevant NSA/DSA/SAA, the 
+contractor shall provide evidence of compliance IAW B.6.4 and permit an audit of 
+inspection of the Contractors processes and facilities by representatives of the 
+contracting authority or the contractors NSA/DSA or relevant NATO security 
+authorities to ensure compliance with these requirements. 
+B.6.5. 
+NATO Information Protection 
+SOW-0153 
+The Contractor shall identify all NATO Information associated with the execution and 
+performance of this contract. KOM IAW A.2.4.1, the Contractor and Purchaser Project 
+Manager shall identify and affirm marking requirements for all NATO Information to be 
+provided to the Contractor, and/or to be developed by the Contractor, associated with the 
+execution and performance of this contract.   
+SOW-0154 
+The Contractor shall track all NATO Information associated with the execution and 
+performance of this contract. The Contractor shall document, maintain, and upon request, 
+provide to the Purchaser, a record of subcontractors, Contractors, and/or suppliers who will 
+receive or develop NATO Information and associated with the execution and performance of 
+this contract. 
+SOW-0155 
+The Contractor shall restrict unnecessary sharing and/or flow down of NATO Information 
+associated with the execution and performance of this contract – in accordance with NATO 
+marking and dissemination requirements and based on a ‘need-to-know’ to execute and 
+perform the requirements of this contract.   
+SOW-0156 
+The contractor shall develop and store all NATO technical data (e.g., source code) in a secure 
+facility.  The contractor shall prevent computer software, in the possession or control of non-
+NATO entities on non-NATO information systems, from having connections to the network 
+through segregation control (e.g., firewall, isolated network, etc.). 
+SOW-0157 
+The Contractor shall flow down the requirements of this clause to their subcontractors, 
+Contractors, and/or suppliers. 
+ 
+ 
+
+================================================================================
+PAGE 41 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 41 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+B.6.6. 
+Cyber Incident Management Plan (CIMP) 
+SOW-0158 
+The Contractor shall deliver a Cyber Incident Management Plan (CIMP) that is aligned to 
+cyber security controls IAW [Ref. 008] and Appendix E.5. 
+SOW-0159 
+The Contractor shall create, maintain, and operate a formal incident response and forensic 
+capability for protection of NATO Information residing on non-NATO Information Systems. 
+The Contractor shall include the subcontractors and suppliers that perform support work that 
+involves NATO Information.  
+
+================================================================================
+PAGE 42 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 42 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix C 
+Service Delivery Management  
+C.1. 
+General 
+[0167] 
+This appendix defines the framework for managing the delivery and performance of ongoing 
+or recurring cybersecurity services under Lot 1 – Cybersecurity Capability Delivery. 
+[0168] 
+These provisions apply to Task Orders (TOs) that include service-delivery elements such as 
+managed, operated, or sustained capabilities. 
+[0169] 
+Each TO shall define the applicable service-management processes, service levels, and 
+performance metrics commensurate with the requirement and scaled to the complexity and 
+criticality of the service. 
+[0170] 
+Only those processes and controls relevant to the specific TO shall apply. 
+C.1.1. 
+Service Management Framework 
+SOW-0160 
+The Contractor shall implement service management consistent with recognized frameworks 
+(e.g., ITIL, ISO 20000) unless otherwise directed. 
+SOW-0161 
+The Contractor shall maintain documented procedures covering the processes identified 
+below. 
+SOW-0162 
+The level of process formality and tool integration shall be tailored to the TO scope. 
+C.1.2. 
+Support to Transition To Operations (T2O) 
+SOW-0163 
+The Contractor shall provide T2O services for each increment of the solution’s 
+implementation, once the Purchaser has formally accepted them (e.g.: PSA and SA). 
+SOW-0164 
+The Contractor shall ensure that T2O services end at FSA. 
+SOW-0165 
+The provided T2O services shall cover all software, services and Documentation, Data and 
+Databases (DDD) specifically provided by the Contractor for the purposes of the subject 
+project. 
+SOW-0166 
+The Contractor shall ensure that the duration of the provided software licenses cover the 
+entire T2O period (until FSA). 
+SOW-0167 
+The Contractor’s provided software licenses shall be issued and registered under the NCIA 
+account. 
+C.1.3. 
+Contractor Service Desk 
+SOW-0168 
+The Contractor shall provide a service desk to establish a single Point of Contact (POC) 
+during regular business hours between the Purchaser and the Contractor. 
+SOW-0169 
+The Contractor’s provided service desk shall encompass the support to incident 
+management, service request management, knowledge management, and reporting. 
+SOW-0170 
+The Contractor shall deliver both off-site and onsite activities, the latter delivered only when 
+Contractor’s SMEs have to be physically dispatched to Purchaser’s facilities to manage 
+incidents and fulfil service requests that cannot be resolved off-site only. 
+SOW-0171 
+In all cases, The Contractor shall provide support at technical centres located strictly inside 
+NATO countries’ boundaries and by staff who are nationalized citizens of NATO member 
+nations. 
+SOW-0172 
+The Contractor shall establish and manage specific agreements with the original equipment 
+manufacturer (OEM)/Contractors of the provided solution aimed to achieve the service levels 
+IAW Appendix C.1.4 to C.1.7. 
+
+================================================================================
+PAGE 43 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 43 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0173 
+The Contractor shall not delegate the achievement of the service levels IAW C.1.4 to C.1.7 
+to OEM/Contractors, unless agreed by the Purchaser on a case by case basis for practicality 
+reasons. 
+C.1.4. 
+Support to Defect Management 
+[0171] 
+Within the framework of the subject contract: 
+[0171].A 
+A defect may result in an unplanned interruption to the service or reduction in the 
+quality of service provided by the Purchaser to the final Customer; 
+[0171].B 
+The Contractor is requested to support the Purchaser to manage interruptions 
+induced by software failure of the provided solution. 
+SOW-0174 
+In case of any software failure of the provided solution which results in a defect, The 
+Contractor shall guarantee the service levels in Table 4 - T2O Services, Software Service 
+Levels. 
+Table 4 - T2O Services, Software Service Levels 
+Software failure severity 
+SW On-site 
+intervention time3 
+SW Resolution 
+time4 
+SW Patch 
+implementation 
+time5 
+Critical 
+ 
+ 
+ 
+High 
+ 
+ 
+ 
+Medium 
+ 
+ 
+ 
+Low 
+ 
+ 
+ 
+SOW-0175 
+There may be special circumstances (e.g. delay in delivery a new software patch by the 
+OEM/Contractor, outside of Contractor’s control) where the times in Table 4 - T2O Services, 
+Software Service Levels cannot be met by the Contractor. In such cases, The Contractor 
+shall provide an official statement, a corrective action plan and proof demonstrating that 
+aforementioned situations are outside of Contractor’s control and there is no negligence on 
+Contractor’s side such as unsatisfactory OEM/Contractor agreements, or delays in creating 
+the cases or placing the orders. 
+SOW-0176 
+For such special circumstances, the Purchaser will review the data provided by the 
+Contractor and may grant an extension to the resolution period based on the merits of each 
+case. The Contractor shall comply with the Purchaser’s final decision on the matter. 
+SOW-0177 
+In case of a defect of an item installed onto the NATO SECRET network and hosting non-
+volatile storage media devices (including TEMPEST tested items), the failed item will be 
+returned to the Contractor for repair or replacement only after removing such media devices 
+(breaking the TEMPEST seals, if applicable and necessary), that will be disposed in 
+accordance with INFOSEC AC/322-D(2012)011 “Technical Implementation Directive on 
+Downgrading, Declassification and Destruction of System Equipment and Storage Media”. 
+ 
+ 
+ 
+3  
+The SW On-site intervention time is counted from the time the Purchaser has raised the claim, to the time the Contractor 
+has either arrived on-site for the intervention or provided evidence that the failure can be remotely addressed without the 
+need for on-site intervention. 
+4  
+The SW Resolution time is counted from the time the Contractor has arrived on-site for the intervention (or provided 
+evidence that the failure can be remotely addressed without the need for on-site intervention), to the time Contractor has 
+accomplished one of the following activities: troubleshooting and solve the SW failure; troubleshooting and apply a 
+workaround waiting for patch implementation; or troubleshooting and find out the HW failure to be solved by Purchaser. 
+5  
+The SW Patch implementation time is counted from the time the need of the patch has been identified, to the time the 
+patch has been delivered to the Purchaser. 
+
+================================================================================
+PAGE 44 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 44 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+C.1.5. 
+Service Request Management 
+[0172] 
+A Service Request is a request from the Purchaser or a Purchaser’s authorized 
+representative that initiate a service action relevant to: 
+[0172].A 
+Request of technical support; 
+[0172].B 
+Product Baseline (PBL)6 Documents, Data and Databases (DDD) updates to 
+address any changes during the T2O period. 
+SOW-0178 
+In case of any service request, The Contractor shall guarantee the services levels in Table 5 
+- T2O Services, Technical Support Service Levels. 
+Table 5 - T2O Services, Technical Support Service Levels 
+Severity of the service 
+request 
+Critical 
+High 
+Medium 
+Low 
+Service request fulfilment 
+ 
+ 
+ 
+ 
+SOW-0179 
+The Contractor shall provide updated DDD within ten (10) working days upon Purchaser's 
+request. 
+Table 6 - T2O Services, PBL DDD Updates Service Levels 
+Severity of the DDD 
+discrepancy 
+Critical 
+High 
+Medium 
+Low 
+Implementation time 
+ 
+ 
+ 
+ 
+C.1.6. 
+Knowledge Management 
+SOW-0180 
+The Contractor shall deliver continuous advice and pro-active communications to the 
+Purchaser in order to inform: 
+SOW-0180.A Any changes (e.g. software updates released by COTS Contractors to fix bugs) 
+that might impact the provided solution; 
+SOW-0180.B End of Life / End of Support (EOL/EOS) dates, relevant to any of the software 
+composing the delivered solution. 
+SOW-0180.C Any discrepancies discovered on DDD of the provided PBL, while they are 
+regularly used during the T2O period. 
+C.1.7. 
+Reporting 
+[0173] 
+The T2O services will be triggered by claims raised by the Purchaser, which can generate 
+support service requests related to either occurrence of a failure, discrepancies on the 
+Contractor’s provided technical documentation and data, or request of technical support. 
+SOW-0181 
+The Contractor shall collect the entire set of claims raised in each quarter of the T2O period 
+in the form of T2O reports, quarterly released by the Contractor. 
+C.2. 
+Integrated Product Support (IPS) 
+C.2.1. 
+General IPS requirements 
+[0174] 
+The goal of the requested IPS deliveries is to ensure that the provided solution is supported 
+throughout its lifecycle in a cost-effective, safe and efficient manner by the Purchaser.. 
+[0175] 
+The Contractor shall provide the following IPS deliveries: 
+[0175].A 
+Product support documents and data (Phase 2 & 3). 
+ 
+6  
+Baseline types are explained in the STANAG 4427 [Ref. 001]. 
+
+================================================================================
+PAGE 45 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 45 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+[0175].B 
+Operations and maintenance technical manuals (Phase 2 & 3). 
+[0175].C 
+Initial training (Phase 2). 
+[0175].D 
+Packaging, Handling, Storage and Transportation (PHST) of any provided 
+hardware in accordance with Purchaser’s processes and procedures 
+C.2.2. 
+IPS Plan (IPSP) 
+SOW-0182 
+The Contractor shall deliver a project-specific IPSP IAW Appendix Integrated Product 
+Support Plan (IPSP). 
+C.2.3. 
+IPS Documents and Data 
+SOW-0183 
+The Contractor shall provide IPS documents and data containing the following information: 
+SOW-0183.A Logistics Support Analysis (LSA) outcomes; 
+SOW-0183.B Reliability, Maintainability, Testability and Availability (RAMT) allocations, 
+predictions and analysis; 
+SOW-0183.C Supply support (spare parts, consumables and tools) provisioning data and 
+dimensioning; 
+SOW-0183.D Obsolescence monitoring, risk assessment, and proposed solutions/mitigations. 
+SOW-0184 
+The Contractor shall provide the above by means incremental deliveries of the IPS Case 
+Report, as per Appendix E.4.2. 
+C.2.4. 
+Operations and Maintenance Technical Manuals 
+SOW-0185 
+The Contractor shall develop and deliver Operations and Maintenance (O&M) Technical 
+Manuals (see Appendix E.4.4) to support each of the incremental deliveries. 
+SOW-0186 
+The Contractor shall verify content, structure and layout of the O&M Technical Manuals both 
+Table Top (TT) and On Object (OO). 
+SOW-0187 
+The Contractor QA shall approve TT and OO verifications before the O&M Technical Manuals 
+are delivered to the Purchaser. 
+SOW-0188 
+The Contractor shall support the TT and OO verification and validation of the O&M Technical 
+Manuals, jointly executed by the Purchaser and the Contractor IAW project QASP. 
+C.2.5. 
+Training 
+SOW-0189 
+The Contractor shall deliver a full training programme including Training Needs Analysis 
+(TNA), planning, design, delivery, and assessment of the training activities, to support each 
+of the incremental deliveries. 
+SOW-0190 
+The Contractor shall deliver a project-specific Training Plan (TRNP) in accordance with 
+Appendix E.2.7. 
+SOW-0191 
+The Contractor shall conduct the TNA in accordance with [Ref. 007]. 
+SOW-0192 
+The Contractor shall report the outcomes of the TNA inside a dedicate report (see Appendix 
+E.4.3). 
+SOW-0193 
+The Contractor shall provide training courseware IAW Appendix E.4.5 to support each of the 
+incremental deliveries. 
+SOW-0194 
+The Contractor shall deliver each training session to a maximum of ten (10) trainees (per 
+session) that will have at least a basic starting knowledge on products similar to the one in 
+the scope of this project. 
+SOW-0195 
+The Contractor’s delivered training shall be based on a combination of classroom and 
+practical hands-on Instructor Led Training (ILT) sessions. 
+
+================================================================================
+PAGE 46 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 46 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0196 
+The Contractor shall make available at the training location to each trainee, the following 
+training data and documentation: 
+SOW-0196.A Training courseware, properly structured and organized in a series of 
+slides/presentations that may refer to external sources – e.g. COTS 
+documentation, drawings and procedures, video/audio; 
+SOW-0196.B Trainee guidebook; 
+SOW-0196.C O&M Technical manuals. 
+SOW-0197 
+The Contractor shall be responsible for the instructor’s material and tools (instructor’s 
+guidebook, laptop, portable projector, etc.) 
+SOW-0198 
+The Contractor shall support trainee final assessments, jointly executed by the Purchaser 
+and the Contractor. 
+SOW-0199 
+The Contractor shall provide Training Reports including: 
+SOW-0199.A Trainee completion certificates – upon completion of the final training 
+assessment. 
+SOW-0199.B Completed training evaluation questionnaires. 
+SOW-0200 
+The Contractor shall propose and, upon Purchaser concurrence, make available the 
+environment where the practical hands-on training is executed in order to maximize the 
+effectiveness of the training. 
+C.2.6. 
+Packaging, Handling, Storage and Transportation (PHST) 
+SOW-0201 
+The Contractor shall be responsible for the PHST of all provided devices to/from the 
+destination location on sites. 
+SOW-0202 
+The Contractor shall organize and operate any handling equipment required to unload the 
+devices in the Purchaser designated warehouse or building. 
+SOW-0203 
+The Contractor shall coordinate with the Purchaser and with the local authorities the access 
+to the site and the proper safety and security procedures to be put in place for the PHST 
+activities and for unpacking and testing. 
+SOW-0204 
+The Contract shall operate anything required to off load pallets and move inside warehouse 
+or building to final deployed/storage destination. 
+SOW-0205 
+The Contractor shall take back any packaging waste or emptied pallets, resulting from the 
+delivery activities. 
+SOW-0206 
+In the case of hazardous/dangerous goods and goods requiring export licenses, The 
+Contractor shall ensure that all required forms, safety test reports and certificates are 
+provided within the shipment documents and that all applicable regulations for the shipment 
+of such goods are followed. 
+SOW-0207 
+The Contractor shall provide the relevant certificates for all TEMPEST-certified devices, 
+within the shipment package or prior to the delivery. 
+SOW-0208 
+The Contractor shall ensure that the personnel performing the physical delivery are citizens 
+from a NATO nation. 
+C.2.6.1. 
+PHST Documentation 
+[0176] 
+The 302 is a customs declaration to enable applicable authorities to permit the import or 
+export of supplies between NATO/EU and NATO/Non-EU countries free of duties, taxes and 
+excise charges. 
+[0177] 
+Customs 302 documents have to be originals duly signed and stamped by the Purchaser. 
+They cannot be faxed and have to be mailed or sent by mail/express courier. 
+SOW-0209 
+The Contractor shall be responsible for the timely request of Custom Forms 302. 
+
+================================================================================
+PAGE 47 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 47 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0210 
+The Purchaser will provide the template, with relevant instructions, that shall be used by the 
+Contractor for the submission of the Forms 302. 
+SOW-0211 
+Prior to each shipment, The Contractor shall provide the Purchaser with Notice of Shipment 
+(NOS) IAW Appendix E.5 and detailed Material Data Sheet (MDS) IAW Appendix E.6. 
+SOW-0212 
+Each individual box/container from a consignment shall have one Packing List (PL; Appendix 
+E.7) in weather-proof envelope affixed to the outside of each box/container which indicates 
+exactly what is contained inside. 
+SOW-0213 
+One copy of the same packing list shall also be put inside each box/container. 
+C.2.6.2. 
+Physical Labelling and Marking of the Devices 
+SOW-0214 
+The Contractor shall ensure that all the devices furnished under this Contract are marked 
+with NATO Commercial And Government Entity code (NCAGE), Part Number (PNR) and 
+Serial Number (SRN; if applicable) before shipment to the Purchaser to ensure correct and 
+quick identification of the delivered items. 
+SOW-0215 
+Labels shall be applied by the Contractor using a method that provides a legible, durable and 
+non-fading result capable of withstanding normal exposure to the environment and envisaged 
+handling. 
+SOW-0216 
+Whenever practicable, the label shall be applied by the Contractor in such a manner that 
+allows it to be visible after installation. 
+SOW-0217 
+In addition to the labelling instructions in SOW-0214, the Purchaser will provide labels 
+required for Purchaser’s internal asset management process which The Contractor shall 
+attach to the equipment before its installation inside NATO locations. 
+SOW-0218 
+The Purchaser will also provide label for non-volatile storage media devices as purchaser 
+furnished property (PFP), to be installed on NS environment, which The Contractor shall 
+attach – directly on the device or, where the label is incompatible with the physical properties 
+of the device, on its proximity – before their first installation. 
+C.3. 
+Knowledge Transfer Plan (KTP) 
+SOW-0219 
+The KTP describes the approach for the incumbent Contractor to transition work to the 
+Purchaser or to another contractor, with minimal disruption of service. 
+SOW-0220 
+The Contractor shall provide a KTP which describes how the Contractor will prepare for and 
+implement the transition of its services to the Purchaser or another contractor. 
+SOW-0221 
+The Contractor’s KTP shall be sufficiently detailed to ensure that the Purchaser is able to 
+assess the Contractor’s plan with insight into its ability to satisfactorily prepare for and 
+implement the transition of the entire project in conformance with the requirements as 
+specified in this SOW. 
+SOW-0222 
+The Contractor shall provide and seek Purchaser approval of the KTP before initiating any 
+Phase 3 work and provide an updated version every six (6) months thereafter. 
+SOW-0223 
+In addition to the KTP, The Contractor shall provide any deliverables necessary for a 
+transitioning contractor or the Purchaser to operate the system independently. This includes 
+technical manuals, training, and Solution Design Description. 
+SOW-0223.A Deliverable details shall also be included in the KTP. 
+
+================================================================================
+PAGE 48 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 48 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix D 
+Solution Outcomes 
+D.1. 
+General 
+[0178] 
+This appendix defines the framework for the delivery of training, logistics, and sustainment 
+support under Lot 1 – Cybersecurity Capability Delivery. 
+[0179] 
+These provisions apply to Task Orders (TOs) that include elements of training, user support, 
+logistics, deployment preparation, or sustainment. 
+[0180] 
+Each TO shall identify the applicable activities, materials, facilities, and acceptance criteria 
+commensurate with the requirement and scaled to the complexity of the capability or service 
+being delivered. 
+[0181] 
+Only those elements relevant to the TO shall be implemented. 
+D.2. 
+Current Technical/Service Landscape 
+[0182] 
+Initial Landscape Document describe the Purchaser’s existing technical and service 
+landscape, which may include existing systems and locations applicable to this contract. 
+D.3. 
+Technical Requirements 
+[0183] 
+Separate technical requirements for this requirement are provided in this section or as a 
+separate attachment. 
+D.4. 
+User Stories Requirements 
+[0184] 
+The Purchaser may develop high-level requirements, comprising high-level user stories 
+(epics) that include sub-user stories, background/rationale information, and user/system 
+requirements wherever possible to ensure a clear understanding of the requirement.  
+SOW-0224 
+User Stories shall be further developed collaboratively through the user story workshops, and 
+refined for each increment, to ensure a common understanding of the operational need.  
+
+================================================================================
+PAGE 49 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 49 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix E 
+Data Deliverables / Documentation 
+E.1. 
+General 
+[0185] 
+This appendix defines the documentation and deliverables applicable to Lot 1 – Cybersecurity 
+Capability Delivery. 
+[0186] 
+It provides a reference for planning, monitoring, and acceptance of documentation across 
+Task Orders (TOs) issued under the framework. 
+[0187] 
+Each TO shall identify which deliverables from this appendix are required, the level of detail, 
+and their submission schedule. 
+[0188] 
+Only those deliverables applicable to the TO shall be produced, and the content and 
+frequency shall be commensurate with the requirement. 
+[0189] 
+The Purchaser may consolidate or waive deliverables for lower-complexity TOs. 
+E.1.1. 
+General Requirements  
+E.1.2. 
+Formatting and Naming Conventions 
+SOW-0225 
+The Contractor shall use filenames for all Data Deliverables / Documentation in compliance 
+with the following filename convention for example [NU|NR]-[Contract number]-[Name of 
+document] and the fields used in the filename convention shall be used as follows: 
+SOW-0225.A [NU|NR] is the classification of the document: NATO UNCLASSIFIED or NATO 
+RESTRICTED; 
+SOW-0225.B [Contract number] is the official Purchaser contract number; 
+SOW-0225.C [Name of document] is the Contractor proposed, Purchaser agreed designation 
+of the deliverable; 
+SOW-0226 
+All documentation (including source code comments) shall be written in British English. 
+SOW-0227 
+Header and footer marking shall display the NATO classification (i.e. NATO UNCLASSIFIED,  
+NATO RESTRICTED, etc). 
+E.1.3. 
+Distribution 
+SOW-0228 
+Documentation shall not contain warnings limiting the rights to use or reproduce the 
+document. The Purchaser reserves the right to make additional copies of any documentation 
+provided under this contract for its internal use. 
+SOW-0229 
+Unless specified otherwise, all contractual documentation (e.g., change proposals, invoices, 
+etc.) shall be delivered electronically to the Purchaser’s Contracting Officer. 
+E.1.4. 
+CDRL Review Process 
+SOW-0230 
+The Contractor shall provide each Contract Data Requirements List (CDRL) deliverable, of 
+this SOW, either for approval or for information. 
+E.1.4.1. 
+Review Process of CDRL Submissions for Approval 
+SOW-0231 
+A CDRL submission provided for Approval shall follow the review process depicted in Figure 
+1 - CDRL for Approval, Review Cycle.  
+[0190] 
+After confirmation of reception of the CDRL provided for Approval, the Purchaser will have 
+up to 2 weeks to review it and, if any, generate comments necessary to ensure its conformity 
+CDRL with the requirements of this SOW. 
+[0191] 
+All CDRL comments will be categorized by the Purchaser as Critical, Major, or Minor. Critical 
+comments are those deemed to be so serious that failure to correct would result in an 
+
+================================================================================
+PAGE 50 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 50 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+unacceptable CDRL. Major comments are those where failure to correct would result in 
+significant shortfalls to an acceptable CDRL. Minor comments are those where it is desirable 
+to correct but which on their own would not cause a CDRL to be unacceptable. 
+[0192] 
+The Purchaser will upload comments on the PCP in-line in the document itself, or in tabular 
+form in a separate comments collector workbook.  
+[0193] 
+The Purchaser will evaluate the quality of the reviewed document. 
+[0194] 
+Within 2 weeks from the receipt of the CDRL the Purchaser will either (1) Accept (2) Accept 
+with Comments or (3) Reject the CDRL submission, and provide the relevant comments (if 
+any), IAW the following designations: 
+A. 
+CDRL Accepted (A): Require no further action; there are no comments to address; 
+B. 
+CDRL Accepted with Comments (AWC): The acceptance of the CDRL is not a show 
+stopper for the accomplishment of the event the CDRL is required to support; Purchaser 
+and Contractor SMEs associated to the CDRL have to address the provided comments 
+and sort out the relevant resolutions, before a new release of the CDRL is required to 
+support the execution of a next project event; 
+C. 
+CDRL Rejected (R): The Contractor shall organize a virtual review meeting (that may be 
+in person, if explicitly requested by the Contractor) to address the Purchaser’s comments 
+and for both Purchaser and Contractor to mutually agree on the resolution of the 
+comments IAW the following criteria: 
+C.1. 
+Item of Agreement with no CDRL modification necessary; 
+C.2. 
+Item of Agreement with either the required CDRL modification defined, or an 
+agreed action plan for the definition of the required modification; 
+C.3. 
+Item of Disagreement. 
+[0195] 
+The Review Process of CDRL submission provided for Approval is described as follows. 
+[0195].A 
+The Contractor shall provide the required CDRL submission (submission1); 
+[0195].B 
+After 2 weeks the Purchaser will provides comments, if any; 
+[0195].C 
+If the CDRL submission is rejected then a virtual review meeting has to take place 
+(i.e. if there are critical comments); 
+[0195].D 
+After the virtual review meeting, the SMEs of the two parties have up to seven (7) 
+calendar days to work in collaboration to both agree and implement the changes to the 
+CDRL submission (and make an attempt to fully resolve any “item of disagreement”); 
+[0195].E 
+Within 7 calendar days the Contractor provide a new version of the CDRL 
+submission, including the changes made in collaboration by Contractor and Purchaser 
+SMEs (submission 2); 
+[0195].F 
+The SME Purchaser has two (2) days to confirm the provided version is exactly 
+the one having the changes implemented in collaboration; 
+[0195].G 
+If at this stage the CDRL submission is still rejected (i.e. there are critical 
+comments still unresolved), the matter is escalated to higher management. 
+[0196] 
+The review process is summarized in Figure 1 - CDRL for Approval, Review Cycle below. 
+
+================================================================================
+PAGE 51 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 51 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+ 
+Figure 1 - CDRL for Approval, Review Cycle 
+E.1.4.2. 
+CDRL Submissions for Information 
+[0197] 
+CDRL submissions for information are only provided by the Contractor to make the Purchaser 
+aware of the relevant content. 
+[0198] 
+CDRL submissions for information will not be subject to the review process depicted in Figure 
+1 - CDRL for Approval, Review Cycle. 
+[0199] 
+The Purchaser may decide to assess the content of the CDRL submission for information 
+and, if any, provide request of clarifications on its content to the Contractor. 
+[0200] 
+The Purchaser may request the Contractor to discuss request of clarifications against a 
+CDRL submission for information, at PSRM event. 
+[0201] 
+If agreed between the Purchaser and the Contractor during the execution of the PSRM event, 
+the Contractor may decide to release a new version of a CDRL submission for information. 
+[0202] 
+There are no obligations for the Contractor to provide the new release of a CDRL submission 
+for information, in order to address request of clarifications raised by the Purchaser. 
+E.2. 
+Project Management Documentation Package 
+E.2.1. 
+Project Management Plan (PMP) 
+SOW-0232 
+The PMP shall cover all aspects of the project implementation, including the following: 
+SOW-0232.A Project management methodology and project control processes; 
+SOW-0232.B Acceptance plan, addressing the strategy and processes that the Contractor 
+intends to apply to obtain Purchaser acceptance; 
+SOW-0232.C Cybersecurity management approach; 
+SOW-0232.D Integrated Product Support (IPS) approach, if necessary; 
+SOW-0232.E Definition of all expected Purchaser involvements and all expected Purchaser 
+Furnished Property (PFP) and associated timelines; 
+SOW-0232.F Defect reporting and management process; 
+SOW-0232.G Risk and issue management approach; 
+Week 1
+Week 2
+Week 2
+Week 1
+Week 3
+Week 3
+Week 5
+Week 5
+Week 4
+Week 4
+CDRL Item Delivered
+Collaborate and 
+Implement Comments
+Review Meeting (required If CDRL Rejected)
+Updated CDRL Item Delivered
+CDRL Item Re-Reviewed
+CDRL Accepted (or Escalate if Rejected again)
+Purchaser Review & Provide Comment
+
+================================================================================
+PAGE 52 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 52 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0232.H Any major and relevant assumption or constraint to successfully deliver all 
+requirements of the project; 
+SOW-0232.I 
+All major Contractor operating units and any subcontractors involved in the work 
+and a description of the portion of the overall effort or deliverable item for which 
+they are responsible; 
+SOW-0232.J Personnel assignments (including key personnel), specifically for those roles that 
+will be Purchaser facing;  
+SOW-0232.K Contractor’s, and subcontractors’, approach to security management, including 
+personnel and facility security; 
+SOW-0233 
+The PMP shall be sufficiently detailed to ensure that the Purchaser is able to assess the 
+Contractor’s plans, capabilities, and ability to satisfactorily implement the entire project in 
+conformance with the requirements as specified in this SOW. 
+E.2.2. 
+Quality Assurance Plan (QAP) 
+SOW-0234 
+The Contractor shall provide a Quality Assurance Plan (QAP), for information to the 
+Purchaser. 
+SOW-0235 
+The Contractor's QAP shall be consistent with all other plans, specifications, documents, and 
+schedules, which are utilized under this contract. 
+SOW-0236 
+All Contractor procedures referenced in the QAP shall either be submitted with the plan or 
+described in the plan and made available to the Purchaser upon demand. 
+E.2.3. 
+Project Status Report (PSR) and Service Delivery Report (SDREP) 
+SOW-0237 
+The Contractor shall ensure that the PSR summarizes the following: 
+SOW-0237.A Summary of Contract activities during the preceding month, including the status 
+of current and pending activities. 
+SOW-0237.B Progress of work and schedule status, highlighting any changes since the 
+preceding report. 
+SOW-0237.C Risk and issue register (issues and top risks). 
+SOW-0237.C.1 
+The risk and issue register shall list all project risks and issues, 
+and indicating key information following risk management best 
+practice. It shall be possible to export the register to Microsoft 
+Excel. 
+SOW-0237.D Plans for activities during the following reporting period. 
+SOW-0238 
+The Contractor shall monitor Phase 3 tasks to ensure that required AQLs, detailed in the 
+SOW and QASP, are met and reported through an SDREP after the first transition into service 
+and on a quarterly basis after that. 
+E.2.4. 
+Configuration Management Plan (CMP) 
+SOW-0239 
+The CMP shall comply with the requirements defined in [ACMP-2009-SRD-41], and shall be 
+in the format defined by Section 2.1 in [ACMP-2009-SRD-41]. 
+SOW-0240 
+The CMP shall notate any requirement in the [ACMP-2009-SRD-41] not applicable to this 
+contract, as “N/A”. The Contractor shall provide a short justification explaining why each 
+requirement is not applicable.  
+SOW-0241 
+Note: Requirements in [ACMP-2009-SRD-41] that are expected to be declared N/A for this 
+project are found in: 
+SOW-0241.A Paragraph 3.2.1 - Hardware Configuration Item Identification; 
+SOW-0241.B Paragraph 3.7 - Drawing library; 
+SOW-0241.C Paragraph 5.1.3 - Interface Control Working Group.  
+
+================================================================================
+PAGE 53 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 53 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+E.2.5. 
+Master Test Plan (MTP) 
+SOW-0242 
+The MTP shall address the plans for each test event of the project. 
+SOW-0243 
+The MTP shall describe how the QASP requirements are addressed and implemented in the 
+MTP. 
+SOW-0244 
+The Contractor shall identify and describe in the Master Test Plan (MTP) which best practices 
+and international standards are applied on the project and how. 
+SOW-0245 
+The Contractor shall describe the testing methodology and strategy that fit the development 
+methodology chosen by the Contractor for the project. 
+SOW-0246 
+The MTP shall describe how the following objectives are met: 
+SOW-0246.A Compliance with the requirements of the Contract; 
+SOW-0246.B Verification that the design produces the capability required; 
+SOW-0246.C Compatibility among internal system components; 
+SOW-0246.D Compliance with the SRS/User Story requirements; 
+SOW-0246.E Compliance with external system interfaces and/or systems; 
+SOW-0246.F Confidence that system defects are detected early and tracked through to 
+correction, including re-test and regression approach; 
+SOW-0246.G Compliance with Purchaser policy and guidance (i.e security regulations, etc) 
+SOW-0246.H Operational readiness and suitability; 
+SOW-0246.I 
+Product Quality Criteria; 
+SOW-0246.J Identify which platform(s) to be used for the test events and the responsibilities 
+for operation and maintenance of the environment. 
+SOW-0247 
+The MTP shall also describe: 
+SOW-0247.A Contractor’s test organization and its relationship with the Purchaser’s equivalent 
+functions; 
+SOW-0247.B “Entry”, “Suspension”, “Resumption” and “Exit” criteria for each formal test event 
+(refer to Appendix A.4.7); 
+SOW-0247.C “Entry” and “Exit” criteria for each TRR (refer to Appendix A.4.7.1) and approach 
+to TRR meetings for each formal test event or group of test events. 
+SOW-0247.D Schedule, location and scope for all test events to be run; 
+SOW-0247.E How defects/non-conformances encountered during test events are reported, 
+managed and remedied; 
+E.2.5.1. 
+Test Readiness Review (TRR) Report 
+SOW-0248 
+The TRR report shall include: 
+SOW-0248.A Confirmation of the successful completion of all TRR entry and exit criteria; and 
+SOW-0248.B TRR meeting minutes. 
+E.2.5.2. 
+Test Event Report 
+SOW-0249 
+The Contractor shall provide a Test Event Report, at least one (1) week after each test event, 
+which includes the following documents: 
+SOW-0249.A Test event(s) procedures; 
+SOW-0249.B Test event(s) outcome(s) report; 
+SOW-0249.C Defect fix plan, when necessary. 
+ 
+
+================================================================================
+PAGE 54 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 54 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+E.2.6. 
+Integrated Product Support Plan (IPSP) 
+SOW-0250 
+The IPSP shall comply with the requirements set in the agency instruction [Ref. 005]. 
+E.2.7. 
+Training Plan (TRNP) 
+[0203] 
+The TRNP describes in detail the project specific training programme including the duration 
+for each session, sequence of the sessions, daily planning and any other information deemed 
+important for the correct planning and execution of the trainings. 
+SOW-0251 
+The TRNP shall comply with the requirements set in the agency instructions [Ref. 006]. 
+E.2.8. 
+Certificates of Conformity (COC) 
+[0204] 
+A Certificate of Conformity (COC) is a document, signed by the Supplier/Contractor of a 
+product, stating that the product conforms to contractual requirements and regulations. A 
+Certificate of Conformity template is available in AQAP-2070. 
+SOW-0252 
+The Contractor shall deliver all the COC’s for Commercial Off-The-Shelf (COTS) products 
+(software and hardware) released by the COTS Contractors.  
+SOW-0253 
+The Contractor shall provide a COC at release of product to the Purchaser, unless otherwise 
+instructed. The COCs delivered by The Contractor shall be part of the acceptance data 
+package of the product. 
+E.3. 
+Increment Release Delivery Plan Package 
+E.3.1. 
+Increment Delivery Plan (INCDP) 
+[0205] 
+This section identifies documentation artefacts that are specific to the planning of an 
+increment release. 
+[0206] 
+The INCDP consists of: 
+[0206].A 
+A Functional Baseline extract; 
+[0206].B 
+A Scope and Requirements Analysis (SREQA); 
+[0206].C 
+Work Breakdown Structure (WBS) with Project Master Schedule (PMS) to align 
+the planning between the Contractor and the Purchaser. The WBS will remain relevant 
+throughout the lifecycle of the project. 
+[0206].D 
+An initial Solution Design Description (SDD); 
+[0206].E 
+A training plan; 
+[0206].F 
+An initial Requirements Traceability Matrix (RTM). 
+SOW-0254 
+This plan shall also include: 
+SOW-0254.A Work not completed as part of a previous increment to be addressed through the 
+next one; 
+SOW-0254.B Lessons identified through the previous increment to be incorporated into the 
+plans for subsequent ones; and 
+SOW-0254.C Any adaptation of the previously submitted plan. 
+E.3.2. 
+Requirements Traceability Matrix (RTM) 
+[0207] 
+The RTM will be used to list and track the implementation progress of all the individual 
+requirements allocated to a specific increment.  
+SOW-0255 
+For each requirement the RTM shall 
+
+================================================================================
+PAGE 55 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 55 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0255.A Record the delivery status for all requirements. The delivery status of a 
+requirement shall be {NOT_STARTED, IN_DEVELOPMENT, COMPLETE}; 
+SOW-0255.B Identify in which increment release it is implemented; 
+SOW-0255.C Identify to which Quality Assurance Surveillance Plan (QASP) item it belongs; 
+SOW-0255.D For “COMPLETE” requirements” 
+SOW-0255.D.1 
+Indicate in which deliverable the requirement is implemented (e.g. 
+file(s), package(s), classes); 
+SOW-0255.D.2 
+Surveillance measurement result compared to the required 
+Acceptable Quality Level (AQL).  
+SOW-0256 
+When necessary, the RTM shall also include: 
+SOW-0256.A List of design reference points, identified in the design documentation. 
+SOW-0256.B Traceability to design documentation, pointing to its corresponding solution 
+description(s) from the SOW. 
+SOW-0256.C Granularity of the design reference points that are sufficiently detailed for the 
+Purchaser to easily associate requirement-specific statements in the SOW to the 
+design documentation. 
+SOW-0256.D Identification of any off-specifications associated with its associated requirement 
+from the SOW. 
+SOW-0257 
+The Contractor shall provide the RTM in Excel format to the Purchaser. 
+E.3.3. 
+Scope and Requirements Analysis (SREQA) 
+SOW-0258 
+The SREQA shall include an analysis of all requirements pertaining to the deliverables 
+planned for the next release. This analysis shall: 
+SOW-0258.A Identify potential issues with the requirements for the planned increment release; 
+SOW-0258.B Propose changes to the requirements definitions to resolve inconsistencies or 
+ambiguities, or to suggest no-cost improvements. 
+SOW-0259 
+The SREQA shall identify any pre-requisites, documentation, and knowledge transfer 
+required for implementation of the deliverables. 
+SOW-0260 
+The SREQA shall identify all documentation artefacts required for the release (to be 
+configuration controlled with the PBL such as this list that all include Release Notes, 
+Maintenance, operations and administration manuals, etc. 
+E.3.4. 
+Solution Design Description (SDD) 
+[0208] 
+The purpose of the SDD is to describe solution decisions to a level of detail that enable the 
+Purchaser to assess the solution’s feasibility and ability to fulfil the requirements. 
+SOW-0261 
+The development of the SDD shall be IAW the processes defined in Sections 6.4.3, 7.1.2, 
+7.1.3 of IEEE 12207 [Ref. 003], IEEE 1016 [Ref. 004] and the specifications below. 
+SOW-0262 
+The SDD shall include a design that includes: 
+SOW-0262.A Diagrams identifying key components and services and how they relate to each 
+other; 
+SOW-0262.B Description of purpose of each of the identified components/ services and a short 
+description of the business logic it will implement; 
+SOW-0262.C Identification of key technologies and frameworks to be used; 
+SOW-0262.D Identification of all 3rd party components and/ or libraries to be used and including 
+licensing information on these; 
+SOW-0262.E Identification of all necessary customization (by parameterization or new software 
+development) of the off-the-shelf packages that has to be performed. 
+
+================================================================================
+PAGE 56 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 56 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0262.F Identification of any interface design documents and Applications Programming 
+Interfaces (API) required to document and control the interface between the 
+required system and external systems, services, or applications. 
+SOW-0262.G Assessment of the proposed solution against the non-functional requirements. 
+SOW-0263 
+The SDD shall record all fundamental solution decisions. Each such decision shall include: 
+SOW-0263.A An “issue” or “problem statement” paragraph/subsection, that describes the 
+issue/ problem and including motivation for change, and a reference to applicable 
+requirements; 
+SOW-0263.B An “assumption” paragraph/ subsection, that provides background information on 
+(external) context, expected future situations, etc.; 
+SOW-0263.C An “alternatives” paragraph/ subsection, that describes the alternatives that have 
+been considered, and their implications. These considerations shall include 
+assessment of the alternative against non-functional requirements, risk of 
+obsolescence, lifecycle costs, licensing constraints, and compute resources 
+requirements (processing power and memory); 
+SOW-0263.D A “decision and justification” paragraph/subsection that identifies the 
+recommended solution and justifies why this is the preferred solution. 
+SOW-0264 
+The SDD shall identify all COTS and free and open source software components and libraries 
+to be included in the solution where this identification shall include Contractor name, product 
+name, software version, and the full details of the component/library’s lifecycle cost and 
+constraints (license/ subscription fee, license type, etc.). 
+E.4. 
+Deployment Release Execution Documentation Package 
+[0209] 
+This section identifies documentation artefacts that are specific to the execution and delivery 
+of a deployment release (where the release could be deployed to production). 
+SOW-0265 
+The Deployment Release Execution Documentation Package shall consist of: 
+SOW-0265.A A Release Note; 
+SOW-0265.B Final update “as produced” of the following INCDP documents 
+SOW-0265.B.1 
+Scope and Requirement Analysis (SREQA); 
+SOW-0265.B.2 
+Solution Design Description (SDD); 
+SOW-0265.B.3 
+Deployment Requirements Traceability Matrix fully populated; 
+SOW-0265.C Operation, maintenance, administration manuals, transition into operations 
+planning and training materials; 
+SOW-0265.D Working software components; and 
+SOW-0265.E Deliverable Acceptance Report (DAR). 
+E.4.1. 
+Release Note 
+SOW-0266 
+The Release Note shall identify and explain new features provided in the increment release. 
+SOW-0267 
+The Release Note shall identify all configuration items in the PBL release that has changed 
+since the previous release. 
+SOW-0268 
+The Release Note shall, for the deliverables in the release, identify all known issues and 
+limitations, and workarounds for these. 
+E.4.2. 
+IPS Case Report 
+SOW-0269 
+The Contractor shall provide a dedicated IPS Case report addressing the through-life 
+supportability aspects of the product. 
+
+================================================================================
+PAGE 57 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 57 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0270 
+The IPS Case report shall show the results and conclusions of the IPS activities as the project 
+evolves. 
+SOW-0271 
+The IPS Case Report shall be provided in accordance with the content and format of the 
+template made available by the Purchaser. 
+E.4.3. 
+Training Needs Analysis (TNA) Report 
+SOW-0272 
+The TNA Report shall capture the result of the TNA. 
+SOW-0273 
+The TNA shall include: 
+SOW-0273.A A description of the TNA approach and activities; 
+SOW-0273.B An account of the operation, support, corrective and preventive maintenance 
+tasks considered in the TNA; 
+SOW-0273.C The results of the Target Audience Analysis, the Performance Gap Analysis the 
+DIF Analysis and the training delivery options analysis; 
+SOW-0273.D The final list of Performance Objectives in accordance with Annex J of [Ref. 007]; 
+SOW-0273.E The final list of Learning Objectives in accordance with Annex N of [Ref. 007]; 
+SOW-0273.F Course Proposals in accordance with the Course Control Document II form 
+annexed to Annex L of [Ref. 007]. 
+E.4.4. 
+Operations and Maintenance (O&M) Technical Manuals 
+SOW-0274 
+The O&M Technical Manuals shall include:. 
+SOW-0274.A Installation instructions; 
+SOW-0274.B Safety instructions; 
+SOW-0274.C Operating instructions, including initial configuration; 
+SOW-0274.D Maintenance and administration instructions, including: 
+SOW-0274.D.1 
+Product and functional descriptions; 
+SOW-0274.D.2 
+Administration procedures; 
+SOW-0274.D.3 
+Scheduled and unscheduled procedures down to the level of the 
+maintenance significant items; 
+SOW-0274.D.4 
+Troubleshooting procedures with details on how to solve a full 
+range of potential problems or on how to provide workarounds for 
+potential problems; 
+SOW-0274.D.5 
+Screenshots from the software with the procedures required for 
+deployment, installation, configuration and settings, use of LOG 
+files, security procedures, disaster recovery, backup/restore, Built 
+In Test (BIT) / condition monitoring; 
+SOW-0274.D.6 
+How to install a new baseline, including description on how to 
+recover the old baseline if the new baseline installation has to be 
+aborted – if data migration is needed between baseline versions, 
+how to migrate data form the previous baseline to the new 
+baseline. 
+SOW-0274.E COTS/OEM Manuals 
+E.4.5. 
+Training Courseware 
+SOW-0275 
+The Training Courseware shall include information sets to support: 
+SOW-0275.A Training session(s) aimed to provide the managers of Purchaser’s technical 
+teams with an high level overview of the provided solution. 
+
+================================================================================
+PAGE 58 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 58 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0275.B Operation training session(s) to allow Purchaser’s personnel to fully operate the 
+provided solution; 
+SOW-0275.C Maintenance and support training sessions to allow Purchaser’s personnel to 
+perform maintenance and support instructions in accordance with the 
+maintenance and support concept established within the IPS Case Report IAW 
+E.4.2. 
+SOW-0276 
+The Contractor shall propose for Purchaser’s approval Training Courseware’s formats and 
+templates. 
+E.4.6. 
+Deliverable Acceptance Report (DAR) 
+SOW-0277 
+The purpose of the DAR is to serve as a record of the Purchaser’s formal acceptance of a 
+PBL release and, through the PBL, the requirements it fulfils. 
+SOW-0278 
+The DAR shall include a summary describing the PBL release, a sheet for the sign-off of the 
+formal acceptance of the PBL, and then include the following reports as appendixes: 
+[0209].A 
+A configuration status report for the PBL; 
+[0209].B 
+Evidence that all allocated requirements were fulfilled; 
+[0209].C 
+All applicable documentation. 
+[0210] 
+The Purchaser will sign off the DAR pending that: 
+[0210].A 
+All requirements with a must-have priority for the defined deliverable(s) have been 
+fulfilled; 
+[0210].B 
+All AQLs defined for the deliverable(s) as per applicable QASP have been met. 
+E.5. 
+Notification of Shipment (NOS) 
+SOW-0279 
+The NOS shall include the following shipment details: 
+SOW-0279.A Shipment Date; 
+SOW-0279.B Purchaser Contract Number; 
+SOW-0279.C CLIN (Contract Line Item Number) as per SSS; 
+SOW-0279.D Consignor's and Consignee's name and address; 
+SOW-0279.E Number of boxes, pallets, crates, containers or transit case; 
+SOW-0279.F Gross weight; 
+SOW-0279.G Overall cubic meters; 
+SOW-0279.H Final/Partial Shipment; 
+SOW-0279.I 
+Mode of Shipment (e.g. road, sea, land); 
+SOW-0279.J Number of 302 Forms used; 
+SOW-0279.K Packing List. 
+E.6. 
+Material Data Sheet (MDS) 
+[0211] 
+The MDS represents the product inventory of all items delivered under this SOW. 
+SOW-0280 
+The MDS shall be provided in accordance with Purchaser’s provided template. 
+E.7. 
+Packing List (PL) 
+SOW-0281 
+The PL shall include the following general data: 
+SOW-0281.A Purchaser's contract number; 
+SOW-0281.B Purchaser’s project number; 
+
+================================================================================
+PAGE 59 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 59 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0281.C Names and addresses of the Contractor and the Purchaser; 
+SOW-0281.D Names and addresses of the Carrier, Consignor and Consignee (if different from 
+Contractor or Purchaser); 
+SOW-0281.E Final destination address and POC; 
+SOW-0281.F Method of shipment; 
+SOW-0281.G List and number of boxes, pallets, crates, container or transit cases. 
+SOW-0282 
+The PL shall include for each box/container shipped: 
+SOW-0282.A Box / container identification number (assigned by the Contractor); 
+SOW-0282.B Weight (metric); 
+SOW-0282.C Dimensions (LxDxH, metric); 
+SOW-0282.D List of the items in each box / container. 
+SOW-0283 
+The PL shall include, for each item shipped: 
+SOW-0283.A CLIN number as per the SSS; 
+SOW-0283.B Nomenclature; 
+SOW-0283.C PNR; 
+SOW-0283.D NCAGE of the item (coherent with the PNR); 
+SOW-0283.E SRN (if applicable, for serialized items); 
+SOW-0283.F Quantity (for each line item); 
+SOW-0283.G Price (each and total). 
+E.8. 
+Cyber Incident Management Plan (CIMP) 
+SOW-0284 
+The Contractor shall establish an incident-handling capability plan that consists of:  
+A. 
+Incident response policy and plan,  
+B. 
+Procedures for performing incident handling and reporting 
+C. 
+Guidelines for communicating with outside parties regarding incidents 
+D. 
+Incident team structure and staffing model 
+E. 
+Relationships and lines of communication between the incident response team and other 
+groups, both internal and external 
+F. 
+Services the incident response team should provide, and  
+G. 
+Staffing and training the incident response team 
+SOW-0285 
+The final Program CIMP shall be in Adobe Acrobat format with a digital signature from the 
+Contractor cognizant authority. 
+SOW-0286 
+If no approved Program CIMP currently exists between the Contractor and NATO, then one 
+must be created and submitted. If an approved Program CIMP already exists and sufficiently 
+satisfies the CIMP requirements for the contract, then no new CIMP delivery is required. In 
+such cases, the Contractor in consultation with the Purchaser shall only submit a Contract 
+Letter to the Contracting Officer stating that all CIMP requirements are satisfied by the 
+existing Program CIMP. 
+SOW-0287 
+The Contactor shall report cyber incidents that result in an actual or potentially adverse effect 
+on the Contractor CIS and/or NATO Information residing therein, or on a Contractor's ability 
+to deliver on the requirement.  
+SOW-0288 
+The Contractor shall report status of the incident-handling capability including plan-of actions 
+for capabilities not at full operational status, and periodic operational status.  
+SOW-0289 
+The Contractor shall provide status of a cyber-incident from first identification to closure as 
+described in the CIMP.  
+
+================================================================================
+PAGE 60 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 60 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+SOW-0290 
+The Contractor shall report cyber incidents for all section of the SOW to the Purchaser as 
+described in the NCIA Special Provisions Clause, Cyber Incident Reporting.  
+SOW-0291 
+The Contractor shall establish and document a digital forensics readiness plan, and upon an 
+incident execute the plan on the Contractor CIS to include the collection, examination, 
+analysis, and reporting. 
+SOW-0292 
+The Contractor shall use a community-developed, standardized specification language for 
+representing and exchanging information in the broadest possible range for cyber-
+investigation domains, including forensic science, incident response, and counter terrorism.  
+SOW-0293 
+The Contractor forensic team assessment as required shall initiate corrective actions to 
+include securing identified vulnerabilities, improve existing security controls, and provide 
+recommendations for improvement to policies, procedures, tools, and other aspects of the 
+forensic process.  
+[0212] 
+Subject to the Purchaser’s consultation with the Contractor’s national cyber defense authority 
+and/or as prescribed in the Contractor’s nation’s Memorandum of Understanding (MoU) on 
+Cyber Defence with NATO, the Purchaser reserves the right to examine and audit all records 
+and other evidence sufficient to reflect proper program of inspection to safeguard against 
+threats and hazards to the security, integrity, and confidentiality of NATO Information.  
+SOW-0294 
+If the Purchaser identifies any security deficiencies during the audit, The Contractor shall 
+implement corrective actions to address the shortfalls identified during these assessments at 
+its own expense within a timeframe agreed with the Purchaser. The Purchaser reserves the 
+right to re-examine and audit evidence of the implemented corrective actions. 
+
+================================================================================
+PAGE 61 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 61 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Appendix F 
+Abbreviations 
+ 
+Table 7 - Abbreviations 
+Abbreviation 
+Full Text 
+A2SL 
+Agency Authorized Software List 
+ABAC 
+Attribute-Based Access Control 
+ACMP 
+Allied Configuration Management Publications 
+API 
+Applications Programming Interfaces 
+AQAP 
+Allied Quality Assurance Publications 
+AQL 
+Acceptable Quality Levels 
+ASM 
+Attack Surface Management 
+BIOS 
+Basic Input / Output System 
+CAB 
+Change Advisory Board 
+CDRL 
+Contract Data Requirements List 
+CIMP 
+Cyber Incident Management Plan 
+CIS 
+Communications and Information Systems 
+CLIN 
+Contract Line Item Number 
+CMP 
+Configuration Management Plan 
+COC 
+Certificates of Conformity 
+COTS 
+Commercial Off-The-Shelf 
+CSDM 
+Cyber Security Dynamic Marketplace 
+DAC 
+Discretionary Access Control 
+DAR 
+Deliverable Acceptance Report 
+DDD 
+Documentation, Data and Databases 
+DMZ 
+De-Militarized Zone 
+DSA 
+Designated Security Authority 
+EDR 
+Endpoint Detection and Response 
+EEPROM 
+Electrically Erasable Programmable Read-Only Memory 
+EOL/EOS 
+End of Life / End of Support 
+EPP 
+Endpoint Protection and Platforms 
+FAT 
+Factory Acceptance Test 
+FSA 
+Final System Acceptance 
+GDPR 
+General Data Protection Regulation 
+HLO 
+High Level Objective(s) 
+IAW 
+In Accordance With 
+ICAM 
+Identity, Credential, and Access Management 
+IDIQ 
+Indefinite Delivery Indefinite Quantity 
+IDPS 
+Intrusion Detection and Prevention Systems 
+IEEE 
+Institute of Electrical and Electronics Engineers 
+ILT 
+Instructor Led Training 
+IMPLP 
+Implementation Plan 
+INCDP 
+Increment Delivery Plan 
+INCRED 
+Increment Release Execution Documentation 
+
+================================================================================
+PAGE 62 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 62 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Abbreviation 
+Full Text 
+IPS 
+Integrated Product Support 
+IPSP 
+Integrated Product Support Plan 
+ISO 
+International Organization for Standardization 
+KOM 
+Kick Off Meeting 
+KTP 
+Knowledge Transfer Plan 
+LAN 
+Local Area Network 
+LSA 
+Logistics Support Analysis 
+MAC 
+Mandatory Access Control 
+MDS 
+Material Data Sheet 
+MFA 
+Multi-factor Authentication 
+MTP 
+Master Test Plan 
+NC 
+NATO Classified 
+NCAGE 
+NATO Commercial And Government Entity [code] 
+NCIA 
+NATO Communications and Information Agency 
+NCSA 
+National CIS Security Authority 
+NCSC 
+NATO Cyber Security Centre 
+NDS 
+Network-based Detection 
+NOS 
+Notification of Shipment 
+NR 
+NATO Restricted 
+NS 
+NATO SΞCRΞT 
+NSA 
+National Security Authority 
+NU 
+NATO Unclassified 
+OEM 
+Original Equipment Manufacturer 
+OO 
+On Object 
+PAE 
+Purchaser Assurance Engineer 
+PBL 
+Product Baseline 
+PCP 
+Project Collaboration Portal 
+PFP 
+Purchaser Furnished Properties 
+PHST 
+Packaging Handling Storage and Transportation 
+PKI  
+Public Key Infrastructure 
+PL 
+Packing List 
+PM 
+Project Manager 
+PMP 
+Project Management Plan 
+PNR 
+Part Number 
+POC 
+Point of Contact 
+PPM 
+Purchaser Project Manager 
+PSA 
+Provisional System Acceptance 
+PSC 
+Personnel Security Clearance 
+PSR 
+Project Status Report 
+PSRM 
+Project Status Report Meetings 
+QA 
+Quality Assurance 
+QAP 
+Quality Assurance Plan 
+
+================================================================================
+PAGE 63 of 63
+================================================================================
+ 
+NATO UNCLASSIFIED 
+RFP-CO-424296-CSDM 
+BOOK II Performance Based SOW 
+ 
+Page 63 of 63 
+ 
+ 
+NATO UNCLASSIFIED 
+ 
+Abbreviation 
+Full Text 
+QASP 
+Quality Assurance Surveillance Plan 
+QM 
+Quality Manager 
+RAMT 
+Reliability, Maintainability, Testability and Availability 
+RBAC 
+Role-Based Access Control 
+RFV 
+Request for Visits 
+RTM 
+Requirements Traceability Matrix 
+SA 
+Site Acceptance 
+SAA 
+Security Accreditation Authority 
+SAN 
+Storage Area Network 
+SAT 
+Site Acceptance Test 
+SDD 
+Solution Design Description 
+SDMP 
+Service Delivery Management Plan 
+SDREP 
+Service Delivery Report 
+SDSP 
+Service Delivery Support Plan 
+SIEM 
+Security Information and Event Management 
+SIT 
+System Integration Test 
+SME 
+Subject Matter Expert 
+SO 
+Security Officer 
+SOAR 
+Security Orchestration, Automation, and Response 
+SOC 
+System and Organization Controls 
+SOW 
+Statement of Work 
+SRN 
+Serial Number 
+SRA 
+Security Risk Assessment 
+SREQA 
+Scope and Requirements Analysis 
+SSO 
+Single-Sign On 
+SSS 
+Schedule of Supplies and Services  
+STANAG 
+Standardization Agreement 
+STVP 
+Security Test Validation Plan 
+SW 
+Software 
+TO 
+Task Order 
+T2O 
+Transition to Operations 
+TNA 
+Training Needs Analysis 
+TRNP 
+Training Plan 
+TRR 
+Test Readiness Review 
+TT 
+Table Top 
+UAT 
+User Acceptance Test 
+VPN 
+Virtual Private Network 
+VTC 
+Video-Teleconference 
+WBS 
+Work Breakdown Structure 
+XDR 
+Extended Detection and Response 
+ 

@@ -1,35 +1,14 @@
----
-document_type: "document"
-authority_level: "operational"
-version: "1.0.0"
-last_updated: "2026-01-05"
-created_by: "backfill-script"
-status: "active"
-title: "Project Mission (Lite)"
-keywords: ["mission-lite"]
-tags: []
-category: "reference"
-audience: ["developer"]
-related_docs: []
-dependencies: []
-implements: []
-supersedes: []
-review_schedule: "annually"
-owner: ""
-deprecation_date: null
-stability: "stable"
-project: ""
-component: ""
-layer: ""
----
-# Project Mission (Lite)
+# Mission (Lite)
 
-> Context-optimized project mission
-> Project: Integrated Funding Intelligence Platform
-> Word count: 58 words
+**Mission**: Win the NATO NCIA Cyber Security Dynamic Marketplace (CSDM) Lot 1 contract by delivering a compliant, compelling IDIQ proposal demonstrating multi-category cybersecurity capability delivery expertise.
 
-The Integrated Funding Intelligence Platform helps technology startups generate accurate financial models, cost projections, and compelling pitch decks by combining synergistic tools for financial analysis, cost mapping, and funding application management.
+**Client**: NATO Communications and Information Agency (NCIA)
+**RFP**: RFP-CO-424296-CSDM Lot 1 - Cyber Security Capability Delivery
+**Deadline**: 26 February 2026, 12:00 CET
+**Contract Type**: IDIQ, Multiple-Award
 
-**Current Focus**: Assessment & Integration phase - evaluate and integrate existing cost mapping, financial analysis, and investor pitch components into cohesive workflow for immediate pitch deck preparation.
+**Win Themes**: Technical expertise across 8 cybersecurity categories, proven NATO experience, cost-effective delivery, innovative security solutions.
 
-*For complete project context: @.context/organization/mission.md*
+**Categories**: ICAM, Endpoint Protection, Network Security, Cloud Security, Threat Detection, Vulnerability Management, Digital Forensics, Professional Services.
+
+*For complete project context: @.claude/organization/mission.md*

@@ -1,0 +1,1559 @@
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+ 
+ 
+ 
+RFQ-CO-424296-CSDM 
+Cyber Security Dynamic Marketplace 
+ 
+BOOK II – PART I 
+ 
+CONTRACT SPECIAL PROVISIONS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+ 
+ 
+ 
+Table of Contents 
+1 
+Order of Precedence ....................................................................................................................... 3 
+2 
+Scope of Work .................................................................................................................................. 3 
+3 
+Indefinite Quantity ........................................................................................................................... 3 
+4 
+Contract Type ................................................................................................................................... 4 
+5 
+Purchaser Obligations and Limitations ......................................................................................... 4 
+6 
+Period of Performance .................................................................................................................... 5 
+7 
+Ordering ............................................................................................................................................ 5 
+8 
+Order Limitations ............................................................................................................................. 5 
+9 
+Task/Delivery Ordering Procedure ................................................................................................ 6 
+10 
+Task/Delivery Order Competition and Award Procedures .......................................................... 7 
+11 
+Pricing ............................................................................................................................................... 8 
+12 
+On-Ramping ..................................................................................................................................... 8 
+13 
+Off-Ramping ..................................................................................................................................... 9 
+14 
+Terms of Delivery ............................................................................................................................. 9 
+15 
+Invoices and Payment Terms ......................................................................................................... 9 
+16 
+Contract Administration ............................................................................................................... 10 
+17 
+Options ........................................................................................................................................... 11 
+18 
+Data Sovereignty ........................................................................................................................... 11 
+19 
+Limitation of Liability..................................................................................................................... 13 
+20 
+Third Party Rights .......................................................................................................................... 13 
+21 
+Comprehension of Contract and Specifications ........................................................................ 13 
+22 
+Non Disclosure .............................................................................................................................. 14 
+23 
+Advertisements, Publicizing Awards, News Releases and Conferences ................................ 14 
+24 
+Access To Purchaser’s Premises ................................................................................................ 15 
+25 
+Contractor’s COTS Responsibility ............................................................................................... 15 
+26 
+Conflict of Interest ......................................................................................................................... 15 
+27 
+Mergers, Acquisitions, Novations and Change of Name Agreements ..................................... 16 
+28 
+Inspections and Acceptance of Work .......................................................................................... 16 
+29 
+Key Personnel ................................................................................................................................ 17 
+30 
+Independent Contractor ................................................................................................................ 18 
+31 
+Third Party Co-Operation .............................................................................................................. 18 
+32 
+Security ........................................................................................................................................... 19 
+33 
+Ownership Title .............................................................................................................................. 20 
+34 
+Access to Contractor’s Premises ................................................................................................ 20 
+35 
+Access to Purchaser’s Premises ................................................................................................. 20 
+36 
+Care and Diligence of Property .................................................................................................... 21 
+37 
+Rights in Technical Data ............................................................................................................... 21 
+38 
+NCI Agency Code of Conduct ...................................................................................................... 21 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+ 
+ 
+39 
+Limitations On The Use or Disclosure of Purchaser Furnished Information (PFI) ................. 22 
+40 
+Cyber Incident Reporting .............................................................................................................. 23 
+41 
+Arbitration Clause .......................................................................................................................... 26 
+  
+            ANNEX A: NCI Agency Non-Disclosure Decleration……………………………………………27 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+3 
+ 
+ 
+PART II - CONTRACT SPECIAL PROVISIONS 
+ 
+1 Order of Precedence 
+1.1 In the event of any inconsistency in language, terms or conditions of the various parts of this 
+Contract, precedence will be given in the following order: 
+1.1.1 The Contract Signature Page (Basic plus any Amendment) 
+1.1.2 Issued Task Orders(TO) including Schedule of Supplies and Services and Task Order 
+Statement of Work (excluding the Representative Task Order issued alongside the RFQ for 
+evaluation purposes); 
+1.1.3 Part I – The Contract Special Provisions; 
+1.1.4 Part II The Contract General Provisions; 
+1.1.5 Part III – The IDIQ Statement of Work and its Annexes; 
+2 Scope of Work 
+2.1 
+This requirement establishes a dynamic marketplace that provides NATO with flexible access to 
+cybersecurity capabilities, tools, and services through task or delivery orders. 
+2.2 
+This Indefinite Quantity (IDIQ) framework is for Contractor support to surge cyber security 
+services from which the Purchaser may order quantities for delivery to different NATO sites and/or 
+NATO Nations through respective Task Orders (TO). 
+2.3 
+In order to fulfil that purpose, the Contractor shall deliver in accordance with the Contract 
+requirements, and against the prices specified in the Task Order Schedule of Supplies and 
+Services (SSS), the items or services identified in Task Orders (TOs, or Orders) issued from time to 
+time by the Purchaser, in the manner and at the time and location specified in the Task Order. 
+3 Indefinite Quantity   
+3.1 This is an indefinite-quantity contract for the supplies or services specified, and effective for the 
+period stated, in the Schedule. The quantities of supplies and services specified in the Schedule 
+are estimates only and are not purchased by this contract. 
+3.2 Delivery or performance shall be made only as authorized by orders issued in accordance with 
+the Ordering clause. The Contractor shall furnish to the Purchaser, when and if ordered, the 
+supplies or services specified in the Schedule up to and including the quantity designated in the 
+Schedule as the "maximum." The Purchaser shall order at least the quantity of supplies or 
+services designated in the Schedule as the "minimum." 
+3.3 Except for any limitations on quantities in the Order Limitations clause or in the Schedule, there is 
+no limit on the number of orders that may be issued. The Purchaser may issue orders requiring 
+delivery to multiple destinations or performance at multiple locations. 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+4 
+ 
+3.4 Any order issued during the effective period of this Contract and not completed within that period 
+shall be completed by the Contractor within the time specified in the order. 
+3.5 The contract shall govern the Contractor’s and Purchaser’s rights and obligations with respect to 
+that order to the same extent as if the order were completed during the Contract’s effective 
+period; provided, that the Contractor shall not be required to make any deliveries under this 
+Contract twelve (12) months beyond the effective ordering period date of the Contract. 
+4 Contract Type 
+4.1 This is a multiple-award Indefinite Delivery/Indefinite Quantity (IDIQ) Contract. The specific 
+Contract type for each Task or Delivery Order issued under this IDIQ will be determined at 
+the Order level based on the nature of the requirement and the applicable approval 
+requirements. 
+4.2 Task Orders may be issued on a: 
+4.2.1 Firm-Fixed-Price (FFP) basis, including FFP with economic price adjustment or FFP with 
+incentive provisions; 
+4.2.2 Time-and-Materials or Labor-Hour basis; or 
+4.2.3 Cost-Reimbursement basis, including Cost-Plus-Fixed-Fee, Cost-Plus-Incentive-Fee, or 
+Cost-Plus-Award-Fee. 
+4.3 Delivery or Task Orders may utilize more than one Contract type when this is appropriate to 
+the requirement. 
+4.4 The Purchaser will specify the applicable Contract type, pricing arrangement, and 
+associated terms and conditions in each individual Task or Delivery Order. 
+4.5 The Purchaser reserves the right to incorporate at the Task or Delivery Order level any 
+additional terms and conditions necessary to support the selected Contract type. This 
+includes clauses associated with Time-and-Materials, Labor-Hour, and Cost-
+Reimbursement arrangements. Such clauses may be added by reference or in full text in 
+the Task or Delivery Order to ensure compliance with procurement policy, pricing 
+requirements, and approval authorities. The Contractor acknowledges that issuance of a 
+Task or Delivery Order under a given Contract type requires the inclusion of all terms and 
+conditions needed for proper administration of that Contract type, and agrees to comply 
+with any clauses incorporated for this purpose. 
+5 Purchaser Obligations and Limitations 
+5.1 
+The Purchaser regards the CSDM IDIQ Contract holders as a ‘preferred vehicle’ for obtaining the 
+equipment and services specified in the Statement of Work, where the Purchaser is charged by 
+NATO to satisfy the requirement. The Purchaser may decide to solicit alternative sources if that is 
+deemed more favorable to the Purchaser. 
+5.2 This IDIQ Contract is subject to time limitation. The Purchaser is not to issue any order beyond 
+the Period of Performance of this IDIQ Contract as per Article 6 (Period of Performance) of these 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+5 
+ 
+Contract Special Provisions. 
+6 Period of Performance 
+6.1  The Contract is available for the placement of Task Orders against the broad scope of the 
+Statement of Work (SOW) for a five (5) years Period of Performance from the Effective Date of 
+Contract (EDC). 
+6.2 The Period of Performance of the Contract may be extended unilaterally by the Purchaser through 
+the exercise of options in accordance with the Article 17 (Options) of these Contract Special 
+Provisions. 
+6.3 The Period of Performance, alongside any Options, for each Task Order awarded under this 
+Contract shall be specified in the Task Order. Task Orders must be solicited and awarded prior to 
+the expiration of the Contract (including Optional ordering periods, if exercised). 
+6.4 After the Contract Period of Performance expires, the Contract will remain an active Contract until 
+the final Task Order is closed-out and shall govern the terms and conditions with respect to active 
+Task Orders to the same extent as if they were completed during the Contract Period of 
+Performance. 
+7 Ordering  
+7.1 Any supplies and services to be furnished under this contract shall be ordered by issuance of 
+delivery orders or task orders by the individuals or activities designated in the Schedule. Such 
+orders may be issued from date of award for a five (5) years Period of Performance from the 
+Effective Date of Contract (EDC). 
+7.2 A delivery order or task order is considered "issued" when: 
+7.2.1 If sent electronically, the Purchaser either 
+7.2.1.1 
+Posts a copy of the delivery order or task order to a Purchaser document access system, 
+and notice is sent to the Contractor; or 
+7.2.1.2 
+Distributes the delivery order or task order via email to the Contractor's email address. 
+7.2.2 Orders may be issued by methods other than those enumerated in this clause only if authorized 
+in the Contract. 
+8 Order Limitations   
+8.1 Minimum order 
+8.1.1 For each Contractor awarded under this IDIQ, The Purchaser guarantees a minimum value of 
+€200 over the Period of Performance of the Contract. 
+8.1.2 All awarded Task Orders to the Contractor shall be credited toward satisfaction of this minimum 
+order amount. 
+8.1.3 If the Contractor is not awarded any Task Order, The Purchaser shall pay €200 to the 
+Contractor. 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+6 
+ 
+8.1.4 The minimum order amount shall only be due and payable to Contractors that, as of the end of 
+the Period of Performance; 
+8.1.4.1 
+The off-ramping process is not applied to the Contractor during the Period of Performance 
+8.1.4.2 
+The Contractor is not suspended under any applicable regulations of The Purchaser.   
+8.1.5 Maximum order 
+8.1.5.1 
+The Contractor is not obligated to honor 
+8.1.5.1.1  Any order for a single item in excess of €40M; 
+8.1.5.1.2 Any order for a combination of items in excess of €150M; or 
+8.1.5.1.3 A series of orders from the same ordering office within 7 days that together call for quantities 
+exceeding the limitation in paragraphs 8.1.5.1.1 or 8.1.5.1.2 of this section. 
+8.1.5.1.4 The maximum amount of supplies or services that may be ordered during the effective period 
+of this Contract is €500M cumulatively amongst all contractors. 
+8.1.5.2 
+Notwithstanding paragraph 8.1.5.1.3 of this section, the Contractor shall honor any order 
+exceeding the maximum order limitations in paragraph 8.1.5 unless that order (or orders) is 
+returned to the ordering office within 1 working day after issuance, with written notice stating 
+the Contractor’s intent not to ship the item (or items) called for and the reasons. Upon 
+receiving this notice, the Purchaser may acquire the supplies or services from another 
+source. 
+9 Task/Delivery Ordering Procedure 
+9.1 
+Only the Contracting Officer may issue task orders to the Contractor, providing specific 
+authorization or direction to perform work within the scope of the Contract and as specified in the 
+schedule. The Contractor may incur costs under this Contract in performance of task/delivery 
+orders and task/delivery order modifications issued in accordance with this clause. No other costs 
+are authorized unless otherwise specified in the Contract or expressly authorized by the 
+Contracting Officer. 
+9.2 
+Each Task Order RFQ will include a Schedule of Supplies and Services, and/or a Statement of 
+Work, and/or may include any special instructions and conditions and technical evaluation criteria 
+for other than price related factors. 
+9.3 
+Each Task Order will be competed in accordance with Contract Special Provisions 10 
+9.4 
+Prior to issuing a task order, the Contracting Officer shall provide the Contractor with the following 
+data:  
+9.4.1 After review and any necessary discussions, the Contracting Officer may issue a task order to 
+the Contractor containing, as a minimum, the following: 
+9.4.1.1 
+Date of the order; 
+9.4.1.2 
+Contract number and order number; 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+7 
+ 
+9.4.1.3 
+Functional description of the work identifying the objectives or results desired from the task 
+order, including special instructions or other information necessary for performance of the 
+task; 
+9.4.1.4 
+When applicable, performance standards, and where appropriate, quality assurance 
+standards. 
+9.4.1.5 
+Maximum monetary amount authorized (cost and fee or price). This includes allocation of 
+award fee among award fee periods, if applicable; 
+9.4.1.6 
+When applicable, any other resources (travel, materials, equipment, facilities, etc.) 
+authorized; 
+9.4.1.7 
+Delivery/performance schedule including start and end dates; 
+9.4.1.8 
+If Contract funding is by individual task/delivery order, accounting and appropriation data; 
+9.4.2 If time constraints do not permit issuance of a fully defined task/delivery order, an  order which 
+includes a ceiling price may be issued. 
+9.4.3 The Contracting officer may amend tasks in the same manner in which they are issued. 
+9.4.4 In the event of a conflict between the requirements of the task order and the Contractor's 
+approved task plan, the task order shall prevail. 
+10 Task/Delivery Order Competition and Award Procedures 
+10.1 
+Task/Delivery Orders under this IDIQ will be competed and awarded in accordance with 
+NATO procurement policy and procedures.   
+10.2 
+The Contracting Officer has broad discretion to determine the most suitable competition 
+method for each order, drawing on streamlined procedures where appropriate. This may include: 
+10.2.1 Full competition among all qualified IDIQ holders under the related one or more LOT Category 
+(functional domain); 
+10.2.2 Limited competition among a subset of qualified IDIQ holders under the related LOT Category 
+(functional domain); 
+10.2.3 Limited competition, such as requests for quotation to a subset of contractors using simplified or 
+accelerated techniques; 
+10.2.4 Single-source (sole-source) awards, when justified and aligned with NATO’s exception criteria or 
+approved by the applicable NATO committee. 
+10.3 The specific competition strategy, solicitation format, evaluation methodology and selection 
+criteria will be clearly described in each task/delivery order solicitation. The Purchaser will tailor its 
+approach based on mission objectives, urgency, complexity, and sensitivity- applying streamlined 
+acquisition authority where permitted by NATO policy and procedures. 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+8 
+ 
+11 Pricing 
+11.1 
+All pricing will be solicited, submitted, and evaluated at the Task/Delivery Order level. Each 
+Task/Delivery Order Request for Proposal (T/DORFP) will specify the required pricing structure 
+(e.g., Firm-Fixed-Price, Time-and-Materials, or Cost-Reimbursement), the basis for evaluation, and 
+the applicable pricing instructions. 
+11.2 
+The Purchaser reserves the right to request cost or pricing data, as appropriate, for individual 
+Task/Delivery Orders in accordance with applicable NATO procurement policy and procedures. 
+11.3 
+Each task/delivery order will have a monetary obligation and a detailed CLIN list associated 
+with the Schedule of Supplies and Services (SSS) at the ordering level with corresponding 
+Statement of Work (SoW) specifications for the Contractor to perform that is within the general 
+scope of this Contract. This Contract will come into effect with the placing of the first order which will 
+constitute the initial obligation. 
+12 On-Ramping 
+12.1 
+ The Purchaser has determined that it is in the Purchaser’s best interest that at all times 
+during the term of the IDIQ Contract, there remain an adequate number of contractors eligible to 
+compete for Delivery/Task Orders. Over time, the total number of contractors may fluctuate due to 
+various reasons including industry consolidation, significant changes in the marketplace or 
+advances in technology, general economic conditions, the Purchaser's exercise of the off-ramp 
+process, or other reasons. 
+12.2 
+Recognizing this, the Purchaser intends to review the total number of IDIQ Contractors 
+participating at the Delivery/Task Order level and determine whether it would be in the Purchaser’s 
+best interest to initiate on-ramping to add new IDIQ Contractors to this IDIQ Contract.   
+12.3 
+Contractors are hereby notified that the Purchaser reserves the right to conduct on-ramping 
+procedures as described below:  
+12.3.1 Purchaser determines, at its sole discretion, that additional competition is required at the 
+delivery/task order level.  
+12.3.2 An on-ramping notice is published following NATO procurement policy and procedures (i.e 
+Notification of Intent).  
+12.3.3 An on-ramp solicitation is issued under current NATO procurement policy and procedures. 
+12.3.4 The solicitation identifies the total anticipated number of new Contracts that NCIA intends to 
+award.  
+12.3.5 Any offeror that meets the eligibility requirements set forth in the on-ramp solicitation may submit 
+a proposal in response to the solicitation.  
+12.3.6 The award decision under the on-ramp solicitation is based upon substantially the same 
+evaluation factors as the original solicitation.  
+12.3.7 The terms and conditions of any resulting awards are materially identical to the existing IDIQ 
+Contract; and  
+12.3.8 The initial IDIQ Contract awards will establish the periods of performance; any additional 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+9 
+ 
+Contracts awarded after the initial Contracts will have the same period of performance and 
+ultimate potential expiration date as the existing Contracts. 
+12.4 
+The guaranteed minimum and maximum order amounts for IDIQ Contracts awarded in 
+accordance with the On-Ramp Clause are subject to the limitations defined in Clause Ordering 
+Limitations. 
+12.5 
+Immediately upon on-ramping, the Contractor is eligible to submit a proposal in response to 
+any task/delivery order Competition and be considered for award. 
+13 Off-Ramping 
+13.1 
+Off-ramping provides flexibility to remove Contractors that are no longer providing value 
+because they are not actively competing for orders, no longer provide the innovative solutions 
+desired, no longer providing satisfactory services or performance, or for other reasons. 
+13.2 
+The Purchaser reserves the unilateral right to off-ramp Contractors who are no longer 
+needed to meet program objectives. Contractors may be off-ramped from new work even while 
+continuing current work. Off-ramping methods may result from one of the following conditions: 
+13.2.1 Not exercising a Contractor’s option 
+13.2.2 Debarment, Suspension, or Ineligibility  
+13.2.3 Termination  
+13.2.4 Failure to meet the standards of performance, deliverables, or compliances. 
+13.2.5 Not bidding in task/delivery order competitions under their awarded Lot(s). As a condition of 
+continued eligibility, each Contractor shall submit a responsive proposal to at least one-third 
+(33%) of the task order solicitations issued to their Lot over a rolling 18-month period, or at least 
+one proposal per year if fewer opportunities exist. Contractors that fail to meet this threshold 
+may be subject to off-ramp review. 
+14 Terms of Delivery 
+ 
+14.1 
+Deliverables under this Contract, shall adhere to the requirements stipulated in the IDIQ SOW 
+and the respective Task Order. 
+ 
+15 Invoices and Payment Terms 
+ 
+15.1 
+This Clause replaces Clause 25 "Invoices and Payment" of Contract General Provisions. 
+ 
+15.2 
+Following Purchaser written acceptance of Goods and Services required under the TO, the 
+Contractor shall submit invoices at the completion and acceptance of the TO. 
+ 
+15.3 
+No payment shall be made with respect to undelivered supplies; works not performed, 
+documentation not delivered, services not rendered and/or incorrectly submitted invoices. 
+ 
+15.4 
+No payment shall be made for additional items delivered that are not specified in the Task 
+Order. 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+10 
+ 
+ 
+15.5 
+Evidence of the acceptance by the Purchaser shall be attached to all invoices. 
+ 
+15.6 
+The Contractor shall note that the Purchaser is exempt from customs duties and VAT. The 
+invoice amount shall be exclusive of VAT and exclusive of all Taxes and Duties as per Article 26 
+“Taxes and Duties” of the NCI Agency, Contract General Provisions.  
+ 
+15.7 
+Invoices shall be properly supported with any necessary reports, certificates, statements, 
+receipts, written evidence of acceptance by the Purchaser and any other required documentation in 
+accordance with the terms of the Contract. 
+ 
+15.8 
+The invoice shall contain the following certificate: 
+“I certify that the above invoice is true and correct, that the delivery of the above described items 
+has been duly effected and/or that the above mentioned services have been rendered and the 
+payment therefore has not been received.” 
+ 
+15.9 
+The certificate shall be signed by a duly authorised company official on the designated original. 
+ 
+15.10 Invoices referencing “CO-424296-CSDM / Task Order No XXX or Purchase Order No XXX” 
+shall be submitted to:accountspayable@ncia.nato.int 
+ 
+15.11 No paper invoices will be accepted. 
+ 
+15.12 NCI Agency will make payment within 30 days of receipt by NCI Agency of a properly prepared 
+and documented invoice 
+ 
+16 Contract Administration 
+ 
+16.1 
+All notices and communications between the Contractor and the Purchaser shall be written and 
+conducted in the English language. Contract modifications shall only be valid when received in 
+writing from the General Manager, NCI Agency, and/or the NCI Agency Contracting Authority. 
+ 
+16.2 
+Formal letters and communications shall subsequently be sent by e-mail to the official points of 
+contact quoted in this Contract. Physical copies may be delivered through the following formal 
+communication means; personal delivery, sent by mail/ registered mail/ courier/ or other delivery 
+service. 
+ 
+16.3 
+Informal notices and informal communications may be exchanged by all communication means, 
+including telephone and e-mail. All informal communication must be confirmed by a formal letter or 
+other formal communication to be contractually binding. 
+ 
+16.4 
+All notices and communications shall be effective on receipt. 
+ 
+16.5 
+Official Points of Contact: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+11 
+ 
+Purchaser 
+Contractor 
+NCI Agency 
+NATO Headquarters 
+Avenue Leopold III 
+1110 Brussels 
+Belgium 
+ 
+For Contractual matters: 
+To be confirmed at Contract Award  
+For Contractual matters:  
+ 
+For Technical & Administrative matters:  
+To be confirmed at Contract Award 
+For Technical & Delivery matters: 
+ 
+ 
+ 
+17 Options 
+ 
+17.1 
+The Purchaser may require continued performance of any services within the limits and at the 
+rates specified in the Contract. The Option provision may be exercised up to a maximum of five (5) 
+times with each Option being of twelve (12) months duration. 
+ 
+17.2 
+The existence of an Option does not imply that it will be exercised. 
+ 
+17.3 
+The Purchaser may extend the Period of Performance of this Contract by written notice to the 
+Contractor up to 30 calendar days prior to the end of the Contract Period of Performance. 
+ 
+17.4 
+If the Purchaser exercises this Option, the extended contract shall be considered to include this 
+Options Article. 
+18 Data Sovereignty 
+ 
+18.1 
+The Contractor acknowledges that the performance of the Contract may require the processing, 
+exchange, transmission and/or storage of Purchaser Data by the Contractor or the Contractor’s 
+cloud service provider(s) (including but not limited to commercial cloud service providers), 
+Subcontractors or suppliers. 
+ 
+18.2 
+The Contractor shall not disclose or use the Purchaser Data for any purpose other than the strict 
+provision of Cloud Services to the Purchaser under the Contract, or any other purpose as explicitly 
+authorized by the Purchaser in writing. The Contractor shall process the Purchaser Data in full 
+compliance with and within the limits of the explicit written instructions and authorization granted to it 
+by the Purchaser, and in compliance with the security requirements as set forth in Clause 32.  
+ 
+18.3 
+The Contractor acknowledges that the Purchaser shall at all times retain full access and 
+unrestricted control over all Purchaser Data. The Purchaser’s right of access and control shall 
+include the Purchaser being able to retrieve, delete, duplicate and transfer all Purchaser Data at any 
+moment during the term of Contract. Data created by the use of any Equipment (such as vehicles or 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+12 
+ 
+devices, whether or not provided by the Contractor), and collected and stored by the Contractor 
+(such as, without limitation, telemetry data), shall be regarded as Purchaser Data.    
+ 
+18.4 
+The Purchaser shall retain exclusive ownership, title, interest and all applicable IPRs in and to 
+the Purchaser Data provided directly or indirectly to the Contractor or any of its Subcontractors or 
+suppliers throughout the Contract. The Purchaser shall have the right to transfer the Purchaser Data 
+to, or share the Purchaser Data with third parties, and it shall have the right to request that 
+Purchaser Data are transferred to or shared with a third party if the Purchaser is not able to perform 
+such actions by itself. The Contractor shall make no statement or take no action to deny or restrict 
+the rights of the Purchaser.  
+ 
+18.5 
+With regard to personal Purchaser Data, the Contractor will act as a processor of the Purchaser 
+Data on behalf of the Purchaser and only for the purposes of the Contract, and the Purchaser as a 
+controller (who determines the purpose, means and conditions of the Purchaser Data).  
+ 
+18.6 
+The Contractor shall make sure to process Purchaser Data exclusively within the agreed 
+territory and in any case exclusively within NATO Member Nations. Under no circumstances shall 
+the Contractor (nor any Subcontractor or entity acting on behalf of the Contractor) process any 
+Purchaser Data within a non-NATO Member Nation, nor export any Purchaser Data to such nation.  
+ 
+18.7 
+The Contractor shall only store, transit or process Purchaser data within NATO geographic 
+locations and cloud regions explicitly approved in writing by the Purchaser. Any proposed changes 
+to data residency must receive prior written consent from the Purchaser. 
+ 
+18.8 
+In addition to the Contractor’s obligations regarding the reporting and remediation of Cyber 
+Incidents, the Contractor shall immediately inform the Purchaser in the event the Contractor 
+becomes aware of any identified or potential loss of Purchaser Data or breach of integrity or 
+confidentiality of the Purchaser Data. In any such cases the Contractor shall assist the Purchaser in 
+mitigating the impact thereof and shall fully cooperate with the Purchaser to notify affected 
+individuals and/or relevant authorities.  
+ 
+18.9 
+Any breach by the Contractor of the obligations relating to Purchaser Data is subject to 
+Contractor liability under the Contract in addition to it constituting a default that constitutes a right for 
+the Purchaser to terminate the Contract entirely or partially (Termination for Default).  
+ 
+18.10 Contractor’s obligations under this clause shall survive termination or expiration of this Contract. 
+ 
+Purchaser Immunity – Data Disclosure Requests  
+ 
+18.11 The Contractor acknowledges that any Purchaser Data is protected by international treaties and 
+falls under the inviolability of archives as set out in the 1951 Ottawa Agreement on the Status of the 
+North Atlantic Organization, National Representatives and International Staff and the 1952 Paris 
+Protocol on the Status of International Military Headquarters set up pursuant to the North Atlantic 
+Treaty. 
+ 
+18.12 The Contractor shall not give access to any third party (including competent authorities) to any 
+Purchaser Data without the prior written authorization of the Purchaser, unless such request for 
+prior authorization would place the Contractor in breach of national law. 
+ 
+18.13 The Contractor shall notify the Purchaser  without delay of any legally binding request for 
+disclosure of Purchaser Data by any competent national public authority, including an authority from 
+a third country (hereafter “Data Disclosure Requests” or “DDR”). The notification shall include 
+sending the Purchaser a copy of the DDR and a copy of the request by the Contractor to the 
+competent requesting authority to include the Purchaser directly into the DDR process. The 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+13 
+ 
+Contractor shall let the Purchaser interact with any authority, instance or legally competent 
+requestor. 
+ 
+18.14 In case the Contractor is legally prohibited from exchanging the DDR with the Purchaser, the 
+Contractor shall ensure to (i) invoke the aforementioned inviolability of NATO/Purchaser Data 
+towards the competent requesting authority, (ii) pursue all available options of appeal, (iii) seek 
+interim measures with suspending effect until the competent requesting authority has decided on 
+the merits, and (iv) not disclose any Purchaser Data until a non-appealable decision is granted. 
+ 
+18.15 The Contractor shall at all times during a DDR process limit disclosure of Purchaser Data to the 
+absolute minimum (e.g. by imposing confidentiality restrictions or other limitations of use), including 
+in case of a non-appealable decision by the competent requesting authority. 
+ 
+18.16 The Contractor shall promptly notify the Purchaser upon becoming aware of any direct access 
+by a competent requesting authority to Purchaser Data (e.g. without due process or prior request) 
+and provide information available to the Contractor in this respect, to the extent permitted by law. 
+ 
+18.17 The Contractor shall instruct its Subcontractors involved in the processing of Purchaser Data to 
+strictly abide by the relevant commitments and requirements in case of a DDR addressed directly to 
+a Subcontractor by a competent requesting authority. 
+19 Limitation of Liability 
+ 
+19.1 
+Except as otherwise expressly provided in this contract, the Contractor’s liability to the 
+Purchaser for damages arising from any breach of the contract, whether in Contract or otherwise, 
+shall not exceed the total amount paid or payable under the Contract. 
+ 
+19.2 
+The limitation of liability does not apply to: Claims arising from gross negligence willful 
+misconduct or fraud by the Contractor; Liabilities for injuries or death caused by the Contractor’s 
+negligence or wrongful acts; Any obligations under indemnification provisions included in this 
+Contract; Any penalties or damages expressly specified in applicable federal laws or regulations. 
+  
+19.3 
+Neither party shall be liable to the other for incidental, indirect or consequential damages, 
+including but not limited to lost profits, loss of revenue, or loss of use, arising out of the performance 
+of the Contract, even if the possibility of such damages has been disclosed in advance or could 
+have been reasonably foreseen.  
+ 
+19.4 
+This clause does not limit the Contractor’s liability for third-party claims arising under the 
+Contract, where such liability is not expressly limited by law.  
+ 
+19.5 
+Nothing in this clause shall impair the Purchaser’s right to seek equitable remedies, specific 
+performance or other relief as allowed under applicable laws or regulations. 
+20 Third Party Rights 
+ 
+20.1 
+Notwithstanding anything to the contrary elsewhere in the Contract, no right is granted to any 
+person who is not a Party to the Contract to enforce any term of the Contract in its own right and the 
+Parties to the Contract declare that they have no intention to grant any such right. 
+ 
+21 Comprehension of Contract and Specifications 
+ 
+21.1 
+The Contractor warrants that he has read, understood and agreed to each and all terms, 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+14 
+ 
+articles, clauses, specifications and conditions specified in the Contract and that this signature of the 
+Contract is an acceptance through delivery, without reservations, of the said Contract terms within 
+their normal and common meaning. 
+21.2 
+The Contractor hereby acknowledges that he has no right to assert against the Purchaser, its 
+officers, agents or employees, any claims or demands with respect to the aforesaid specifications as 
+are in effect on the date of award of this Contract. 
+21.2.1 Based upon impossibility of performance, defective, inaccurate, impracticable, insufficient or 
+invalid specifications, or, 
+21.2.2 Otherwise derived from the aforesaid specifications, and hereby waives any claims or demands 
+so based or derived as might otherwise arise. 
+21.2.3 Notwithstanding Clause 16 “Changes” in Contract General Provisions or any other Clause(s) of 
+the Contract, the Contractor hereby agrees that no changes to the aforesaid specifications 
+which may be necessary to permit achievement of the requirements specified herein for the 
+Contractor’s proposed work shall entitle the Contractor either to any increase in the FFP as set 
+forth in this Contract. 
+22 Non Disclosure 
+ 
+22.1 
+The Contractor’s performance under this Contract may require access to third party data and 
+information. The Contractor shall exercise the same degree of care for such third party data and 
+information that it undertakes to preserve and protect its own data and information. 
+22.2 
+All Contractor and Sub Contractor personnel working at any NATO Organizations/ Commands 
+premises or having access to NATO classified/commercial-in-confidence information must certify 
+and sign the Non-Disclosure Declaration at Annex A hereto and provide it to the NCI Agency 
+Contracting Officer. 
+22.3 
+The Contractor and Sub Contractors may be reasonably required to sign subject to their review 
+other non-disclosure agreements or certificates for access to specific information to complete tasks. 
+22.4 
+The Contractor shall ensure that its officers, employees, agents and Sub-Contractors shall have 
+been made aware of the requirements of confidentiality and shall not cause or permit the data 
+and/or information to be either totally or partially disclosed to any unauthorized Contractor personnel 
+or third party personnel. 
+22.5 
+The Contractor shall be liable for all damages resulting from the non-authorized use of the data 
+and/or information by the Contractor’s personnel. 
+ 
+23 Advertisements, Publicizing Awards, News Releases and Conferences 
+ 
+23.1 
+All press releases or announcements about any Contract/task order award hereunder shall be 
+approved by the Contract/task order CO prior to release. Under no circumstances shall the 
+Contractor, subcontractor, teaming partner, or anyone acting on behalf of the Contractor, refer to the 
+supplies, services, or equipment furnished pursuant to the provisions of this Contract in any publicity 
+news release or commercial advertising without first obtaining explicit written consent to do so from 
+the Contract/task order CO. The Contractor agrees not to refer to awards in commercial advertising 
+in such a manner as to state or imply that the product or service provided is endorsed or preferred 
+by the Purchaser or is considered by the Purchaser to be superior to other products or services. 
+ 
+23.2 
+Any presentation, white paper, article et cetera written, submitted or presented by Contractor 
+personnel shall be reviewed and approved by the CO prior to delivery. This special requirement 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+15 
+ 
+shall apply whether the Contractor personnel is acting on behalf of the company or unofficially on 
+behalf of himself or herself. 
+ 
+24 Access To Purchaser’s Premises 
+ 
+24.1 
+The Contractor acknowledges that Purchaser premises to which it shall provide the Contractor 
+Deliverables vary in physical size, occupancy levels and types. 
+ 
+24.2 
+The Contractor shall observe, and ensure that the Contractor’s Team and Subcontractors 
+observe, all health and safety rules and regulations and any other security requirements that apply 
+at any of Purchaser’s premises, including any the Purchaser policies and processes which may be 
+communicated by the Purchaser to the Contractor. 
+25 Contractor’s COTS Responsibility 
+25.1 
+The Contractor shall monitor changes and/or upgrades to commercial off the shelf (COTS) 
+software or hardware (if any) to be utilized under subject Contract. 
+ 
+25.2 
+For COTS items which are or could be impacted by obsolescence issues, as changes in 
+technology occur, the Contractor will propose substitution of new products/items for inclusion in this 
+Contract. The proposed items should provide at least equivalent performance and/or lower life-cycle 
+support costs, or enhanced performance without a price or cost increase. 
+ 
+25.3 
+The Contractor will provide evidence with respect to price and performance of the equipment 
+being proposed as well as data proving an improvement in performance and/or a reduction in price 
+and/or life-cycle support costs. If necessary for evaluation by the Purchaser, the Contractor shall 
+provide a demonstration of the proposed items. Should the Purchaser decide that the proposed 
+item(s) should be included in the Contract, an equitable price adjustment will be negotiated and the 
+proposed item(s) shall be added to the Contract by bilateral modification under the authority of this 
+Clause. 
+ 
+25.4 
+The Contractor shall notify the Purchaser of any proposed changes in the commercial off the 
+shelf software or hardware to be utilized. Such notification shall provide an assessment of the 
+changes and the impact to any other items to be delivered under this Contract. 
+26 Conflict of Interest 
+26.1 
+A conflict of interest means that because of other activities or relationships with other persons or 
+entities, a Contractor is unable, or potentially unable to render impartial assistance or advice to the 
+Purchaser, or the Contractor’s objectivity in performing the Contract work is, or might be otherwise 
+impaired, or the Contractor has an unfair competitive advantage. Conflict of interest includes 
+situations where the capacity of a Contractor (including the Contractor’s executives, directors, 
+consultants, subsidiaries, parent companies or sub-contractors) to give impartial, technically sound 
+advice or objective performance is or may be impaired or may otherwise result in a biased work 
+product or performance because of any past, present or planned interest, financial or otherwise in 
+organizations whose interest may substantially affected or be substantially affected by the 
+Contractor’s performance under the Contract. 
+ 
+26.2 
+The Contractor is responsible for maintaining and providing up-to-date conflict of interest 
+information to the Contracting Officer. If, after award of this Contract or task order herein, the 
+Contractor discovers a conflict of interest with respect to this Contract which could not reasonably 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+16 
+ 
+have been known prior to award, or if any additional conflicts or potential conflicts arise after award, 
+the Contractor shall give written notice to the Contracting Officer as set forth below. 
+ 
+26.3 
+If, after award of this Contract herein, the Purchaser discovers a conflict of interest with respect 
+to this Contract or task order, which has not been disclosed by the Contractor, the Purchaser may at 
+its sole discretion request additional information to the Contractor, impose mitigation measures or 
+terminate the Contract for default in accordance with Article 39 (Termination For Default) of the NCI 
+Agency, Contract General Provisions. 
+ 
+26.4 
+The Contractor's notice called for in Clause 26.2 above shall describe the actual, apparent, or 
+potential conflict of interest, the action(s) the Contractor has taken or proposes to take to avoid or 
+mitigate any conflict, and shall set forth any other information which the Contractor believes would 
+be helpful to the Contracting Officer in analyzing the situation. Any changes to the Contractors 
+Conflict of Interest Mitigation Plan, if any is incorporated in the Contract, should be also detailed. 
+ 
+26.5 
+The Contractor has the responsibility of formulating and forwarding a proposed mitigation plan to 
+the Contracting Officer, for review and consideration. This responsibility arises when the Contractor 
+first learns of an actual, apparent, or potential conflict of interest. 
+ 
+26.6 
+If the Contracting Officer in his/her discretion determines that the Contractor's actual, apparent, 
+or potential conflict of interest remains, or the measures proposed are insufficient to avoid or 
+mitigate the conflict, the Contracting Officer will direct a course of action to the Contractor designed 
+to avoid, neutralize, or mitigate the conflict of interest. If the parties fail to reach agreement on a 
+course of action, or if having reached such agreement the Contractor fails to strictly adhere to such 
+agreement during the remaining period of Contract performance, the Contracting Officer has the 
+discretion to terminate the Contract for default or alternatively refrain from exercising any further 
+Option or Work Package under the Contract. 
+ 
+26.7 
+The Contractor’s misrepresentation of facts in connection with a conflict of interest reported or a 
+Contractor’s failure to disclose a conflict of interest as required shall be a basis for default 
+termination. 
+ 
+27 Mergers, Acquisitions, Novations and Change of Name Agreements 
+ 
+27.1 
+If a Contractor merges, is acquired, or recognizes a successor in interest to Purchaser contracts 
+when Contractor assets are transferred; or, recognizes a change in a Contractor’s name; or, 
+executes novation agreements and change-of-name agreements by a CO other than the 
+Purchaser’s CO named in Article 42 of these Contract Special Provisions, the Contractor must notify 
+the Purchaser’s CO at least thirty (30) days in advance and provide a copy of the novation or other 
+any other agreement that changes the status of the Contractor for signature by the Purchaser. Any 
+successor must be in full compliance with all terms and conditions of this Contract. 
+28 Inspections and Acceptance of Work 
+ 
+28.1 
+This Clause augments Clause 21 “Inspection and Acceptance of Work” of Contract General 
+Provisions. 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+17 
+ 
+28.2 
+Should the Purchaser give the Contractor the opportunity, at the Contractor’s expense, to carry 
+out remedial services as is necessary to correct the Contractor’s failure or otherwise to rectify any 
+breach, these remedial services shall be completed within Purchaser-specified time limits. 
+ 
+28.3 
+The services to be provided by the Contractor's personnel under this Contract shall conform to 
+the highest professional and industry standards and practices. Inspection of the services provided 
+will be made by the Purchaser's Technical representatives or another authorised designee in 
+accordance with the specifications in Part IV - SOW. Services performed by the Contractor which do 
+not conform to the highest professional and industry standards may result in the Purchaser 
+requesting that such work be performed again at no increase in the price of the contract. Repeated 
+instances of work performed which fails to meet the standards and practices may result in 
+termination of the Contract for Default. 
+ 
+28.4 
+This Clause 28 of Contract Special Provisions and Clause 21 of Contract General Provisions 
+shall also apply to any remedial services carried out by the Contractor 
+29 Key Personnel 
+29.1 
+The designated Contractor personnel fulfilling the roles described in the SOW are considered 
+Key Personnel for successful Contract performance and are subject to the provisions of this Clause 
+as set forth in the following paragraphs. 
+29.2 
+The following personnel are considered Key Personnel for successful contract performance and 
+is subject to the provisions of this Clause as set forth in the following table: 
+ 
+Role 
+Name 
+Project Manager (PM) 
+Technical Lead (TL) 
+ 
+29.3 
+Key Personnel are not necessarily required to work full-time in that position. Therefore, it is 
+possible for an individual to fill more than one Key Personnel role at the same time, assuming the 
+person is qualified to perform both roles. 
+ 
+29.4 
+Under the terms of this Clause, Key Personnel may not be voluntarily diverted by the Contractor 
+to perform work outside the Contract unless approved by the Purchaser. In cases where the 
+Contractor has no control over the individual’s non-availability (e.g. resignation, sickness, incapacity, 
+etc.), the Contractor shall notify the Purchaser immediately of a change of Key Personnel and offer 
+a substitute with equivalent qualifications at no additional costs to the Purchaser within 21 days of 
+the date of knowledge of the prospective vacancy. 
+ 
+29.5 
+The Contractor shall tale all reasonable steps to avoid changes to Key Personnel assigned to 
+this project except where changes are unavoidable or are of a temporary nature. Any replacement 
+personnel shall be of a similar grade, standard and experience as the individual to be substituted 
+and must meet the minimum qualifications and required skills cited in the attached SOW. 
+ 
+29.6 
+The Purchaser shall approve the dedicated personnel, as well as the replacement personnel. 
+The Purchaser has the right to refuse any proposed substitution as not meeting the qualifications 
+and request the Contractor to offer another qualified individual in lieu thereof.  
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+18 
+ 
+29.7 
+The Purchaser reserves the right to reject a Contractor’s staff member after acceptance of a 
+Contractor’s staff member on the basis of their CV if the individual is not providing the required level 
+of support. The Purchaser will inform the Contractor in writing in case such a decision is taken and 
+the Contractor shall propose and make another staff member available within three working days 
+after the written notification. 
+ 
+29.8 
+The Purchaser Contracting Authority will confirm any consent given to a substitution in writing 
+through an Amendment to the Contract stating the effective date of change of personnel and only 
+such written consent shall be deemed as valid evidence of Purchaser consent. Each of the 
+replacement personnel will also be required to sign the Non-Disclosure Declaration at Annex A 
+hereto prior to commencement of work. 
+ 
+29.9 
+The Purchaser may, for just cause, require the Contractor to remove his employee. Notice for 
+removal will be given to the Contractor by the Purchaser in writing and will state the cause justifying 
+the removal. The notice will either demand substitution for the individual involved and/or contain a 
+notice of default and the remedies to be sought by the Purchaser. 
+ 
+29.10 In those cases where, in the judgment of the Purchaser, the inability of the Contractor to provide 
+a suitable replacement in accordance with the terms of this Clause may potentially endanger the 
+progress under the Contract, the Purchaser shall have the right to terminate the Contract as 
+provided under Clause 39 “Termination for Default” of Contract General Provisions. 
+ 
+30 Independent Contractor 
+30.1 
+The Personnel provided by the Contractor in response to this Contract are at all times 
+employees of the Contractor and not the Purchaser. In no case shall Contractor personnel act on 
+behalf of or as an agent for NATO or any of its bodies. In no way shall the Contractor personnel 
+claim directly or indirectly to represent NATO in an official capacity or claim themselves to be NATO 
+employees. 
+ 
+30.2 
+The Purchaser shall not be responsible for securing work permits, lodging, leases nor tax 
+declarations, driving permits, etc., with national or local authorities. Contractor’s personnel 
+employed under this Contract are not eligible for any diplomatic privileges or for NATO employee 
+benefits. 
+ 
+30.3 
+The Contractor is responsible for providing the necessary insurance for his personnel and 
+equipment as needed in the area of operations and for performing the contract. 
+ 
+31 Third Party Co-Operation 
+ 
+31.1 
+Subject to its other obligations under this Contract, the Contractor shall be open, co-operative 
+and provide reasonable assistance to any third party supplier providing services to the Purchaser or 
+to any third party to whom the Purchaser sub-contracts or delegates (or tasks to act in pursuance 
+of) any of its rights and obligations under this Contract (each such third party being a “Purchaser 
+Third Party”. This assistance shall include: 
+ 
+31.1.1 Providing such information about the manner in which the Contractor Deliverables are provided 
+as is reasonably necessary for Purchaser Third Parties to provide their services and 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+19 
+ 
+deliverables to the Purchaser or carry out such activities as have been delegated to them by the 
+Purchaser; 
+ 
+31.1.2 Making available to, or accepting information from, Purchaser Third Parties (including, where 
+appropriate and agreed with the Purchaser, through the development of interfaces or 
+information exchanges between the Contractor and Purchaser Third Parties); 
+ 
+31.1.3 Using its reasonable endeavours to prevent, resolve and limit the impact on the Purchaser of 
+any disputes or disagreements between it and any Purchaser Third Parties; and 
+ 
+31.1.4 Meeting with the Purchaser and Purchaser Third Parties to discuss the Contractor Deliverables 
+and the services and deliverables provided by third parties. 
+ 
+31.2 
+Without limiting the Contractor's obligations, the Contractor shall inform the Purchaser of any 
+disputes or disagreements between it and any of Purchaser Third Parties that may affect the 
+provision of the Contractor Deliverables. 
+ 
+32 Security 
+ 
+32.1 
+This Article supplements Article 11 “Security” of the Contract General Provisions 
+ 
+32.2 
+Unless specified otherwise in any subsequent Task Order, the security classification of this 
+Contract is NATO UNCLASSIFIED. 
+ 
+32.3 
+Contractor and Sub-Contractor personnel working on this Contract, visiting or working at NATO 
+or National premises in connection with this Contract shall possess a NATO SECRET security 
+clearance confirmed to the Purchaser by the relevant National Security Authority. This requirement 
+applies to all sub-contracts issued by the Contractor for effort under this prospective Contract. 
+ 
+32.4 
+It is the responsibility of the Contractor to ensure that his personnel obtain the required security 
+clearances and transmit this information to the sites to be visited in adequate time that the site may 
+perform the appropriate administration. Contractors are advised that the personnel security process 
+may be lengthy. The Purchaser bears no responsibility for the failure of the Contractor to secure the 
+required clearances for its personnel within the necessary time. 
+ 
+32.5 
+Failure to obtain or maintain the required level of security for Contractor personnel for the period 
+of performance of this Contract shall not be grounds for any delay in the scheduled performance of 
+this Contract and may be grounds for termination under Article 11 and Article 39 of the NCI Agency, 
+Contract General Provisions. 
+ 
+32.6 
+The Contractor’s Team Members shall possess a valid passport or ID Card and is required to 
+maintain its validity for duration of the Contract. 
+ 
+32.7 
+All NATO CLASSIFIED material entrusted to the Contractor shall be handled and safeguarded 
+in accordance with the applicable security regulations. 
+ 
+32.8 
+If the Contractor is provided REACH Devices, at the end of the Contract, the Contractor shall 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+20 
+ 
+deliver all the documentation and information collected and generated on REACH devices in 
+support of this Contract to the Purchaser. This includes a certificate that no copies are retained at 
+the Contractor’s facilities. Additionally, any REACH equipment that had been connected to a 
+classified network during this Contract shall be returned to the Purchaser (i.e. laptops, USB-keys, 
+etc.).In the performance of all works under this Contract, it shall be the Contractor’s responsibility to 
+ascertain and comply with all applicable NATO and National security regulations as implemented by 
+NATO and by the local authorities. 
+ 
+32.9 
+The Contractor shall note that there are restrictions regarding the carriage and use of electronic 
+device (e.g. laptops, cell/mobile telephones) in Purchaser secured locations. The Contractor shall 
+be responsible for satisfying and obtaining from the appropriate site authorities the necessary 
+clearance to bring any such equipment into the facility. Unless specified otherwise in any 
+subsequent Task Order, the IDIQ Statement of Work defines the level of security of information 
+exchanged and used for performance of the Contract. 
+ 
+33 Ownership Title 
+ 
+33.1 
+This Article supplements Article 24 “Ownership and Title” of the Contract General Provisions 
+33.2 
+Title to tangible or intangible Deliverables covered by this Contract shall remain with the 
+Contractor until, and shall pass to the Purchaser upon Acceptance by the Purchaser or receipt of 
+the supplies and/or services by the Purchaser at the destination specified in the Contract, whichever 
+is the later. 
+ 
+33.3 
+Notwithstanding paragraph 33.2, the risk of loss or damage to supplies and/or services which 
+fail to conform to the requirements of the Contract shall remain with the Contractor until cure and 
+Acceptance, at which time paragraph 33.2 shall apply. 
+ 
+33.4 
+Notwithstanding paragraph 33.3 above the Contractor shall not be liable for the loss of or 
+damage to supplies caused by the negligence of officers, agents or employees of the Purchaser 
+acting within the scope of their employment. 
+34 Access to Contractor’s Premises 
+ 
+34.1 
+Following reasonable written notice, the Contractor shall provide the Purchaser’s 
+Representatives all reasonable access to its premises for the purpose of monitoring the Contractor’s 
+progress and quality standards in performing the Contract 
+35 Access to Purchaser’s Premises 
+ 
+35.1 
+The Contractor acknowledges that Purchaser premises to which it shall provide the Contractor 
+Deliverables vary in physical size, occupancy levels and types. 
+ 
+35.2 
+The Contractor shall observe, and ensure that the Contractor’s Team and Sub-contractors 
+observe, all health and safety rules and regulations and any other security requirements that apply 
+at any of Purchaser’s premises, including any the Purchaser policies and processes which may be 
+communicated by the Purchaser to the Contractor. 
+ 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+21 
+ 
+36 Care and Diligence of Property 
+ 
+36.1 
+The Contractor shall use reasonable care to avoid damaging building, equipment, and 
+vegetation (such as trees, shrub and grass) on the work site. 
+ 
+36.2 
+If the Contractor damages any such building or equipment, he shall repair the damage as 
+directed by the Purchaser and at no expenses to the Purchaser. If he fails or refuses to make such 
+repair or replacement, the Contractor shall be liable for the cost thereof, which may be deducted 
+from the Contract price. 
+ 
+36.3 
+The Purchaser shall exercise due care and diligence for Contractor's and Purchaser’s 
+equipment, tools and materials at each site supplied and/or used for the performance of this 
+Contract. Notwithstanding anything to the contrary herein contained in this Contract, the Purchaser 
+will not assume any liability for damages occurring to or occasioned by said equipment, tools and 
+materials except for (i) gross negligence or wilful misconduct of the Purchaser or his servants, 
+agents or sub-contractors or (ii) loss due to events covered under Article 39 of the NCI Agency, 
+Contract General Provisions. 
+ 
+37 Rights in Technical Data 
+ 
+37.1 
+The Contractor hereby grants the Purchaser the unrestricted rights without further payment to 
+use duplicate or disclose, in whole or in part, any technical data, resulting directly from the 
+performance of this Contract. For the purpose of this Clause, “technical data” is defined to mean all 
+recorded information of a technical nature to support, maintain or operate the services being 
+purchased under this Contract. It is to include, but is not limited to, technical literature such as text in 
+manuals, drawings, design documents, equipment instructions, illustrations, schematics or wiring 
+diagrams, test procedures, parts lists, computer software etc. 
+ 
+37.2 
+For computer software, subject to the application of a site license, the Purchaser shall have the 
+unlimited rights to use the computer software for NATO, NATO Nations and NATO Operations or all 
+other similar operational requirements to permit the system equipment recovery in case of fire, flood 
+or any other major system breakdown. 
+ 
+37.3 
+As used in the above paragraph, “computer software” means a series of instructions or 
+statements in a form acceptable to the computer designed to cause the computer to execute an 
+operation or instructions. Computer software includes operating systems, assemblers, compilers, 
+interpreters, data management systems, utility programs and ADP equipment maintenance and 
+diagnostic programs, as well as applications programs. Computer programs may either be machine-
+dependent and may be general purpose in nature or designed to satisfy the requirements of a 
+particular user 
+38 NCI Agency Code of Conduct 
+ 
+38.1 
+The NCI Agency has a Supplier Code of Conduct located at 
+https://www.ncia.nato.int/business/do-business-with-us/code-of-conduct.html and it constitutes part 
+of this Contract 
+ 
+38.2 
+This Supplier Code of Conduct sets standards and practices for suppliers and their 
+subcontractors to adhere to when doing business with the NCI Agency in the areas of labour rights, 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+22 
+ 
+human rights, data protection, ethical conduct and the environment. It contains fundamental, basic 
+principles that any supplier based in a NATO country should already be operating in compliance 
+with. 
+ 
+38.3 
+In the event of any inconsistency in language, terms or conditions with the Contract General 
+Provisions, the Contract General Provisions takes precedence. 
+ 
+39 Limitations On The Use or Disclosure of Purchaser Furnished Information (PFI) 
+ 
+39.1 
+Definitions. As used in this clause, “Purchaser Furnished Information” includes  
+ 
+39.1.1 Contractor-acquired information, which means information acquired or otherwise collected by 
+the Contractor on behalf of the Purchaser in the context of the Contractor's duties under the 
+contract.  
+ 
+39.1.2 Purchaser Furnished Information (PFI), which means information in the possession of, or 
+directly acquired by, the Purchaser and subsequently furnished to the Contractor for 
+performance of a contract. PFI also includes contractor- acquired information if the contractor-
+acquired information is a deliverable under the contract and is for continued use under the 
+contract. Otherwise, PFI does not include information that is created by the Contractor and 
+delivered to the Purchaser in accordance with the requirements of the work statement or 
+specifications of the contract. The type, quantity, quality, and delivery requirements of such 
+deliverable information are set forth elsewhere in the contract schedule.  
+ 
+39.2 
+Information Management and Information  
+ 
+39.2.1 The Contractor shall manage, account for, and secure all PFI provided or acquired by the 
+contractor in accordance with the special provisions clause, “Basic Safeguarding of Contractor 
+Communication and Information Systems (CIS)”. The Contractor shall be responsible for all PFI 
+provided to its subcontractors.  
+39.3 
+Use of PFI  
+ 
+39.3.1 The Contractor shall not use any information provided or acquired under this contract for any 
+purpose other than in the performance of this contract. 
+ 
+39.3.2 The Contractor shall ensure that its employees are subject to use and non- disclosure 
+obligations consistent with this clause prior to the employees being provided access to or use of 
+any PFI covered by this clause.  
+ 
+39.4 
+Information alteration and disposal  
+ 
+39.4.1 Except as otherwise provided for in this contract, the Contractor shall not alter, destroy, or 
+otherwise dispose of any PFI unless expressly directed by the Contracting Officer to do so.  
+ 
+39.5 
+Subcontracts  
+ 
+39.5.1 The Contractor shall include the substance of this clause in subcontracts under this contract for 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+23 
+ 
+the acquisition of commercial products or services in which the subcontractor may have access 
+to PFI). 
+40 Cyber Incident Reporting 
+ 
+40.1 
+As used in this clause— 
+ 
+40.1.1 “Contractor attributional/proprietary Information” means information that identifies the 
+contractor(s), whether directly or indirectly, by the grouping of information that can be traced 
+back to the contractor(s) (e.g., program description, facility locations), personally identifiable 
+information, as well as trade secrets, commercial or financial information, or other commercially 
+sensitive information that is not customarily shared outside of the company.  
+ 
+40.1.2 “Compromise” means disclosure of information to unauthorized persons, or a violation of the 
+security policy of a system, in which unauthorized intentional or unintentional disclosure, 
+modification, destruction, or loss of an object, or the copying of information to unauthorized 
+media may have occurred. 
+ 
+40.1.3 “NATO Information” means as defined in clause, Basic Safeguarding of Contractor 
+Communication Information Systems (CIS).  
+ 
+40.1.4 “Cyber incident” means any detected anomaly compromising, or that has the potential to 
+compromise, communication, information or other electronic systems or the information that is 
+stored, processed or transmitted in these systems.  
+ 
+40.1.5 “Forensic analysis” means the practice of gathering, retaining, and analyzing computer- related 
+data for investigative purposes in a manner that maintains the integrity of the data.  
+ 
+40.1.6 “Information system” means a discrete set of information resources organized for the collection, 
+processing, maintenance, use, sharing, dissemination, or disposition of information.  
+ 
+40.1.7 “Malicious software” means computer software or firmware intended to perform an unauthorized 
+process that will have adverse impact on the confidentiality, integrity, or availability of an 
+information system. This definition includes a virus, worm, Trojan horse, or other code-based 
+entity that infects a host, as well as spyware and some forms of adware.  
+ 
+40.1.8 “Media” means physical devices or writing surfaces including, but is not limited to, magnetic 
+tapes, optical disks, magnetic disks, large-scale integration memory chips, and printouts onto 
+which NATO Information is recorded, stored, or printed within a contractor CIS.  
+ 
+40.2 
+Cyber incident reporting requirement.  
+ 
+40.2.1 When the Contractor discovers a cyber incident that affects a contractor CIS or NATO 
+Information residing therein, or that affects the contractor’s ability to perform the requirements of 
+the contract, the Contractor shall—  
+ 
+40.2.2 Conduct a review for evidence of compromise of the NATO Information, including, but not 
+limited to, identifying compromised computers, servers, specific data, and user accounts. This 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+24 
+ 
+review shall also include analyzing contractor CIS that were part of the cyber incident, as well as 
+other information systems on the Contractor’s network(s), that may have been accessed as a 
+result of the incident in order to identify compromised NATO Information, or that affect the 
+Contractor’s ability to perform the requirements of the contract; and, 
+ 
+40.2.3 Report the cyber incident(s) to the Contracting Officer within 72 hours of discovery of any cyber 
+incident.  
+ 
+40.3 
+Cyber incident report. The cyber incident report shall be treated as information created by or for 
+the Purchaser and shall include, at a minimum, the following content: 
+• 
+Company name  
+• 
+Facility Clearance Level  
+• 
+Company point of contact information (name, position, telephone, email)  
+• 
+NCI Agency Project Manager point of contact (name, position, telephone, email)  
+• 
+Contract number(s) or other type of agreement affected or potentially affected  
+• 
+Contracting Officer or other type of agreement point of contact (address, position, 
+telephone, email)  
+• 
+Contract or other type of agreement classification level  
+• 
+Impact to NATO Information and/or provided products/services  
+• 
+Ability to provide operational support  
+• 
+Date incident discovered  
+• 
+Location(s) of compromise  
+• 
+NATO programs, platforms or systems involved  
+• 
+Classification of the systems involved  
+• 
+Type of compromise (unauthorized access, unauthorized release (includes inadvertent 
+release), unknown, not applicable)  
+• 
+Description of technique or method used in the cyber incident  
+• 
+Incident outcome (successful compromise, failed attempt, unknown)  
+• 
+Incident/Compromise narrative (Ex: Chronological explanation of event/incident, threat 
+actor TTPs, indicators of compromise, targeting, mitigation strategies, and any other 
+relevant information to assist in understanding what occurred) Include in this section 
+what actions have been taken to mitigate the risk/damage of both hardware and software 
+assets.  
+• 
+Confirm whether news media are already aware/informed of the incident  
+• 
+Any additional information  
+ 
+40.4 
+Subject to the Purchaser’s consultation with the contractor’s national cyber defence authority 
+and/or as prescribed in the contractor’s nation’s Memorandum of Understanding (MoU) on Cyber 
+Defence with NATO, the Purchaser reserves the right to request the following:  
+ 
+40.4.1 Malicious software. When the Contractor or subcontractors discover and isolate malicious 
+software in connection with a reported cyber incident, inform the Contracting Officer to allow the 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+25 
+ 
+Purchaser to request the malicious software or decline interest. Do not send the malicious 
+software to the Contracting Officer.  
+ 
+40.4.2 Media preservation and protection. When a Contractor discovers a cyber incident has occurred, 
+the Contractor shall preserve and protect images of all known affected information systems 
+identified in paragraph 40.2.2 of this clause and all relevant monitoring/packet capture data for 
+at least 90 days from the submission of the cyber incident report to allow the Purchaser to 
+request the media or decline interest.  
+ 
+40.4.3 Access to additional information in support of an incident investigation. Upon request by the 
+Purchaser, the Contractor shall provide the Purchaser with access to additional information that 
+is necessary to conduct an incident investigation  
+ 
+40.4.4 Cyber incident damage assessment activities. If the Purchaser elects to conduct a damage 
+assessment, the Contracting Officer will request that the Contractor provide all of the damage 
+assessment information gathered in accordance with paragraph 40.5 of this clause. 
+ 
+40.5 
+Information Handling. The Purchaser shall protect information reported or otherwise provided to 
+the Purchaser under this clause that includes contractor attributional/proprietary information in 
+accordance with applicable NATO policies. To the maximum extent practicable, the Contractor shall 
+identify and mark contractor attributional/proprietary information. The Purchaser may use contractor 
+attributional information and disclose it only for purposes and activities consistent with this clause. 
+The Purchaser will implement appropriate procedures to minimize the contractor 
+attributional/proprietary information that is included in such an authorized release, seeking to include 
+only that information that is necessary for the authorized purpose(s) for which the information is 
+being released.  
+ 
+40.6 
+The Contractor shall conduct activities under this clause in accordance with applicable NATO 
+regulations and contractor national laws and regulations on the interception, monitoring, access, 
+use, and disclosure of electronic communications and data.  
+ 
+40.7 
+Other reporting requirements. The cyber incident reporting required by this clause in no way 
+abrogates the Contractor’s responsibility for other cyber incident reporting as required by other 
+applicable clauses of this contract, or as a result of other applicable NATO regulations or contractor 
+national law or regulatory requirements.  
+ 
+40.7.1 Subcontracts. The Contractor shall—  
+ 
+40.7.1.1 
+Include this clause, including this paragraph 40.7.1.1, in subcontracts, or similar contractual 
+instruments, for which subcontract performance will involve NATO Information, including 
+subcontracts for commercial items, without alteration, except to identify the parties. The 
+Contractor shall determine if the information required for subcontractor performance retains 
+its identity as NATO Information and will require protection under this clause, and, if 
+necessary, consult with the Contracting Officer; and,  
+ 
+40.7.1.2 
+Require subcontractors to provide a copy of the incident report to the prime Contractor (or 
+next higher-tier subcontractor) as soon as practicable, when reporting a cyber incident to the 
+Purchaser as required in paragraph 40.2 of this clause.  
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+26 
+ 
+41 Arbitration Clause 
+41.1 
+This Article replaces Clause 42, “Arbitration“ of the Contract General Provisions: 
+41.2 
+Any dispute, controversy or claim arising out of or relating to this contract, or the validity, 
+interpretation, breach, termination thereof, which are not settled amicably shall be settled by arbitration 
+in accordance with the PCA Arbitration Rules 2012, subject to the following paragraphs.  
+41.3 
+The number of arbitrators shall be three. The arbitrator shall be of the nationality of a NATO 
+Member State. The third arbitrator will be of a nationality different from the nationality of the other two 
+arbitrators.  
+41.4 
+Conduct of the arbitral proceedings and the provision of evidence is subject to the rules of 
+security in force within NATO, where applicable. Although each Party has the liberty of choosing their 
+legal representatives and expert witnesses, the Parties acknowledge that the rules of security within 
+NATO may prohibit the communication of NATO information, including classified information, in 
+particular to individuals who do not hold the nationality of a NATO Member State.  
+41.5 
+The arbitration proceedings shall be conducted in English or French. Any document 
+submitted by the Parties in a language other than the language of the arbitration proceedings shall be 
+accompanied by a translation into the language of the arbitration proceedings.  
+41.6 
+The arbitration proceedings and award, but not the existence of the arbitration, shall be 
+private and confidential, except with the consent of all parties, or to the extent that disclosure is required 
+of a Party: by legal duty (including where that duty arises from NATO’s internal legal order); to protect or 
+pursue a legal right; or in relation to legal proceedings before a court or other competent authority.  
+41.7 
+The place of arbitration (seat) shall be Brussels, Belgium. For deliberations, the arbitrators 
+may meet at any place of their choice, provided that it is within the territory of a NATO Member State.  
+41.8 
+Nothing in this provision, or in any contract of which it forms a part, shall be interpreted as a 
+waiver of any privileges or immunities accorded to any Party hereto with respect to any procedure 
+before the court or tribunal of any State, including any court or tribunal of the place of arbitration, 
+including but not limited to any procedure that relates to the validity, interpretation or application of the 
+arbitration agreement, requests for interim relief, requests of measures concerning the arbitration 
+procedure, or applications for the recognition or the enforcement of an award or to any measure of 
+execution or detention of property. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NATO UNCLASSIFIED 
+RFP- CO-424296-CSDM 
+Book II, Part II Contract Special Provisions 
+ 
+27 
+ 
+ANNEX A  
+ 
+NCI  AGENCY NON-DISCLOSURE DECLARATION 
+ 
+We, the undersigned [insert at contract award] duly represented by the named individual below 
+(hereinafter “Contractor”) do hereby certify that we shall ensure that the following conditions be 
+accepted and observed by all (Contractor) employees working under RFP-CO-424296-CSDM. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Full name (in block capitals)                     Signature                             Date 
+ 
+ 
+ 
+ 
+ 
+TO BE SIGNED BY THE CONTRACTOR’S EMPLOYEES WORKING IN THE NATO'S PREMISES 
+UPON COMMENCEMENT OF THEIR WORK. 
+I UNDERSTAND: 
+ 
+That I must preserve the security of all classified /commercial-in-confidence information which comes to 
+my knowledge as a result of this Contract with NATO and that I undertake to comply with all relevant 
+security regulations. 
+ 
+That I must not divulge to any unauthorized person, any classified/commercial-in confidence information 
+gained by me as a result of my Contract with NATO, unless prior permission for such disclosure has 
+been granted by the General Manager of the NCI Agency or by his designated representative. 
+ 
+That I must not, without the approval of the General Manager of the NCI Agency, publish (in any 
+document, article, book, CD, video, film, play, or other form) any classified /commercial- 
+in-confidence information which I have acquired in the course of my work under RFP-CO-424296-
+CSDM. 
+ 
+That, at the end of Contract and after performance of all required tasks, I must surrender any official 
+document or material made or acquired by me in the course of my work under RFP-CO-424296-CSDM, 
+save such as I have been duly authorized to retain. 
+That the provisions of the above Declaration apply not only during the period of work under RFP-CO-
+424296-CSDM, but also after my contract has ceased and that I am liable to prosecution if either by 
+intent or negligence I allow classified/commercial-in-confidence information to pass into unauthorized 
+hands. 

@@ -1,0 +1,4679 @@
+ENCLOSURE 1
+RFP-CO-424296-CSDM - Questions and Answers
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+1
+NCIA Unique 
+Tracking 
+Reference
+Category
+RFQ Source Document
+RFQ Paragraph 
+Reference
+Question
+Agreed / Consolidated Answers
+Amendme
+nt 
+Required 
+Response 
+Published in 
+AMD #
+Affected 
+Document
+1
+Technical
+Book I: General Bidding 
+Instructions
+4.4.4.1.1 & 3.5.3.1.4.3.
+4.4.4.1.1 states: "The related experience […] should have been completed within the 
+last three (3) years. 3.5.3.1.4.3. states: "Bidders shall include successful execution of 
+Phase 1 - Discovery and Planning [...]; Phase 2 - Implementation [...]; and optionally, 
+Phase 3 - Operations, which involves ongoing service delivery or support. Usually, Phase 
+3 Operations lasts for several years. Will it be considered experiences where Phase 2 is 
+completed but Phase 3 is ongoing?
+Yes, having Phase-1 and Phase-2 completed will be accepted even if Phase-3 is 
+on-going.
+No
+3
+N/A
+2
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.4.3.
+3.5.3.1.4.3. states: "Experience shall cover support to any of the following customer 
+types; government, banking/financial, IT, intelligence, military, law enforcement, 
+international organizations or academia." Shall other type of  clients (e.g.large industrial 
+companies, large private health sector clients) be considered as relevant?
+We expect to observe the experience under any of the following areas; 
+government, banking/financial, IT, intelligence, military, law enforcement, 
+international organizations or academia. If the large companies mentioned may 
+provide similar experience and expertise with all requirements being met, it will 
+be evaluated. 
+No
+3
+N/A
+3
+Administration
+Book I: Administrative 
+Certificates
+Instructions, Page I 
+REMINDER
+It is mentioned that "In accordance with Section 3.4.3 of the General Bidding 
+Instructions, no information disclosing or contributing to
+disclose the bid price shall be made part of Volume 1 (Administration). Failure to abide 
+to this prescription shall result in the bid
+being declared non-compliant." However, there is no Section 3.4.3 in this document. 
+Could you please indicate which Section you are referring to?
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical.  Book I has been revised 
+accordingly.
+Yes
+3
+Book I
+4
+Administration
+Book I: Administrative 
+Certificates
+Annex A.8 List of 
+Proposed Key 
+Personnel
+Book II,SoW, Section 
+2.5
+In Book II SoW, Section 2.5, only two roles are listed as "Key Personnel", namely Project 
+Manager (PM) in 2.5.1 and Technical Lead in 2.5.2. Please Confirm that the names 
+expected in form Annex A.8 , refer to these 2 roles or advise otherwise.
+Yes it refers to the listed two roles in SOW 2.5 
+No
+3
+N/A
+5
+Administration
+Book I: General Bidding 
+Instructions
+3.3
+In paragraph 3.3.1 you mention "The complete electronic bid shall consist of three 
+distinct and separate volumes described in the following subparagraphs". Apart from 
+the Volume 1 Administration and Volume 2 Technical, which is the 3d volume?
+Since Pricing is not requested, you will need to submit only two distinct and 
+separate volumes. Volume 1 Administration and Volume 2 Technical .  Book I 
+has been revised accordingly.
+Yes
+3
+Book I
+6
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.4.3
+Please confirm that the experience the Bidder is expected to showcase in each CER and 
+is covered by all 7 bullets of this paragraph, has to be iuncluded in the maximum 2-page 
+limit of the respective CER.
+Yes. 2 Pages limit applies for the two titles under CER, "1. Referenced Contract 
+Summary" and the "2. Technical and Managmeent Relevance to Proposed 
+Effort" sections except for the Tables in the 1st page introduced. The request for 
+these two titles should be covered within 2 Pages limit.
+No
+3
+N/A
+7
+Administration
+Book I: General Bidding 
+Instructions
+1.3.6
+Could you please clarify at which point in time the security clearances should be in 
+place? 
+Bidders are expected to possess Security Clearance for personnel and facilities 
+before contract signature.
+No
+3
+N/A
+8
+Technical
+Book I: General Bidding 
+Instructions
+3.5.1
+In regards to the Corporate Reference Experience file which is restricted to 1 per 
+category and one per Bidder, Would 1 CER file per Domain at the level of Consortium be 
+enough for the entire consortium(and its members) to be qualified?
+One CER requested for each Category applied for. Bidder needs to provide a 
+separate CER for each Category to be applied for. Each CER provided will be 
+considered for single Bidder only and will be evaluated for the qualification of 
+the Bidder. CERs provided should follow the requirements described under 
+BOOK I, Section 3.5.3.1 
+No
+3
+N/A
+9
+Technical
+Book I: General Bidding 
+Instructions
+3.5.1
+In regards to the Corporate Reference Experience file which is restricted to 1 per 
+category and one per Bidder, if we form a Partnership with multiple subcontractors 
+under one prime, can the Bidder use the CER from the subcontractors to qualify the 
+entire Bidder Consortium?
+ At this stage, we are intending to make multiple initial awards under each 
+Category for Single Bidders.
+No
+3
+N/A
+10
+Administration
+Book I: Administrative 
+Certificates
+ANNEX A.8: List of 
+Proposed Key 
+Personnel
+What is the NCIA Agency expecting as Key personnel? Is the NCIA Agency looking at the 
+Key people that will have access to the RFP Documentations afterwards? And is the 
+Personal Security Clearence requirered for each Key Personnel proposed?
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. For 
+Security Clearances, please refer to BOOK I Section 1.3.
+No
+3
+N/A
+11
+Administration
+Book I: General Bidding 
+Instructions
+1.3.6
+Could you please clarify if all declared subcontractors and partners in a Consortium 
+must hold NATO Secret Clearance at the time of contract signing, or if they may obtain 
+it during contract execution, provided they do not access any work-related information 
+other than NATO
+Bidders to be awarded are expected to possess Security Clearance for personnel 
+and facilities before contract signature.
+No
+3
+N/A
+12
+Administration
+Book I: General Bidding 
+Instructions
+1.3.5 & 1.3.6
+With regard to section 1.3.5 & 1.3.6 of RFP, may a Bidder that is in the process of 
+obtaining Facility Security Clearance and NATO SECRET-level clearance, participate in 
+the tender procedure and submit a bid under the RFP? It is given, that the clearances 
+should be in place at the date of contract signature and our process still is in progress.
+Bidders to be awarded are expected to possess Security Clearance for personnel 
+and facilities before contract signature.
+No
+3
+N/A
+13
+Technical
+Book I: General Bidding 
+Instructions
+3.3.1&3.5.2&3.6.1.2
+Section 3.3.1 states "three distinct and separate volumes" 
+Section 3.5.2 states: "It is of utmost importance that Bidders respond to all of the 
+technical requirements contained in the RFP SOW (including all annexes) and all the 
+Bidding Instructions, not only with an affirmation of compliance but also with an 
+explanation of how each requirement will be met."
+However, Section 3.6.1.2 Volume 2: Technical appears to specify only the Corporate 
+Experience Reference (CER) Form as the technical submission, with a maximum limit of 
+2 pages per Category.
+If a separate Technical Compliance document is required, what is the format 
+expectation (e.g., File naming convention, compliance matrix, narrative response, 
+technical approach document)? 
+Since Pricing is not requested, you will need to submit only two distinct and 
+separate volumes. Volume 1 Administration and Volume 2 Technical. For 
+Volume 2 Technical Requirements, please refer to Book I Section 3.5. As 
+described a separate CER form need to be provided for each Category to be 
+applied for.  Book I has been revised accordingly.
+Yes
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+2
+14
+Technical
+Book I: General Bidding 
+Instructions
+N/A
+Under lot 1, may a company bid for a chosen subset of categories and not all 8 
+categories, or would NCIA rather have all 8 categories covered, possibly by companies 
+teaming up in order to be able to address all 8 categories of Lot 1 ?
+Bidders are not required to cover all 8 Categories. Multiple awards will be made 
+under each Category separately.  An award under one Category does not 
+influence the evaluation under another Category. Bidders are requested to apply 
+for only the Categories aligned with their  capability, experience and expertise. 
+No
+3
+N/A
+15
+Technical
+Book I: General Bidding 
+Instructions
+N/A
+Within a category, do all criteria and type of services need to be covered ? 
+Please refer to Book I Section 4.4.4
+No
+3
+N/A
+16
+Technical
+Book I: General Bidding 
+Instructions
+N/A
+What are the selection criteria of this RFP ?
+Please refer to Book I Section 4
+No
+3
+N/A
+17
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1
+Please confirm that reference projects implemented by subcontractor(s) of the Bidder 
+and complying with the provisions of this solicitation are acceptable as Corporate 
+Experience References in order to justify the Corporate Experience of the Bidder.
+Yes, as long as the experience is managed and executed by the Bidder it will be 
+evaluated. 
+No
+3
+N/A
+18
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1
+Can a bidding entity rely on references provided by the broader corporate Group to 
+which it belongs?
+Yes, it may provide reference accordingly.
+No
+3
+N/A
+19
+Administration
+Book II: Contract General 
+Provisions
+8. Performance 
+guarantee
+Article 8 of the General terms stipulates that the Contractor must provide a bank 
+guarantee in the form of a Certified ceque or a Standby letter of credit, which should be 
+issued by a Belgian bank (or the Belgian subsidiary of a foreign bank licensed to provide 
+financial services in Belgium or an insurance company licensed to do business in 
+Belgium). If the Contractor is unable to comply with the requirement set out in Article 
+8., as it is legal entity from the Republic of Croatia, is it possible for the Contractor to 
+pay the deposit amount to the Purchaser`s account as a performance guarantee?
+This is not required at this award level. Therefore, it is not needed to be 
+provided at the moment of award.  Most task orders will not require a 
+performance guarantee.  In cases where the Purchaser deems it necessary, it will 
+be stipulated at the task order level.
+No
+3
+N/A
+20
+Administration
+Book I: General Bidding 
+Instructions
+3.3. Bid Volume 
+Content and Marking
+Paragraph 3.3.1 states that the electronic bid consists of three distinct and separate 
+volumes, but the subsequent subparagraphs 3.3.1.1. and 3.3.1.2. describe only Volume 
+1 Administration and Volume 2 Technical. We would appreciate your clarification on 
+whether a third volume is required, or whether Article 3.3.1 should be corrected 
+accordingly.
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical .  Book I has been revised 
+accordingly.
+Yes
+3
+Book I
+21
+Technical
+Book II: Statement of Work
+3.2 [0066] - [0074]
+Regarding Endpoint Protection and Platforms [EPP], can you please confirm that cloud-
+based and hybrid (i.e., a cloud-hosted management console with an on-asset endpoint 
+agent) EPP platforms are acceptable?
+Both cloud-based and hybrid Endpoint Protection Platforms (EPP) are 
+acceptable. However, the specific requirements and implementation details will 
+be outlined in the task order.
+No
+3
+N/A
+22
+Technical
+Book II: Statement of Work
+3.5 [0095] - [0106]
+Regarding Threat Detection & Analytics Platforms, can you please confirm that cloud-
+based and hybrid (i.e. cloud-based XDR management console, on-asset agents and/or 
+platform components) platforms are acceptable?
+Both cloud-based and hybrid platforms are acceptable. However, the specific 
+requirements and implementation details will be outlined in the task order.
+No
+3
+N/A
+23
+Administration
+Book I: General Bidding 
+Instructions
+Annex C Corporate 
+Experience Reference 
+(CER) Form
+Would NCIA allow the format of the CER Form provided in the CER Word document to 
+be modified providing it is no longer than 2 pages, complies with the guidance outlined 
+in Book 1, Section 3.5.3.1, and contains all required information defined in the CER 
+Form?
+Bidder shall not modify the format of the 2 Tables on the front page, Category 
+for the Corporate Experience Reference and Reference Information. We expect 
+the document to be within 2 pages except for the two tables on the front page. 
+2 Pages limit applies for the titles under CER, "1. Referenced Contract Summary" 
+and the "2. Technical and Managmeent Relevance to Proposed Effort" sections 
+except for the Tables in the 1st page introduced.
+No
+3
+N/A
+24
+Technical
+Book II: Statement of Work
+2.6.2 Purchaser Facility
+Would NCIA consider including NCIA Norfolk CIS Support Unit as an approved 
+Purchaser Facility location for this IDIQ? This allows further Trans-Atlantic support from 
+NCIA Norfolk in support of potential requirements.
+Yes. NCIA Norfolk is also an approved Purchaser Facility Location. 
+No
+3
+N/A
+25
+Administration
+Book I: General Bidding 
+Instructions
+2.2 Eligibility 
+Are there limitations on the ability of Contractors to be a Prime on the IDIQ framework 
+and perform as a subcontractor at the Project level, provided all Contractors, 
+subcontractors and manufacturers are from Participating Countries?
+A Bidder may be awarded as Prime under this Framework and could also 
+perform as a subcontractor at a Project level. 
+No
+3
+N/A
+26
+Administration
+Book I: General Bidding 
+Instructions
+1.3. Security, Security 
+Evaluation and IFB 
+distribution
+We would like to confirm that we meet the requirements outlined in sections 1.3.2 and 
+1.3.3 of the tender document 'RFP-CO-424296-CSDM REQUEST FOR PROPOSAL'. Could 
+you please clarify the minimum security clearance requirements for both personnel and 
+facilities to be eligible for the IDIQ contract? Specifically, is a NATO SECRET clearance 
+required for facilities, or is a NATO RESTRICTED clearance sufficient? 
+Our inquiry is based on section 1.3.4 of aforementinoed tender document, which states 
+that orders issued under the framework may require handling and storage of NATO 
+information at higher classification levels. Understanding the baseline requirements will 
+help us ensure full compliance and readiness for any potential orders that may 
+necessitate higher security clearances. 
+Fulfilling the requirements in Section 1.3 of Book I will be sufficient at IDIQ 
+award level in terms of Security Clearance requirements. Regarding 1.3.4, if 
+higher level Security Clearance is required at upcoming task orders, it will be 
+informed in advance accordingly.
+No
+3
+N/A
+27
+Administration
+Book I: General Bidding 
+Instructions
+3.5.3.1.2
+Regarding the requirement concerning the number of reference pages, could you 
+please clarify whether the two-page limit applies to Annex No. 7 as a whole for 
+each Lot category, or separately to each individual reference within a Lot category
+As stated in Book I Section 3.5.3.1.2, two (2) pages limit is for each CER 
+provided. If Bidder is applying for more than one Category, then a separate CER 
+form need to be submitted for each Category and each of the CER forms have a 
+page limit of two (2) pages.
+No
+3
+N/A
+28
+Administration
+Book II: Contract General 
+Provisions
+8.1
+The paragraph 8 specifies requirement of depositing a bank guarantee to the value of 
+ten per cent of the total Contract price. We understand that the term “total Contract 
+price” refers to a value of given  Task Order awarded to contractor. Please confirm or 
+provide suitable clarification.
+Yes, it applies at the Task Order level with the awarded amount at the specific 
+Task Order.
+No
+3
+N/A
+29
+Technical
+Book II: Statement of Work
+3.3 [0083]
+Can you please confirm whether it is acceptable to offer tools that are cloud based, or 
+exclusively on-premise tools must be offered? Can you clarify whether this includes only 
+perimeter security, or also internal assets?
+Both cloud-based and on-premise tools are acceptable, and the required 
+coverage may include both perimeter security and internal assets.However, the 
+specific requirements and implementation details will be outlined in the task 
+order.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+3
+30
+Technical
+Book II: Statement of Work
+3.6 [0107] - [0113]
+Can you please confirm whether it is acceptable to offer tools that are cloud based, or 
+exclusively on-premise tools must be offered? Can you please clarify whether there is 
+overlap between paragraph 3.3 [Category 3 - Network and Perimeter Security (3, 
+vulnerability assessments)] and this category?
+Both cloud-based and on-premise tools are acceptable, with the deployment 
+model and specific requirements to be defined in the task order. There is some 
+connection between paragraph 3.3 (Category 3 - Network and Perimeter 
+Security, specifically vulnerability assessments) and this category. However, the 
+specifics and scope of each category, including tasks or expectations, will be 
+further detailed in the task order.
+No
+3
+N/A
+31
+Technical
+Book II: Statement of Work
+SOW  
+Tables 4, 5, and 6
+These tables appears unpopulated - is this intentional?
+Yes. The information in the IDIQ SOW covers all anticipated requirements for all 
+future task orders. Therefore, the service-level requirements tables (4-6) will 
+either be removed or populated, as necessary, for individual task orders under 
+the IDIQ.
+No
+3
+N/A
+32
+Technical
+Book II: Statement of Work
+SOW  [0029]
+Please advise the correct link?
+ [ http://www.nato.int/cps/en/natolive/structure.htm.is an orphan link; when checked 
+a “404 The page you’re looking for is no longer available or has been moved“ message 
+was returned. ]
+ Full list of NATO member countries and locations can be found on NATO 
+website here: https://www.nato.int/en/about-us/organization/nato-on-the-
+map.
+No
+3
+N/A
+33
+Technical
+Book II: Statement of Work
+SOW Appendix E.1.1
+There are no sub paragraph under this heading - is this intentional
+Formatting error.  E.1 Should be entitiled "General Requirements" E.1.1. should 
+be "Formatting and Naming Conventions."  No significant effect on the 
+document as is- E1.1. can be ignored.
+No
+3
+N/A
+34
+Technical
+Book II: Statement of Work
+SOW 3.4 Cloud 
+Platform
+Are the requirements referring to NATO Cloud Platform or to a managed platform 
+delivered by the Contractor?
+The operational and maintenance (O&M) model, as well as the specific 
+requirements, will be defined in the Task Order. It is currently unclear what is 
+meant by the term "NATO Cloud Platform," and the Task Order will address this 
+ambiguity along with clarifying whether the requirements refer to this platform 
+or a managed platform delivered by the Contractor.
+No
+3
+N/A
+35
+Administration
+Book I: General Bidding 
+Instructions
+2.7
+Noting Bidding Instructions Book 1, § 2.7. Requests for Waivers and Deviations;  where 
+a Contractor has already existing (pre-negotiated) T&Cs with the Purchaser as part of 
+another framework, can these be used?
+The T&C under this CSDM contract will be applicable at Task Order level.
+No
+3
+N/A
+36
+Administration
+Book I: General Bidding 
+Instructions
+2.6
+Extension to question duation: If the response to previous is NO, can we have 3 days to 
+submit requests for Waivers and Deviations from receipt of your response?
+Any Waivers or Deviations may be discussed at Task Order Level.
+No
+3
+N/A
+37
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.2
+It is mentionned that "For each CER form submitted, the maximum page limit is two (2) 
+pages/category". 
+Shall the two pages limitation includes the "Category for Corporate Experience 
+Reference" table and the "Reference Information" table, which already  take up nearly 
+one (1) page ? 
+Or can we consider that the two pages limitation is only for the "1. Referenced Contract 
+Summary" and the "2. Technical and Managmeent Relevance to Proposed Effort" 
+sections ?
+2 page limit applies for the titles under CER, 1. Referenced Contract Summary" 
+and the "2. Technical and Managmeent Relevance to Proposed Effort" sections 
+except for the Tables in the 1st page introduced.
+No
+3
+N/A
+38
+Administration
+Book II: Contract General 
+Provisions
+28.1
+Please confirm whether access to the Contractor’s and Subcontractors’ premises can be 
+subject to reasonable limitations (e.g., during normal business hours or considering 
+security and confidentiality requirements). Additionally, please clarify if the Purchaser 
+requires access to our cloud service providers, and if so, under what conditions.
+Yes, mutual alignment will be seeked. 
+No
+3
+N/A
+39
+Administration
+Book I: Administrative 
+Certificates
+Annex A.8
+Is there a limit in number and/or seniority for “Key Personnel” within each category?
+We do not expect separate Key Personnel for each Category applied for. At this 
+CSDM award, we request two Key Personnels only. Please refer to SOW Section 
+2.5 for Key Personel. Two roles are listed as "Key Personnel", namely Project 
+Manager in 2.5.1 and Technical Lead in 2.5.2. For Security Clearances, please 
+refer to BOOK I Section 1.3.
+No
+3
+N/A
+40
+Administration
+Book I: Administrative 
+Certificates
+Annex A.8
+Please confirm whether it is sufficient to provide the names, position and clearance 
+status of personnel in the submission, and that no additional CVs are required.
+No additional CV is required.
+No
+3
+N/A
+41
+Technical
+Book II: Statement of Work
+3.8
+Due to the diverse nature and types of "Professional Services", would it be acceptable 
+to describe and demonstrate more than one example of relevant corporate experience 
+for Category 8?
+Please describe within one corporate experience. If it fulfills the requirements 
+stated, it will be sufficient for related Category award.
+No
+3
+N/A
+42
+Technical
+Book I: General Bidding 
+Instructions
+3.5.2
+With respect to the statement in the RFP that bidders must respond to all technical 
+requirements in the SOW (including annexes) with an explanation of how each 
+requirement will be met: please confirm whether the CERs are the sole technical 
+document required, and if not, whether a separate technical compliance matrix or 
+appendix (not counted against the CER two
+‑
+page limit) is required for providing the 
+requirement
+‑
+by
+‑
+requirement explanations requested in Book I.
+As described in Book I, CERs will be sufficient.
+No
+3
+N/A
+43
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.4.3
+Please clarify what companies qualify as "IT" for the customer type.
+Applications for technology-intensive products and services, ranging from 
+software and hardware will be accepted under this type.
+No
+3
+N/A
+44
+Administration
+Book I: General Bidding 
+Instructions
+2.3.2
+Book I - 2.3.2 states that “Bids shall be submitted via the National CIS Security Agencies 
+to the following e
+‑
+mail address: RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int.” Our national 
+CIS Security Agency has advised  that suppliers may submit bids directly to that NCIA 
+email address. Please confirm whether bidders are permitted to submit bids directly to 
+RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int without routing them through their National CIS 
+Security Agency. 
+This is already clarified and updated under Amendment-1 released. All 
+communication should be directly via Bidder to the e-mail address: 
+RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int 
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+4
+45
+Administration
+Book I: General Bidding 
+Instructions
+2.3.2 and 2.5.1
+Two email addresses are mentioned for submitting a request for extension and 
+questions and the Bid: 
+- in 2.3.2 RFP-CO-424296-CSDM@ncia.nato.int (pg. 7)
+- in 2.5.1 RFQ-CO-424237-KIOSK-UDCA-1@ncia.nato.int. (pg. 9)
+This is already clarified and updated under Amendment-1 released. All
+communication should be directly via Bidder to the e-mail address: 
+RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int 
+No
+3
+N/A
+46
+Administration
+Book I: General Bidding 
+Instructions
+3.3.1
+In section 3.3.1, the Purchaser describes: "The complete electronic bid shall consist of 
+three distinct and separate volumes described in the following subparagraphs. Detailed 
+requirements for the structure and content of each of these volumes are contained in 
+these Bidding Instructions." However, only volume 1 (admin) and 2 (technical) are 
+mentioned. Can you confirm there is no third volume? 
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical
+No
+3
+N/A
+47
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.3
+May a Bidder rely on an ongoing contract as its CER if specific 
+milestones/deliverables/outcomes relevant to the categories in this RFP have been 
+completed and formally accepted within the last 3 years?
+Yes, it will be accepted as long as respective outcomes are are completed.
+No
+3
+N/A
+48
+Technical
+Book II: Contract Special 
+Provisions
+art. 15.2 and 28.3 of 
+the Contract Special 
+Provisions
+It is stated that "The services to be provided ... shall conform to the highest professional 
+and industry standards..."  This is not a predescribed standard and subjective to 
+individual interpretations for assessing the performance/results of a TO, and by that, 
+difficult to measure or to adhere to. Can we interpret this as: the performance/results 
+of a TO will be assessed against the requirements that will be described in each TO and 
+its respective QASP, as mentioned in Book II Performance Based SOW art 1.7 [0031]?    
+Yes, correct interpretation.
+No
+3
+N/A
+49
+Technical
+Book II: Contract Special 
+Provisions
+art. 19.1, 19.2 and 
+19.4 of the Contract 
+Special Provision
+With reference to Articles 19.1–19.4, the risk for Bidder is that liability can still be very 
+substantial as it's not limited on a specific Task Order/ SOW basis and not capped per
+calendar year, allowing exposure to accumulate across multiple Orders and periods. 
+a/ Is it possible to include indemnities and third
+‑
+party claims within the liability cap?
+b/ Is it possible to set the cap at one times the fees paid in the relevant calendar year 
+under a relevant Task Order?
+Article 19.1 is intentionally drafted to apply at the Contract (IDIQ) level and will 
+remain unchanged. The reference to amounts “paid or payable” reflects 
+standard risk allocation and ensures that liability is not artificially reduced by 
+timing of payments.
+This Contract is a multiple-award IDIQ under which Task Orders will be 
+competed. Task Orders are not standalone contracts but are issued under, and 
+governed by, the terms and conditions of the base Contract.
+As stated in the Special Provisions, where a Task Order is awarded using a 
+contract type other than Firm-Fixed-Price (e.g. Time and Materials or Cost-
+Reimbursable), Task Order–specific terms and conditions may be established for 
+that Task Order, as appropriate. This may include adjustments required by the 
+applicable contract type.
+Accordingly, the liability regime set out in Article 19 applies at the Contract level. 
+Any Task Order-specific deviations, where justified, would be addressed 
+explicitly in the applicable Task Order.
+No
+3
+N/A
+50
+Technical
+Book II: Contract General 
+Provisions
+art. 8 of the General 
+Provisions
+With reference to Article 8 (Performance Guarantee) of the General Provisions, we 
+understand that a performance guarantee/standby letter of credit is commonly 
+intended to secure performance where a bidder relies on the financial capacity, 
+knowledge and/or experience of an affiliated or third party, or where there is a single, 
+fixed total contract price. In many cases that is a legitimate instrument. 
+Is it possible to be exempted from this in circumstances where the bidder 
+independently meets all suitability and selection requirements, has standalone audited 
+financial statements, and maintains adequate professional and commercial liability 
+insurance? If you cannot agree, please explain why. 
+Most task orders will not require a performance guarantee.  In cases where the 
+Purchaser deems it necessary, it will be stipulated at the task order level.
+No
+3
+N/A
+51
+Technical
+Book II: Contract General 
+Provisions
+art. 29 of the General 
+Provisions
+In case of any third party claim alleging that Contractor has infringed IPR, as described 
+in art. 29 of the General Provisions, we would like to add that Purchaser grants the 
+Contractor sole control of the defence and settlement, and provides reasonable 
+co
+‑
+operation for this claim. Is that possible?
+No.  Article 29 intentionally places full responsibility for intellectual property 
+infringement on the Contractor but does not transfer control of the defence or 
+settlement to the Contractor. 
+The Purchaser must retain the right to protect its own legal, financial, and 
+operational interests, including the right to decide how a claim is defended or 
+resolved. 
+Article 29 already requires both Parties to notify each other promptly of any 
+intellectual property infringement claims and to cooperate as necessary. 
+However, the Contract does not permit the Contractor to have sole control over 
+the defence or settlement of such claims.   Accordingly, no amendment to Article 
+29 will be made
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+5
+52
+Technical
+Book II: Contract General 
+Provisions
+art. 37 and 38 of the 
+General Provisions
+With reference to Articles 37 and 38, fixed timelines and liquidated damages are not 
+well suited to services delivered under Task Orders that depend on Purchaser inputs, 
+access and approvals, and where payment is already tied to acceptance. Would it be 
+possible to avoid these liquidated damages and replace this wording with a wording 
+that follows the lines of: “Where the Contractor foresees or encounters delay, it shall 
+notify the Contracting Authority as soon as possible. The Parties shall promptly agree a 
+mitigation plan and adjust the schedule for delays. The Purchaser may recover 
+attributable direct damages for delay in accordance with the liability provisions of this 
+Agreement"?
+No. Articles 37 and 38 establish standard notice, delay, and remedy principles 
+applicable at the Contract (IDIQ) level and will remain unchanged.
+This Contract is a multiple-award IDIQ.  At the time of contract award, there are 
+no defined delivery schedules, milestones, or performance timelines.  Such 
+elements are established only at Task Order level, based on the specific scope of 
+work, dependencies, access requirements, and approval processes applicable to 
+the individual Task Order.
+Where a Task Order involves Purchaser-provided inputs, access, approvals, or 
+other dependencies, the applicable delivery schedule, acceptance criteria, and 
+any remedies for delay will be defined and managed at Task Order level.  This 
+includes the ability to adjust schedules where delays arise from causes beyond 
+the Contractor’s control, in accordance with the Contract.  
+Articles 37 and 38 do not prevent the Parties from managing delays 
+pragmatically at Task Order level, nor do they mandate the application of 
+liquidated damages in circumstances where such damages are not appropriate.  
+However, the Contract must retain a baseline mechanism addressing delay and 
+remedies.  Accordingly, the proposed replacement wording will not be adopted.
+No
+3
+N/A
+53
+Technical
+Book II: Contract General 
+Provisions
+art. 39 of the General 
+Provisions
+Contractor is subject to strict independence and professional conduct rules under 
+applicable laws and regulatory oversight. To ensure continued compliance, are you 
+willing to add a contractor termination right for regulatory independence to art. 39? 
+Proposed wording: “The Contractor may terminate this Contract, in whole or in part, 
+with immediate effect by written notice to the Purchaser if (a) any government, 
+regulator, professional body or governing authority introduces or amends laws, 
+regulations, decisions, policies or directives such that performance of the Contract 
+would be unlawful or contrary to applicable independence or professional rules; or (b) 
+circumstances change such that continued performance would be unlawful or contrary 
+to applicable independence or professional rules. In such case, the Contractor shall be 
+entitled to payment for Services duly performed up to the effective date of termination 
+and will reasonably cooperate in transition. This termination shall not constitute a 
+default."  If you cannot agree, please explain why. 
+No. The Contract does not provide for unilateral termination rights for the 
+Contractor.
+Where the Contractor considers that a change in law, regulation, or professional 
+obligation affects its ability to perform, the appropriate mechanism is the Claims 
+and Disputes procedures, not Contract termination.
+Clauses 18 and 41 provides a formal process through which the Contractor may 
+raise such matters, seek clarification, and request appropriate contractual relief 
+where justified. This includes situations where performance may be impacted by 
+changes beyond the Contractor’s control.
+In addition, as this is a multiple-award IDIQ, the Contractor is not obligated to 
+accept Task Orders that would conflict with its legal or professional obligations.
+Introducing a Contractor termination right at Contract level would be 
+inconsistent with the Contract structure and is therefore not accepted.
+No
+3
+N/A
+54
+Technical
+Book II: Contract General 
+Provisions
+art. 10 of the General 
+Provisions
+With reference to Article 10 (Sub-contracts), are you willing to grant advance consent 
+for the Contractor to engage specific expertise housed within affiliated and/or related 
+entities without further approval, provided that (i) all such entities are established in 
+Participating Countries, (ii) required facility/personnel security clearances are in place, 
+and (iii) the Contractor remains responsible for performance?  If you cannot agree, 
+please explain why. 
+Article 10 clearly states "The Contractor shall place and be responsible for the 
+administration and 
+performance of all Sub-contracts including terms and conditions which he 
+deems necessary to meet the requirements of this Contract in full."  The 
+exceptions requiring Purchaser approval prior to placing a subcontract are listed 
+in 10.3.
+No
+3
+N/A
+55
+Technical
+Book II: Contract General 
+Provisions
+art.6.2 of the General 
+Provisions
+With reference to Article 6.2, please confirm that Contractor’s compliance obligation is 
+limited to laws and regulations applicable to Contractor (and its subcontractors) in the 
+jurisdictions where the services are performed and/or goods supplied. Any NATO 
+internal rules, policies, security directives or host
+‑
+nation obligations that are specific to 
+the Purchaser will only bind Contractor if and to the extent they are expressly flowed 
+down with sufficient specificity in the Task Order. If not, please clarify. 
+Article 6.2 addresses the obligation of the Contractor and its Sub-contractors to 
+ascertain and comply with all applicable national and supranational laws and 
+regulations that apply to them in the jurisdictions where Contract performance 
+occurs and/or goods are supplied, including, without limitation, labour, 
+environmental, health and safety, and export control laws and regulations.
+This provision does not, in itself, impose compliance with NATO internal rules, 
+policies, or directives. Contractor obligations in this regard arise only where such 
+requirements are incorporated into the Contract, including through standing 
+contractual clauses (for example, security-related provisions applicable where 
+classified or protected information is involved) or where expressly referenced in 
+a Task Order.
+Accordingly, the Contractor is not required to independently identify or comply 
+with Purchaser-specific internal rules or host-nation obligations unless such 
+requirements are made contractually applicable through the Contract or the 
+relevant Task Order.
+No
+3
+N/A
+56
+Technical
+Book II: Contract General 
+Provisions
+art. 21 and 28 of the 
+General Provisions, art 
+34  of the Special 
+Provisions
+With reference to Clauses 21 and 28 of the General Provisions, and article 34 of the 
+Special Provisions, and/or any other audit right in the contract or relevant Task Order, 
+Contractor will cooperate and provide all information reasonably required to verify 
+conformity and invoices. However, in light of our regulatory obligations and security 
+controls, we would ask to align all inspection/audit rights in a certain structure that we 
+have already agreed in other contracts with  NATO. 
+ This will  not be reviewed at the IDIQ award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project and 
+the contract type selected.
+No
+3
+N/A
+57
+Technical
+Book II: Statement of Work
+General
+With reference to the performance-based SOW, please confirm that its requirements 
+apply only as relevant to the category and scope specified in the Task Order, and that 
+any inapplicable sections will be explicitly excluded or marked “not applicable” in the 
+Task Order (for example, source
+‑
+code delivery only where custom
+‑
+developed software 
+is commissioned)? 
+Yes, Task Order specific SOW will be developed accordingly.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+6
+58
+Technical
+Book II: Statement of Work
+General
+With reference to the performance-based SOW, can you clarify whether Contractor 
+shall have the opportunity to ask questions in a Q&A prior to submission of a bid for a 
+task order?
+Yes, one of the expected outcomes of this CSDM process is to create a 
+collaborative and efficient environment at the Task Order level.
+No
+3
+N/A
+59
+Technical
+Book II: Statement of Work
+General
+Certain services (for example vulnerability management) might require specific Service 
+Terms and Conditions (like only vulerabilities can be detected known at the moment of 
+running the services). Can you confirm that, on issuance of each Task Order, the parties 
+will agree on appropriate service
+‑
+specific conditions, tailored to the scope of the 
+requested services?
+Yes, as aligned with responses above.
+No
+3
+N/A
+60
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.3.
+How should a Bidder document a CER from a Consortium partner / sub-contractor?
+Bidders are expected to be awarded individually at this Framework Award level. 
+Therefore, related experience provided should cover the demonstrated 
+capability including sub-contractors utilized.Related awarded Bidders may also 
+utilize sub-contractors at Task Order level.
+No
+3
+N/A
+61
+Technical
+Book I: General Bidding 
+Instructions
+5.3.2
+With respect to the Scope of Work and the capability categories defined in Book II, 
+could you please clarify how NATO intends to evaluate submissions that provide partial 
+coverage of the requirements within a given category?
+In particular, how does NATO assess eligibility for evaluation and comparative merit for 
+solutions that address a substantial portion of a category’s sub-requirements, with any 
+limitations or gaps clearly identified and transparently described by the bidder?
+By way of illustration only, for Category 2, would a submission that demonstrably 
+addresses a significant subset of the listed sub-requirements—without implementing 
+every individual item—remain eligible for review under that category?
+Please refer to Book I Section 4. During the evaluation phase, Purchaser may 
+also request further clarification and information in accordance with the CER 
+form provided by the Bidder.
+No
+3
+N/A
+62
+Administration
+Book II: Statement of Work
+A.5.
+For a SaaS-based solution deployed entirely within NATO-controlled environments, 
+where contractor personnel do not require physical access to NATO premises and have 
+no direct access to raw or cleartext NATO data, could you please clarify how NATO 
+determines which contractor roles are required to hold a NATO SECRET security 
+clearance?
+In this operating model, the platform automated scanning of potentially classified 
+information, with contractor personnel restricted to access to technical metadata only 
+(e.g., file attributes and system identifiers), and without access to content, decryption 
+keys, or classified outputs. Under these conditions, how does NATO assess the 
+clearance requirements for engineering personnel who may provide occasional incident 
+response or escalated technical support, but are technically prevented from accessing 
+classified information?
+Security Clearances are determined by the level of Classified information to be 
+accessed by the Contractor. Such Clearances, if any, will be defined at Task 
+Order level. Given all of the Task Orders will require minimum NR Classification, 
+therefore it is required to possess Security Clearances, please refer to BOOK I 
+Section 1.3. 
+No
+3
+N/A
+63
+Technical
+Book II: Statement of Work
+3.7
+With respect to the digital forensic capabilities described in Book II, could you please 
+clarify whether NATO intends to assess compliance at the level of outcome-oriented 
+capabilities, or whether specific acquisition or analysis techniques (e.g., physical 
+imaging, logical acquisition, live memory analysis) are expected to be implemented as 
+mandatory components of a compliant solution?
+NATO intends to assess compliance primarily at the level of outcome-oriented 
+capabilities. The specific acquisition or analysis techniques (e.g., physical 
+imaging, logical acquisition, live memory analysis) may be required as part of a 
+compliant solution, but these requirements will be detailed explicitly in the Task 
+Order documentation.
+No
+3
+N/A
+64
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+3.5.2.
+According to the bidding instructions, the proposal must be submitted in two volumes: 
+Administrative and Technical. The instructions specify that the Technical Volume shall 
+consist of a single PDF file, with a maximum length of two pages, titled "Corporate 
+Experience Reference (CER) Form".  
+In the checklist provided under section 3.6.1.2, reference is made to articles 3.5.3.1 and 
+4.4.4, which address only “Corporate Experience”. However, article 3.5.2 requires 
+Bidders to respond to all technical requirements contained in the RFP Statement of 
+Work (SOW).  
+It is our understanding that responses to the SOW are expected to be incorporated 
+within the CER Form. Given that only one CER may be submitted per category and that 
+the maximum length is limited to two pages, we kindly seek clarification on the 
+following points:  
+- What level of detail is expected in addressing the technical requirements of the SOW 
+within the CER Form?  
+- Should the CER Form provide a high-level summary of compliance with the SOW, or a 
+detailed explanation of technical specifications?  
+We expect the CER document to be within 2 pages except for the two tables on 
+the front page. 2 Pages limit applies for the titles under CER, "1. Referenced 
+Contract Summary" and the "2. Technical and Managmeent Relevance to 
+Proposed Effort" sections except for the Tables in the 1st page introduced. The 
+response should ensure compliance with evaluation requirements described in 
+Book I, Section 3 and 4.
+No
+3
+N/A
+65
+Administration
+Book I: General Bidding 
+Instructions
+Could the Purchaser kindly clarify whether it would be possible to include, among the 
+Corporate Experience References, those provided by a potential subcontractor of the 
+candidate?
+Bidders are expected to be awarded individually at this Framework Award level. 
+Therefore, related experience provided should cover the demonstrated 
+capability including sub-contractors utilized.Related awarded Bidders may also 
+utilize sub-contractors at Task Order level.
+No
+3
+N/A
+66
+Administration
+Book II: Contract General 
+Provisions
+Could the Purchaser kindly clarify whether, at the current stage of the bidding process, 
+it would be possible for a candidate to act as the prime contractor in some categories 
+and as a subcontractor in others?
+Yes, it is possible.
+No
+3
+N/A
+67
+Administration
+Book II: Contract General 
+Provisions
+Could the Purchaser kindly clarify whether, once awarded and "qualified" within the 
+IDIQ framework, a contractor will be allowed to participate as subcontractor of other 
+prequalified participants in categories where it did not present a bid itself?
+Yes, it is possible.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+7
+68
+Administration
+Book II: Contract General 
+Provisions
+Could the Purchaser kindly clarify whether, once the stage of bidder qualification and 
+initial award/selection stage of the IDIQ is concluded, selected bidders will be allowed 
+to form industrial groupings for each re-competition (e.g. Prime-Subcontractors, JV, 
+legally established consortia, etc), when relevant?
+Yes, it is possible.
+No
+3
+N/A
+69
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+3.5.3.1
+Could the Purchaser kindly clarify whether, when bidding for two different Categories, 
+one project reference might be used for more than one category, provided that it is 
+relevant?
+Yes, it is possible.
+No
+3
+N/A
+70
+Technical
+Book II: Statement of Work
+3.7
+With reference to Category 7 – Digital Forensics & Evidence Platforms in the SOW, could 
+the Purchaser confirm whether the provision of digital forensics / evidence tools is the 
+main focus?
+In particular, please clarify whether this category should be addressed by technology 
+vendors
+The provision of digital forensics and evidence tools is the main focus of 
+Category 7. This category can be addressed by technology vendors, as it centers 
+on delivering the required tools and capabilities outlined in the SOW
+No
+3
+N/A
+71
+Technical
+Book I: Project-Specific Bidding 
+Instructions
+3.5.3.1
+Could the Purchaser kindly clarify whether we can also use ongoing projects as 
+Corporate Experience Reference or if all projects should be concluded (in part or in full) 
+in order for them to be mentioned?
+Yes, it will be accepted as long as respective outcomes are are completed.
+No
+3
+N/A
+72
+Technical
+Book I: General Bidding 
+Instructions
+4.4.4.1.4
+Could the Purchaser kindly clarify if there is an error in the following sentences: 
+"Quality: The Purchaser will evaluate the quality of the Bidder’s Corporate Experience 
+based on the submitted outcomes described in Section 3 of the submitted CER forms"? 
+As Book I Annex C, Corporate Experience Refence (CER).docx does not appear to 
+present a Section 3.
+Yes, it should be Section 2 of CER form
+No
+3
+N/A
+73
+Administration
+Book I: Administrative 
+Certificates
+Annex A.4
+Based on its content, the Annex states that no part of the work is specified in the Bid 
+Project Design. As this procedure is a qualification procedure and does not require the 
+submission of a specific offer of services, projects, or deliverables at this stage, we 
+understand that the Annex may not be applicable at this phase. In particular, the table 
+included in the Annex does not appear to be fillable at this stage, as it seems more 
+relevant to individual task orders.
+Could the Purchaser kindly confirm whether, at this stage, the Annex may be subject to 
+variations and completed later depending on the specific task orders that will be 
+requested?
+Please complete all Administrative Certificates as requested. It will be required 
+as part of Administrative Evaluation. If there are any variations at Task Order 
+level, it will be re-evaluated accoridngly.
+No
+3
+N/A
+74
+Technical
+Book II: Statement of Work
+3
+ If the TO covers more than one category, as indicated in the paragraph 3. of the SOW, 
+does the qualified entity need to be qualified in all the categories? If qualified for only 
+one of the relevant categories of the TO, can it participate jointly with other 
+prequalified entities on the missing categories?
+It will be decided at the Task Order level for the utilization of awarded Suppliers 
+under the Categories.
+No
+3
+N/A
+75
+Administration
+Book II: Contract General 
+Provisions
+2.17
+With regards to art. 2.17 of the General Provisions and articles 6.1 and 11.3 of the 
+Special Provisions, could the Purchaser kindly confirm that the Contract duration is 5 
+years starting from the date of the last signature of the Contract by the Parties?
+Yes, it is accordingly.
+No
+3
+N/A
+76
+Administration
+Book II: Contract Special 
+Provisions
+19.1
+Art. 19.1 of the Special Provisions, mentioning both the amounts paid and the amounts 
+payble, generates uncertainty about the Contractor’s actual liability cap. Can you 
+consider deleting “payble” and leaving only “paid”? 
+Moreover, could you consider linking the liability cap to the amount paid under each 
+specific task order instead of the amount paid under tha whole Contract?
+Article 19.1 is intentionally drafted to apply at the Contract (IDIQ) level and will 
+remain unchanged. The reference to amounts “paid or payable” reflects 
+standard risk allocation and ensures that liability is not artificially reduced by 
+timing of payments.
+This Contract is a multiple-award IDIQ under which Task Orders will be 
+competed. Task Orders are not standalone contracts but are issued under, and 
+governed by, the terms and conditions of the base Contract.
+As stated in the Special Provisions, where a Task Order is awarded using a 
+contract type other than Firm-Fixed-Price (e.g. Time and Materials or Cost-
+Reimbursable), Task Order–specific terms and conditions may be established for 
+that Task Order, as appropriate. This may include adjustments required by the 
+applicable contract type.
+Accordingly, the liability regime set out in Article 19 applies at the Contract level. 
+Any Task Order-specific deviations, where justified, would be addressed 
+explicitly in the applicable Task Order.
+No
+3
+N/A
+77
+Administration
+Book II: Contract General 
+Provisions
+3.1
+With regards to art. 3.1 of the Contract General Provisions, could the Purchaser kindly 
+confirm that amendments to the Contract shall be signed by both parties in order to be 
+valid?
+Yes, NCIA processes contractual modifications bilaterally with the exception of 
+the exercise of competed options which are normally processed unilaterally.
+No
+3
+N/A
+78
+Administration
+Book II: Contract General 
+Provisions
+16.7
+With regards to art. 16.7, could the Purchaser kindly confirm if it is possible to state 
+that a change shall not be binding until agreed by both parties in writing?
+Yes Changes are processed through contractual modifications.  Please see 
+question 77 above.
+No
+3
+N/A
+79
+Administration
+Book II: Contract General 
+Provisions
+18.1
+With regards to art. 18.10, could the Purchaser kindly confirm that, should the 
+Contractor not be satisfied with the Contracting Authority’s decision, the matter shall 
+be a dispute within the meaning of the Clause 41 (Arbitration Clause)?
+Please see point 18.7.
+No
+3
+N/A
+80
+Administration
+Book II: Contract General 
+Provisions
+21.6
+With regards to art. 21.6, ccould the Purchaser kindly confirm if it is possible to state 
+that after the elapsing of 2 weeks without the Purchaser having accepted or rejected 
+the Work, the Work shall be deemed accepted?
+Please see Appendix B, point 0154 of the Performance Based SoW.
+No
+3
+N/A
+81
+Administration
+Book II: Contract General 
+Provisions
+29.1
+With regards to art. 29.1, could the Purchaser kindly confirm if it is possible to state 
+that this indemnity is conditional: i) on Purchaser having provided the earliest possible 
+notice in writing of any claim being made or action threatened or brought against 
+Purchaser and ii) on Purchaser having permitted the Contractor, at his own expenses, 
+to conduct any litigation and/or any negotiation for a settlement of the claim, and/or 
+iii) on Purchaser not having made any admission which is or may be prejudicial to 
+Contractor in respect of any alleged infringement except with Contractor written 
+consent?
+See question 76.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+8
+82
+Administration
+Book II: Contract General 
+Provisions
+31.4.4.2
+With regards to art.31.4.4.2, could the Purchaser kindly  confirm that no source code of 
+the Software shall be provided by the Contractor?
+No, such details depends on the project at hand and would be clarified at 
+task/delivery order level
+No
+3
+N/A
+83
+Administration
+Book II: Contract General 
+Provisions
+39.1.6
+With regard to art. 39.1.6., could the Purchaser kindly confirm that the Purchaser shall 
+have the right to terminate the Contract only in case of material breach of the Contract 
+by the Contractor?
+Please see point 39.6
+No
+3
+N/A
+84
+Technical
+Book I: General Bidding 
+Instructions
+Section 3.5 (Volume 2: 
+Technical)
+3.5.3.1.1. Bidder shall provide a separate Corporate Experience, with Corporate 
+Experience Reference (CER) Form provided in ANNEX C...
+3.5.3.1.2. ...For each CER form submitted, the maximum page limit is two (2) 
+pages/category.
+Could NCIA please confirm whether only one (1) CER is permitted per Category, or 
+whether multiple CERs may be submitted for the same Category, provided that each 
+individual CER does not exceed two (2) pages and all CERs for that Category are 
+consolidated into a single PDF submission?
+Only one (1) CER per Category will be accepted. Within a single CER, the 
+experience may be extended to cover the scope with supporting projetcs within 
+the page limit defined.  We expect the document to be within 2 pages except for 
+the two tables on the front page. 2 Pages limit applies for the titles under CER, 
+"1. Referenced Contract Summary" and the "2. Technical and Managmeent 
+Relevance to Proposed Effort" sections except for the Tables in the 1st page 
+introduced.
+No
+3
+N/A
+eneral
+Technical
+Book I: General Bidding 
+Instructions
+Section 3.5 (Volume 2: 
+Technical)
+If only one (1) CER per Category is permitted, can NCIA confirm whether the Bidder is 
+expected to consolidate multiple relevant contracts, solutions, products, or capabilities 
+related to that Category into a single CER narrative, provided that the two-page limit is 
+respected?
+Within a single CER, the experience may be extended to cover the scope with 
+supporting projetcs within the page limit defined. 
+No
+3
+N/A
+86
+Administration
+Book I: General Bidding 
+Instructions
+Section 1.1.2 to 
+Section 1.1.4 (Purpose 
+and Scope)
+The CSDM is described as a category-based, multiple-award IDIQ framework under 
+which Task Orders will be released among selected contractors. Can NCIA please 
+confirm that the outcome of this solicitation is the establishment of a category-based 
+pool of approved suppliers, and not a product-, brand-, or solution-level catalogue or 
+marketplace?
+The Cyber Security Dynamic Marketplace (CSDM) is a Category based multiple-
+award Indefinite Delivery/Indefinite Quantity (IDIQ) framework designed to 
+provide NATO with faster, more flexible, and more effective access to cyber 
+security capabilities, tools, and services, which will be executed afterwards at 
+Task Order level.
+No
+3
+N/A
+87
+Technical
+Book II: Statement of Work
+3. Lot 1 Categories
+Where a Bidder is found suitable and awarded under a given Category, can NCIA 
+confirm whether the Bidder will be eligible to compete for all future Task Orders issued 
+under that Category, subject to the specific scope and requirements of each Task 
+Order, without any requirement for pre-approval or listing of individual products or 
+solutions at IDIQ award stage?
+At IDIQ award stage, no requirement beyond fulfilling all requirements within 
+this RFP Package is required.
+No
+3
+N/A
+88
+Technical
+Book II: Statement of Work
+2.1. Task Orders (TO)
+At the Task Order competition stage, will the technical and commercial evaluation be 
+conducted solely against the Task Order-specific requirements, irrespective of 
+the number or scope of products, platforms, or capabilities described within the 
+original Category CER submitted at IDIQ award stage?
+Yes
+No
+3
+N/A
+89
+Technical
+Book I: General Bidding 
+Instructions
+4.4. Evaluation Step 2: 
+Technical Evaluation
+Is it correct to assume that an applicant qualifies for a category if they present even one 
+piece of relevant reference?
+Please refer tp Book I Section 4, for the related requirements.
+No
+3
+N/A
+90
+Technical
+Book I: General Bidding 
+Instructions
+4.4. Evaluation Step 2: 
+Technical Evaluation
+Is it correct to assume that if a reference includes tasks relating to two or more 
+categories, it can be used for two or more categories and will be evaluated accordingly?
+Yes it could be used accordingly but sepeterate CERs need to be provided for 
+each Category applied for.
+No
+3
+N/A
+91
+Technical
+Book I: General Bidding 
+Instructions
+4.4. Evaluation Step 2: 
+Technical Evaluation
+Given that the projects most relevant to NATO may fall into the classified category, how 
+should we handle references that are classified? Is it acceptable to describe the tasks 
+without sharing classified information? If not, please suggest a solution.
+No classified information should be provided with the Bid. Describe, without 
+sharing any Classified information.
+No
+3
+N/A
+92
+Technical
+Book II: Statement of Work
+3. Lot 1 Categories
+The information provided here does not include any manufacturer names and no 
+manufactuer relevant partnership or knowledge is required. Will knowledge of 
+manufacturer technologies relevant to NATO or existing vendor partnerships be an 
+evaluation criterion? If yes, are we correct in assuming that this can only be 
+demonstrated in CERs? 
+Yes, only within CERs.
+No
+3
+N/A
+93
+Technical
+Book II: Statement of Work
+4. Lot 1 Categories
+Is it correct to assume that the reference to FPC (full packet capture) technology used in 
+NATO falls under both categories 3, 5, 7 and 8? See, among others: [0078] deep packet 
+inspection; and [0099] continuous surveillance of network and system activities; [0106] 
+Solutions that enable detailed examination of security incidents, supporting forensic 
+analysis; [0121]
+tools for .... network forensics to understand threat behavior and origin; [0127].B 
+Design and architecture of comprehensive security solutions....  Solutions encompass 
+the specific technologies and tools used to implement... [0128].B advanced training on 
+specific products, tools. So, does an FPC reference including all these confirm suitability 
+in all categories?
+Full Packet Capture (FPC) technology used in NATO may overlap with and/or 
+support categories  3, 5, 7, and 8. This is evidenced by the scope in the cited 
+categories, such as deep packet inspection ([0078]), continuous surveillance 
+([0099]), forensic analysis capabilities ([0106]), network forensics ([0121]), 
+comprehensive security solutions ([0127]), and advanced training on specific 
+tools ([0128]). These functions align with FPC’s ability to capture, analyse, and 
+store network traffic for security, forensic, and analytical purposes, 
+demonstrating how it may complement or intersect with the capabilities of 
+these categories. Additionally, specific task orders will provide further clarity and 
+define precise requirements, helping to address any perceived overlap and 
+ensure alignment with mission-specific objectives.
+No
+3
+N/A
+94
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+ANNEX A.6
+DECLARATION OF USE 
+OF ARTIFICIAL 
+INTELLIGENCE
+Is it correct to assume that if we state in the "ANNEX A.6: Declaration of Use of Artificial 
+Intelligence" declaration that we use such technology (e.g., M265 Copilot for document 
+editing or DeepL for translation), this does not constitute disqualification and does not 
+reduce our chances of a successful bid? 
+Please refer to section 3 under A.6 in such case of usage.
+No
+3
+N/A
+95
+Technical
+Book II: Statement of Work
+3.8 [0128].B 
+It is requested that certification courses be offered where possible. Please specify the 
+requirements for qualifying a requested training as a “certification course.”
+This may be required at Task Order level, not at IDIQ award.
+No
+3
+N/A
+96
+Technical
+Book II: Statement of Work
+3.8 [0128].B 
+Could you please provide more details on the “specific products” referenced (e.g., 
+vendor, tool, or type of solution) for training purposes?
+Details regarding the “specific products” referenced, including vendors, tools, or 
+types of solutions intended for training purposes, will be provided in the 
+relevant Task Order documentation
+No
+3
+N/A
+97
+Administration
+Book II: Statement of Work
+§3
+Could it be that upcoming Task Orders consist in purchasing off-the-shelf security 
+products only?
+Yes, it may be possible.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+9
+98
+Technical
+Book I: Project-Specific Bidding 
+Instructions
+§3.5.3
+Within a given CER form, is it allowed to mention several contractual references relative 
+to a given customer, assuming a unique PoC is provided?  As per SOW Section 3, a given 
+category is covering several sub-categories, which can be very different and far from 
+each other, thus opening the situation where a given programme for a customer has 
+been split in several contractual parts.
+Within a single CER, the experience may be extended to cover the scope with 
+supporting projetcs within the page limit defined. 
+No
+3
+N/A
+99
+Administration
+Book I: Administrative 
+Certificates
+Is a single signature required in the signature box reserved on page 11? Or must each 
+page include a signature at the bottom of the page?
+Signature Page on Page 11 will be sufficient, please refer to the instructions on 
+the first page.
+No
+3
+N/A
+100
+Administration
+Book I: General Bidding 
+Instructions
+3.3
+In paragraph 3.3.1 you mention "The complete electronic bid shall consist of three 
+distinct and separate volumes described in the following subparagraphs". Apart from 
+the Volume 1 Administration and Volume 2 Technical, which is the 3d volume?
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical 
+No
+3
+N/A
+101
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.4.3
+Please confirm that the experience the Bidder is expected to showcase in each CER and 
+is covered by all 7 bullets of this paragraph, has to be iuncluded in the maximum 2-page 
+limit of the respective CER.
+We expect the CER document for each Category applied for, to be within 2 pages 
+except for the two tables on the front page. 2 Pages limit applies for the titles 
+under CER, "1. Referenced Contract Summary" and the "2. Technical and 
+Managmeent Relevance to Proposed Effort" sections except for the Tables in the 
+1st page introduced. The response should ensure compliance with evaluation 
+requirements described in Book I, Section 3 and 4.
+No
+3
+N/A
+102
+Administration
+Book I: General Bidding 
+Instructions
+For the current framework submission, please confirm if it is acceptable to present key 
+personnel who are in the process of obtaining the NATO secret clearance  (including 
+expected dates), as reflected in Annex A.8 (Key personnel).
+Yes, it is acceptable. Please refer to SOW Section 2.5 for Key Personel. Two roles 
+are listed as "Key Personnel", namely Project Manager in 2.5.1 and Technical 
+Lead in 2.5.2. For Security Clearances, please refer to BOOK I Section 1.3.
+No
+3
+N/A
+103
+Administration
+Book I: General Bidding 
+Instructions
+For the execution of a specificTask Order, is it mandatory that key personnel hold valid 
+NATO secret clearance, or is it acceptable for the clearance to be in progress?
+For Security Clearances, please refer to BOOK I Section 1.3.
+No
+3
+N/A
+104
+Administration
+Book I: General Bidding 
+Instructions
+If a NATO Secret clearance is still in process and, as a consequence, NATO determines 
+that a specific Task Order cannot be executed, would the company be eligible to 
+participate in future Tasks Orders?
+Bidders are expected to possess Security Clearance for personnel and facilities 
+before contract signature.
+No
+3
+N/A
+105
+Technical
+Book I: General Bidding 
+Instructions
+4.4.4.1.4. Quality:
+In document 04 RFP-CO-424296-CSDM Lot 1 Book I Bidding Instructions, section 4.4. 
+Evaluation Step 2: Technical Evaluation, it is stated that the three aspects by which 
+Corporate Experience is evaluated are Recency, Relevance, and Quality. Regarding the 
+latter, section 4.4.4.1.4 states the following: "The Purchaser will evaluate the quality of 
+the Bidder’s Corporate Experience based on the submitted outcomes described in 
+Section 3 of the submitted CER forms." However, in document 07 RFP-CO-424296-
+CSDM, Book I Annex C, Corporate Experience Reference (CER), only two sections 
+appear: "Referenced Contract Summary" and "Technical and Management Relevance to 
+Proposed Effort." Where can we find the requirements to be considered to meet the 
+quality criteria?
+It should refer to Section 2 of CER form.
+No
+3
+N/A
+106
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+Book I: Project-Specific 
+Bidding Instructions – 
+Security (sentence: 
+'The proposed 
+personnel will be 
+required to possess a 
+security clearance of 
+NATO SECRET…'); Book 
+II: Contract Special 
+Provisions – Security 
+(sentence: 'Contractor 
+and Sub-Contractor 
+personnel… visiting or 
+working at NATO or 
+National premises… 
+shall possess a NATO 
+SECRET…').
+The solicitation states that (i) 'The proposed personnel will be required to possess a 
+security clearance of NATO SECRET for the performance of the prospective contract' 
+and (ii) contractor and subcontractor personnel 'visiting or working at NATO or National 
+premises' shall possess NATO SECRET PSC. Please confirm which interpretation is 
+correct (select ONE): (A) NATO SECRET PSC is required for ALL proposed personnel 
+(prime and subcontractor) performing any effort under the framework/contract, 
+including remote-only personnel not visiting/working at NATO or National premises; OR 
+(B) NATO SECRET PSC is required ONLY for personnel (prime and subcontractor) who 
+will visit/work at NATO or National premises in connection with the contract.
+Access to NATO classified information, systems, or classified areas is governed 
+by NATO security regulations and is role- and access-based, not blanket-based.
+A NATO Clearance(NATO Secret clearance at a minimum) is required only for 
+contractor or subcontractor personnel who, in connection with performance of 
+the Contract or a Task Order, will:
+- Access NATO classified information (including classified networks or systems), 
+and/or
+- Visit or work at NATO or National premises where access to classified areas or 
+classified information is required.
+Personnel performing work remotely and not accessing NATO classified 
+information, systems, or premises are not required to hold a NATO clearance.
+Annex A (“List of Proposed Key Personnel”) shall include only those Key 
+Personnel positions for which access to NATO classified information or classified 
+premises is anticipated.  For such personnel, bidders shall indicate whether the 
+required NATO clearance is already held or the expected timeline to obtain it.
+The specific NATO clearance requirements applicable to individual personnel will 
+ultimately be determined at Task Order level, based on the nature of the work, 
+access requirements, and security classification involved.
+No
+3
+N/A
+107
+Administration
+Book I: Administrative 
+Certificates
+Annex A – table 'List of 
+Proposed Key 
+Personnel' (columns 
+include NATO SECRET 
+Clearance Yes/No and 
+expected date if No).
+Annex A includes a 'List of Proposed Key Personnel' with 'NATO SECRET Clearance – 
+Yes/No'. Please confirm who must be listed in this table (select ONE): (A) Key Personnel 
+only; OR (B) All proposed personnel expected to perform under the 
+framework/contract (including non-key staff). If (A), please confirm the applicable 
+definition of 'Key Personnel' for this RFP.
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. For 
+Security Clearances, please refer to BOOK I Section 1.3.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+10
+108
+Administration
+Book II: Contract General 
+Provisions
+Book I: Project-Specific 
+Bidding Instructions – 
+Security (paragraph: 
+'The successful Bidder 
+shall have the 
+appropriate facility 
+and personnel 
+clearances…'; 'contract 
+signature will not be 
+delayed… for 
+personnel or 
+facilities…'); Book II: 
+Contract General 
+Provisions – 
+Subcontracting / 
+Security clearances 
+(paragraph: 'Sub-
+contractor… has been 
+granted the 
+appropriate facility 
+and personnel security 
+clearances…').
+The solicitation refers to 'appropriate facility and personnel clearances' for the 
+successful Bidder and subcontractors. Please confirm: (1) Is a Facility Security Clearance 
+(FSC) required for the prime contractor and/or subcontractors? YES/NO (for each). (2) If 
+YES, what is the minimum required FSC level (e.g., NATO CONFIDENTIAL / NATO SECRET 
+/ CTS or national equivalent)? (3) Please confirm when FSC is required: only if the 
+contractor/subcontractor will handle or store NATO classified information at its own 
+facilities (outside NATO premises), or in all cases regardless of where the work is 
+performed.
+For Security Clearances, please refer to BOOK I Section 1.3. Bidders are expected 
+to possess Security Clearance for personnel and facilities before contract 
+signature.
+No
+3
+N/A
+109
+Technical
+Book II: Contract Special 
+Provisions
+Clause 19 (Limitation 
+of Liability)
+Clause 19 currently lacks a financial ceiling for damages. To align with industry 
+standards, we propose a limitation of liability capped at 100% of the value of the 
+specific Task Order under which a claim arises. Will the Purchaser accept this cap?
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+110
+Technical
+Book II: Contract Special 
+Provisions
+Clauses 33 & 37 
+(Ownership Title & 
+Rights)
+We propose to explicitly clarify that Background IPR and pre-existing software/know-
+how remain the property of the Contractor. The Purchaser shall only receive a non-
+exclusive license for internal use and maintenance of the specific deliverables. Will the 
+Purchaser amend the clause to reflect this?
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+111
+Administration
+Book I: Administrative 
+Certificates
+ANNEX A.11
+Does this only refer to Book II Part 1 Contract Special Provisions (RFQ-CO-424296-
+CSDM)?  No other documents?  
+As specificied in Annex A.11
+No
+3
+N/A
+112
+Technical
+Book II: Statement of Work
+SOW-0105
+For the delivery of source code.  How will NATO handle this material?  Will source code 
+be held in escrow? And who bears the cost? 
+This may only apply at specific Task Orders. In case of requirement it will be 
+reviewed at Task Order level.
+No
+3
+N/A
+113
+Administration
+Book I: General Bidding 
+Instructions
+1.3.3
+Do the proposed personnel require NATO SECRET security clearance at the time of this 
+submission (January 29, 2026), Award or only at the time of the TO? We assume this 
+would be granted by the Canadian Gov in our case being a Canadian company.  
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. For 
+Security Clearances, please refer to BOOK I Section 1.3. Bidders are expected to 
+possess Security Clearance for personnel and facilities before contract signature.
+No
+3
+N/A
+114
+Administration
+Book I: General Bidding 
+Instructions
+1.3.5
+Does the facility for handeling NATO RESTRICTED material need to be in place at the 
+time of this submission (Jan 29, 2026), award or a the time of the TO?
+Bidders are expected to possess Security Clearance for personnel and facilities 
+before contract signature.
+No
+3
+N/A
+115
+Administration
+Book II: Contract General 
+Provisions
+23.2
+Please confirm this provision only applies to materials that would include or moention 
+Contract/Task Orders. 
+Yes
+No
+3
+N/A
+116
+Administration
+Book II: Contract Special 
+Provisions
+39.2.1
+Reference is made to "Basic Safeguarding of Contractor Communication and 
+Information Systems (CIS)" and we are required to attest to our compliance.  Is there a 
+separate document detailing CIS requirements?
+Cluase 42, Basic Safeguarding of Contractor Communication and Information 
+Systems (CIS), added to Contract Special Provisions.
+Yes
+3
+Contract 
+Special 
+Provisions
+117
+Technical
+Book I: General Bidding 
+Instructions
+3.5.1.1.
+Would it be possible to submit multiple CERs within each category in order to better 
+reflect the breadth and depth of our experience within each specific category?
+Only one (1) CER per Category will be accepted. Within a single CER, the 
+experience may be extended to cover the scope with supporting projetcs within 
+the page limit defined.  We expect the document to be within 2 pages except for 
+the two tables on the front page. 2 Pages limit applies for the titles under CER, 
+"1. Referenced Contract Summary" and the "2. Technical and Managmeent 
+Relevance to Proposed Effort" sections except for the Tables in the 1st page 
+introduced.
+No
+3
+N/A
+118
+Administration
+Book II: Contract Special 
+Provisions
+32.3 /40.3
+it is stated (32.2) that there is a clearance required on a personal level, however on 
+incident reporting (40.3) it is mentioned that there is a facility clearance needed.  Could 
+you please elaborate which clearances you would expect and when?
+For Security Clearances, please refer to BOOK I Section 1.3. Please refer to SOW 
+Section 2.5 for Key Personel. Two roles are listed as "Key Personnel", namely 
+Project Manager in 2.5.1 and Technical Lead in 2.5.2.
+No
+3
+N/A
+119
+Administration
+Book II: Contract Special 
+Provisions
+32.3
+Would it be possible to use a National Security clearance instead of the specific NATO 
+clearance?"
+No, for Security Clearances, please refer to BOOK I Section 1.3. Bidders are 
+expected to possess Security Clearance for personnel and facilities before 
+contract signature.
+No
+3
+N/A
+120
+Administration
+Book I: Administrative 
+Certificates
+Annex 8.A
+In table for "List of Proposed Key Personnel" what does the column "Position" mean? Is 
+this the position in our compay or does this need to relate to a speicifc category? 
+Position within your Company
+No
+3
+N/A
+121
+Administration
+Book I: Administrative 
+Certificates
+Annex 8.A
+Should the Key Personnel list include only the single points of contact (SPOCs) for each 
+category in our bid, or should it list all consultants who may be used on the contract? If 
+it’s the latter, does this mean the Key Personnel are individuals we’re committing to the 
+contract as a whole, without any reference to a specific project?
+We do not expect separate Key Personnel for each Category applied for. At this 
+CSDM award, we request two Key Personnels only as a whole. Please refer to 
+SOW Section 2.5 for Key Personel. Two roles are listed as "Key Personnel", 
+namely Project Manager in 2.5.1 and Technical Lead in 2.5.2.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+11
+122
+Administration
+Book I: Administrative 
+Certificates
+ANNEX A.11
+"Refers to document „05 RFP-CO-424296-CSDM Lot 1, Book I Annex A, Prescribed 
+Administrative Forms and Certificates”
+The document in part named "ANNEX A.11" on page 9 refers to clause "Book II Special 
+Provisions, Basic Safeguarding of Contractor Communication and Information Systems 
+(CIS)". We kindly request clarification indicating which document out of RFP package 
+(please indicate document name and page number) contains aforementioned clause.
+Cluase 42, Basic Safeguarding of Contractor Communication and Information 
+Systems (CIS), added to Contract Special Provisions.
+No
+3
+N/A
+123
+Technical
+Book II: Statement of Work
+3.4.
+What cloud platforms/hyperscallers are in scope for this services?
+The specific cloud platforms and hyperscalers that fall within the scope of these 
+services will be defined in the Task Order documentation
+No
+3
+N/A
+124
+Administration
+Book II: Contract Special 
+Provisions
+Art. 9
+1. Specifically, the terms “Task Order” and “Delivery Order” are used throughout 
+Contract Special Provisions, however, no definitions for these terms are provided. In 
+some provisions, only the term “Task Order” is referenced, whereas in other provisions
+both terms (“Task Order” or “Delivery Order”) are used jointly. 
+In this regard, we would appreciate your clarification on the following points: Whether 
+there is a substantive distinction between the terms “Task Order” and “Delivery Order,” 
+and if so, how each term should be interpreted and applied within the context of the 
+Contract; and Whether contractual clauses that refer solely to a “Task Order” (for 
+example, Art. 2.3, Art. 4.2, Art. 6, Art. 9.1 – Art. 9.4, Art. 14.1, Art. 15.2 of Contract 
+Special Provisions) are intended to apply equally to a “Delivery Order”.
+There is no substansive distinction between Delivery Order and Task Order. 
+No
+3
+N/A
+125
+Administration
+Book II: Contract Special 
+Provisions
+Art. 9
+Please clarify whether the Contractor has an obligation to bid/compete/send 
+responsive proposal for each Task/Delivery Order issued under Art. 9 of Contract 
+Special Provisions, or whether bidding/participation in such competition is at the 
+Contractor’s sole discretion.
+There is no obligation to bid at Task Order level. However, please note Section 
+13 of Contract Special Provisions, Off-Ramping Clause.
+No
+3
+N/A
+126
+Administration
+Book II: Contract Special 
+Provisions
+Art. 3.1, Art. 3.2, Art. 
+3.3, Art. 7.1 and Art. 
+9.1 
+Art. 3.1, Art. 3.2, Art. 3.3, Art. 7.1 and Art. 9.1 of Contract Special Provisions referred to 
+a “Schedule” as a separate document, however there is no appendix, annex, or other 
+document identified as a “Schedule” attached to or incorporated into the Contract. 
+In this context, we kindly request confirmation which specific document is intended to 
+be referenced as the “Schedule” in Art. 3.1, Art. 3.2, Art. 3.3, Art. 7.1 and Art. 9.1 of 
+Contract Special Provisions.
+It will be applicable at Task Order Level
+No
+3
+N/A
+127
+Administration
+Book II: Contract Special 
+Provisions
+Art. 11.3 
+In Art. 11.3 of Contract Special Provisions is stated that “This Contract will come into 
+effect with the placing of the first order which will constitute the initial obligation”. 
+Please clarify whether the Effective Date (EDC) of the Contract is intended to be the 
+date on which the first order is placed with the Contractor, or the date on which the 
+Contract is executed by both the Purchaser and the Contractor.
+This will be an IDIQ contract award, where further competition to be held at 
+Task Order level.
+No
+3
+N/A
+128
+Administration
+Book II: Contract Special 
+Provisions
+Art. 27.1 
+In Art. 27.1 of Contract Special Provisions there is a reference to Article 42 of Contract 
+Special Provisions where the “Purchaser’s CO” is named, but no such Art. 42 of Contract 
+Special Provisions appears in the Contract. In this regard, please specify the article of 
+the Contract in which the Purchaser’s CO is defined or identified, and confirm the 
+meaning of the abbreviation “CO”.
+CO is Contracting Officer, refer to Book I Section 2.5.
+No
+3
+N/A
+129
+Administration
+Book II: Contract Special 
+Provisions
+Art. 39.2.1. and Art. 
+40.1.3 
+In Art. 39.2.1. and Art. 40.1.3 of Contract Special Provisions there is a reference to
+clause “Basic Safeguarding of Contractor Communication and Information Systems 
+(CIS)” but no such clause appears in the Contract. In this regard, please specify:
+• in which provision(s) of the Contract the requirements for management, accountancy,
+and security of Purchaser Furnished Information ( PFI) provided or acquired by the 
+Contractor as per Art. 39.2.1 of Contract Special Provisions are specified?
+• the definition for “NATO Information” as per Art 40 1 3 of Contract Special
+Cluase 42, Basic Safeguarding of Contractor Communication and Information 
+Systems (CIS), added to Contract Special Provisions.
+No
+3
+N/A
+130
+Administration
+Book II: Contract General 
+Provisions
+Art. 8
+Please clarify whether a performance guarantee is required for the conclusion and 
+performance of the Contract. Is Art. 8 of the Contract General Provisions applicable? If 
+yes, please specify the basis on which the performance guarantee is to be calculated – 
+on the total amount of the Contract (500M EUR) or on another basis?
+No guarantee is required at this IDIQ award level as there is no commited award 
+value. If applied, It would be at the Task Order level.  See question 50.
+No
+3
+N/A
+131
+Administration
+Book II: Contract General 
+Provisions
+Art. 38
+Please clarify how liquidated damages as per Art. 38 of Contract General Provisions are 
+intended to apply to the Task/Delivery Orders issued and awarded under the Contract. 
+In particular, please confirm whether liquidated damages as per Art. 38.1 and Art. 38.4 
+of Contract General Provisions are to be calculated based solely on the price associated 
+with specific CLIN that is delayed under the relevant Task/Delivery Order, rather than 
+on the total amount of the Contract.
+Please see 38.1.2.  It is per order.
+No
+3
+N/A
+132
+Technical
+Book I: General Bidding 
+Instructions
+SECTION 3, 
+3.3.1
+3.3.1 reads that "The complete electronic bid shall consist of three distinct and separate 
+volumes described in the following subparagraphs". However 3.3.1.1 and 3.3.1.2 refer 
+to two volumes. Please confirm that our RFP response should contain two volumes 
+only: Volume 1 (1 merged PDF file with certificates as specified in 3.6.1) and Volume 2 
+(1 pdf file of CER form per category).
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical 
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+12
+133
+Technical
+Book I: Project-Specific Bidding 
+Instructions
+SECTION 3, 
+3.5.2.
+3.5.2. pertaining to Volume 2: Technical reads: "It is of utmost importance that Bidders 
+respond to all of the technical requirements contained in the RFP SOW (including all 
+annexes) and all the Bidding Instructions, not only with an affirmation of compliance 
+but also with an explanation of how each requirement will be met.". How should we 
+interpret this provided that under Volume 2 (as per 3.5.1.1) we are to submit "One (1) 
+PDF file of Corporate Experience Reference (CER) form per Category" with maximum 
+page limit of two pages per category? At this bidding stage, are we required to submit 
+an additional document confirming and explaining how do we meet each of the 
+requirements indicated with 'SOW' in Book II Part III SOW? If yes, in which format 
+should we confirm this and are there any limitations regarding the size of this potential 
+document? 
+No additional document than CER is expected. Only one (1) CER per Category 
+will be accepted. Within a single CER, the experience may be extended to cover 
+the scope with supporting projetcs within the page limit defined.  We expect the 
+document to be within 2 pages except for the two tables on the front page. 2 
+Pages limit applies for the titles under CER, "1. Referenced Contract Summary" 
+and the "2. Technical and Managmeent Relevance to Proposed Effort" sections 
+except for the Tables in the 1st page introduced.
+No
+3
+N/A
+134
+Technical
+Book II: Statement of Work
+B.2. 
+B.2. System Development and Integration contains requirements with prefix 'SOW' or 
+statements of requirements that shall be met. If we are not applying for System 
+Development activities do we still need to respond to the requirements under B.2.?
+Please refer to Book I Section 3 for specific requirements to be prepared for Bid.
+No
+3
+N/A
+135
+Technical
+Book II: Contract Special 
+Provisions
+Please confirm our understanding that the Task Orders issued during the execution of 
+the IDIQ Contract will include specific requirements and a clearly defined scope, and 
+that they will be distributed to all awarded suppliers within the respective category.
+Yes, the interpretation is correct. A specific SOW will be developed under each 
+Task Order in accordiance with the SOW under the CSDM RFP.
+No
+3
+N/A
+136
+Technical
+Book II: Statement of Work
+Please confirm our understanding that the Task Orders issued under the IDIQ Contract 
+will provide sufficient clarity regarding the suppliers and technologies currently used 
+within NATO.
+Refer to previous answer.
+No
+3
+N/A
+137
+Administration
+Book II, Part II Contract Special 
+Provisions
+37 Rights in Technical 
+Data, 37.1 and 37.2 
+Please confirm our understanding that the requirement refers to software elements 
+potentially developed for a specific Task Order, and not to software components 
+created by third parties, the use of which could lead to a breach of their licensing 
+policies.
+Yes
+No
+3
+N/A
+138
+Administration
+Book I: General Bidding 
+Instructions
+n.a.
+When companies X and Y are both selected as suppliers in a category, is company Y 
+then allowed to act as a subcontractor for company X in a subsequent request, 
+provided that company Y does not participate in the competition itself?
+Yes, it is possible to act as a subcontractor as well as long as it does not 
+participate in the competition itself.
+No
+3
+N/A
+139
+Technical
+Book I: General Bidding 
+Instructions
+3.5 Volume 
+2:Technical, 3.5.2 and 
+also paragraph 3.6.1.2
+It is mentioned that "It is of utmost importance that Bidders respond to all of the 
+technical requirements contained in the RFP SOW (including all annexes) and all the 
+Bidding Instructions, not only with an affirmation of compliance but also with an 
+explanation of how each requirement will be met. A simple copy/paste of the 
+requirements from the RFP into a bid will not constitute sufficient grounds of 
+compliance and may lead to a determination of non-compliance." Please specify how 
+this requirement wil be addressed in our reposnse since Volume 2 consists only of the 
+CER files, one per category. 
+Within the CER provided, related experience should align with the SOW as 
+indicated in Book I Section 3, although it will be at high level summary.
+No
+3
+N/A
+140
+Technical
+Book II: Statement of Work
+3.7 [0119]
+To detail how automated is the reporting required - [0119] Automated Reporting and 
+Documentation: Solutions including capabilities for automated 
+reporting and documentation of forensic findings, aiding compliance and meeting legal 
+requirements."
+The level of automation required for reporting will be defined in the Task Order, 
+including specific capabilities to support forensic findings, compliance, and legal 
+requirements as outlined in [0119]
+No
+3
+N/A
+141
+Technical
+Book II: Statement of Work
+3.7 [0120]
+ How integrated is exepected - Can you clarify further? [0120] Integration with Security 
+Systems and Endpoint Detection and Response (EDR): 
+Solutions that include robust integration capabilities with other security systems, such 
+as 
+SIEM, threat detection platforms, and EDR technologies. The integration should enable 
+realtime data collection, automated incident response, and forensic analysis of 
+endpoint activity 
+to enhance investigations and provide a holistic security approach.
+reporting and documentation of forensic findings, aiding compliance and meeting legal 
+requirements.
+The expected level of integration with security systems, including SIEM, threat 
+detection platforms, and EDR technologies, will be further detailed in the Task 
+Order.
+No
+3
+N/A
+142
+Technical
+Book II: Statement of Work
+A.3.[0073]
+Patch management is a broad term, and requirements should be defined in more detail
+The specific requirements for patch management will be outlined in greater 
+detail in the specific Task Order documentation after award at this level.
+No
+3
+N/A
+143
+Technical
+Book II: Statement of Work
+A.3.[0073]
+There is some overlap between sections of different categories.  E.g. section [0073] with 
+Category 6 – Vulnerability & Exposure Management.  How will this work in practice?
+The practical implementation of overlapping sections between categories, such 
+as [0073] and Category 6 – Vulnerability & Exposure Management, will be 
+clarified in the relevant Task Order documentation
+No
+3
+N/A
+144
+Technical
+Book II: Statement of Work
+B.6.3 [0129]
+"Based on the statement ""[0129] The Purchaser notes that Category 8 “Professional 
+Services” is fundamentally different from 
+Categories 1-7, and therefore, the Purchaser expects that TOs issued under Category 8 
+are 
+likely to have a more streamlined approach and level of required documentation"" --> 
+could you confirm we can provide more than one CER to demonstrate our coverage of 
+the listed services?"
+Only one (1) CER per Category will be accepted. Within a single CER, the 
+experience may be extended to cover the scope with supporting projetcs within 
+the page limit defined.  We expect the document to be within 2 pages except for 
+the two tables on the front page.
+No
+3
+N/A
+145
+Technical
+Book II: Statement of Work
+3.4 [0088]
+RE the "Advanced security mesures", is the provider expected to design, implement and 
+operate such mesures?
+The expectations regarding the design, implementation, and operation of the 
+"Advanced security measures" will be specified in the Task Order 
+documentation. The outline provided in the categories highlights the potential 
+scope of these measures
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+13
+146
+Administration
+Book I: General Bidding 
+Instructions
+3.5.3.1
+RE "3.5.3.1. Corporate Experience": is it expected that a CER covers all topics of a 
+category, or can we include mutiple customers in one CER too?
+Only one (1) CER per Category will be accepted. Within a single CER, the 
+experience may be extended to cover the scope with supporting projetcs within 
+the page limit defined. 
+No
+3
+N/A
+147
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1
+Does the CER form need to reference an entity that is HQ'd in a NATO member country?
+No
+No
+3
+N/A
+148
+Price
+Book II: Contract Special 
+Provisions
+10.2.3 
+what is intended / included by saying "simplified or accelerated techniques" ?
+Processes in alginment with NATO Procuement Policy
+No
+3
+N/A
+149
+Price
+Book II: Contract Special 
+Provisions
+10.2.2 
+what is intended by saying subset of qualified IDIQ holders ? 
+IDIQ Holders are the Suppliers to be awarded under this CSDM IDIQ.
+No
+3
+N/A
+150
+Price
+Book II: Contract Special 
+Provisions
+10.2.2 
+What are the criterias to selecting a specific subset or another? 
+Processes in alginment with NATO Procuement Policy
+No
+3
+N/A
+151
+Price
+Book II: Contract Special 
+Provisions
+10.2.2 
+which criterias are enforced a limit to competition?
+Processes in alginment with NATO Procuement Policy
+No
+3
+N/A
+152
+Administration
+Book I: General Bidding 
+Instructions
+2.5.1
+Wrong mailbox seems to be listed as POC as it references to another RFP
+This is already clarified and updated under Amendment-1 released. All 
+communication should be directly via Bidder to the e-mail address: 
+RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int 
+No
+3
+N/A
+153
+Price
+Book I: General Bidding 
+Instructions
+4.2
+Are subcontractors intended only as third party external to CSDM ? 
+No
+No
+3
+N/A
+154
+Price
+Book I: General Bidding 
+Instructions
+4.2
+Shall we bid to CSDM with pre-defined consortium?
+Bidders are expected to be awarded individually at this Framework Award level. 
+Consortium may also defined at Task Order level.
+No
+3
+N/A
+155
+Price
+Book I: General Bidding 
+Instructions
+4.2
+Are we allowed to bid within a different consortium for every task order?
+Yes
+No
+3
+N/A
+156
+Price
+Book I: General Bidding 
+Instructions
+4.2
+Could we simultaneously be part of 2 (or more) consortiums for the same TO ? (e.g. we 
+provide NDR capability, but within two different consortiums. These provide different 
+services in addition to NDR so proposed offering will be different)
+No
+No
+3
+N/A
+157
+Price
+Book I: General Bidding 
+Instructions
+4.2
+Are vendors allowed to respond without any GSI / MSSP ?
+It is not a requirement.
+No
+3
+N/A
+158
+Administration
+Book I: General Bidding 
+Instructions
+/
+If a Purchaser signs up to the framework directly, we assume they may still enter into 
+Task Orders via other preferred Contractors?
+Yes, they may.
+No
+3
+N/A
+159
+Administration
+Book I: General Bidding 
+Instructions
+/
+In order for a Purchaser to have usage rights, the Contractors Terms and Conditions 
+should be incorporated into the Contract between the Parties. How should the 
+Contractors’ Terms and Conditions be incorporated into the Contract —via the Task 
+Order or the Contract Signature Page?
+Via Task Order
+No
+3
+N/A
+160
+Administration
+Book I: General Bidding 
+Instructions
+/
+In the Order of Precedence, can the Purchaser Contractor Terms and Conditions be 
+inserted before the Special Terms?
+Order of Precedence is not negotiable.
+No
+3
+N/A
+161
+Administration
+Book II: Contract Special 
+Provisions
+18.9
+Is the Purchaser willing to consider alternatives in respect of breach of Purchaser Data 
+being subject to the current liability limit?
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+162
+Administration
+Book II: Contract Special 
+Provisions
+18
+Each Task Order will require a Data Processing Agreement with the Contractor in order 
+to meet the necessary legal requirements, in addition to Contract Special Provision 18 , 
+is Purchaser prepared to enter into this?
+This is Project specific requirement, which may be reviewed at Task Order Level.
+No
+3
+N/A
+163
+Administration
+Book II: Contract Special 
+Provisions
+19
+Is Purchaser prepared to limit the liability under the Contract to the 12 month period 
+immediately preceding the first event giving rise to the liability?
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+164
+Administration
+Book II: Contract Special 
+Provisions
+19.4
+Is Contractor able to offer an IPR infringement indemnity instead of Contractor’s 
+liability for third-party claims arising under the Contract being unlimited?
+Please see General Provisions 29
+No
+3
+N/A
+165
+Administration
+Book II: Contract Special 
+Provisions
+19
+Is the Purchaser willing to accept exclusions to the limitation of liability in respect of 
+breach of restrictions and infringement/misappropriation of IPR?
+Please see General Provisions 29
+No
+3
+N/A
+166
+Administration
+Book II: Contract Special 
+Provisions
+/
+The Contractor requires that certain Product Specifications are included in the Contract, 
+- how should Product Specifications be included in the Contract to ensure full software 
+functionality and respect limitations such as user caps?
+Such specifications would be at a task/delivery order level.
+No
+3
+N/A
+167
+Administration
+Book II: Contract Special 
+Provisions
+29.4
+Is Purchaser able to pre-agree to Key Personnel being diverted to perform work outside 
+the Contract or agree to another method to align with how Contractor personnel 
+perform?
+Key Personnel are not necessarily required to work full-time in that position.
+No
+3
+N/A
+168
+Administration
+Book II: Contract Special 
+Provisions
+29.4
+Under what circumstances would the organization consider voiding the ability to reject 
+a proposed replacement Key Personnel if specific criteria are met?
+It may be reviewed at Task Order level.
+No
+3
+N/A
+169
+Administration
+Book II: Contract Special 
+Provisions
+What legal requirements, if any, does the organization have regarding title to 
+appliances needed for software provision under the Contract?
+See General Provisions 30
+No
+3
+N/A
+170
+Administration
+Book II: Contract Special 
+Provisions
+34
+Will Purchase accept reasonable access to all non-sensitive areas of Contractor 
+premises, such right to be limited by year?
+See General Provisions 21 and 28
+No
+3
+N/A
+171
+Administration
+Book II: Contract Special 
+Provisions
+37.1
+Kindly provide additional details regarding the ‘unrestricted right without future 
+payment to use or duplicate technical data resulting from the contract’ in relation to 
+Contractor confidential information and IPR?
+See General Provisions 30
+No
+3
+N/A
+172
+Administration
+Book II: Contract Special 
+Provisions
+40
+What changes, if any, would the organization consider to align Cyber incident reporting 
+requirements with Contractor’s internal and GDPR obligations?
+The Purchaser is open to tailoring the clause to appropriately reflect the 
+contractor's GDPR obligations, provided that the underlying intent and 
+substantive obligations of the clause, including timely cyber incident reporting, 
+information sharing, and protection of Purchaser interests, are fully preserved 
+and met.
+No
+3
+N/A
+173
+Administration
+Book II: Contract General 
+Provisions
+41
+Is Purchaser willing to consider Arbitration Rules other than those already included?
+Yes, Arbitration as detailed in the Procedure of the NATO Competitive 
+Procurement
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+14
+174
+Administration
+Book II: Contract General 
+Provisions
+7.1
+Is Purchaser willing to accept that any change during the Contract term to their network 
+and infrastructure that will cause a cost to the Contractor, may result in costs over and 
+above those included in the Fixed price Contract and may require the introduction of an 
+additional Contract/Task Order?  
+Please see GP articles 16 and 18.
+No
+3
+N/A
+175
+Administration
+Book II: Contract General 
+Provisions
+7.1
+Should the Contractor provide sufficient proof of financial standing, will a performance 
+guarantee still be required? 
+No guarantee is required at this IDIQ award level as there is no commited award 
+value. If applied, It would be at the Task Order level.  See question 50.
+No
+3
+N/A
+176
+Administration
+Book II: Contract General 
+Provisions
+11.1
+Is Purchaser willing to include only those security requirements that can be reviewed by 
+Contractor prior to agreement in order to ensure they can be achieved?
+Security requirement specific to a requirement will be detailed at the 
+task/delivery order level.
+No
+3
+N/A
+177
+Administration
+Book II: Contract General 
+Provisions
+13
+Kindly provide more information regarding the Purchaser Furnished Property which will 
+likely form part of the Contract?
+Purchaser Furnished Equipment/Information etc is specific to a project and can 
+only be detailed at the task/delivery order level.
+No
+3
+N/A
+178
+Administration
+Book II: Contract General 
+Provisions
+17
+Kindly provide additional information regarding the result of a Stop Work Order or 
+eventual termination for convenience in relation to the Cost of the Contract and future 
+work previously agreed to?
+See GP 17.6
+No
+3
+N/A
+179
+Administration
+Book II: Contract General 
+Provisions
+18
+If Contractor is unable to comply with the Claims procedure outlined due to internal 
+requirements, is this clause able to be amended to reflect same?
+The claims procedure reflects a standard NATO approach and is considered 
+reasonable.  The Purchaser does not anticipate amending the clause based on 
+contractor's internal processes.
+No
+3
+N/A
+180
+Administration
+Book II: Contract General 
+Provisions
+21
+Where the provision of software does not include deliverables, therefore making 
+acceptance impossible – can this be excluded from the Contract?
+These specific type of nuances which can only be identified at a project level 
+would be detailed at the delivery/task order level.  
+No
+3
+N/A
+181
+Administration
+Book II: Contract General 
+Provisions
+22
+Kindly provide clarity regarding what constitutes ‘documentation’ in this respect as the 
+software may not contain/pertain to documentation which is eligible for inspection?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+182
+Administration
+Book II: Contract General 
+Provisions
+25
+Where the provision of software is not able to be ‘accepted’ can this requirement be 
+amended to remove this requirement or to better suit the circumstances?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+183
+Administration
+Book II: Contract General 
+Provisions
+28
+Is Contractor able to limit the access to premises to exclude sensitive areas not 
+applicable to fulfilment of the Contract?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+184
+Administration
+Book II: Contract General 
+Provisions
+29
+Is Purchaser willing to accept full defence of IPR indemnity with certain remedies in 
+place as a result and the exclusion of certain circumstances aligned with Purchaser 
+failures?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+185
+Administration
+Book II: Contract General 
+Provisions
+30
+Is Purchaser willing to accept amendments in relation to the use of Contractor IPR to 
+align with how the Contractor software is provided?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+186
+Administration
+Book II: Contract General 
+Provisions
+31
+Is Purchaser willing to incorporate and amend software warranty provisions to more 
+closely align with industry standards in terms of the provision of this specific type of 
+software?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+187
+Administration
+Book II: Contract General 
+Provisions
+34
+Is the Purchaser willing to require consent for assignment, based on the Contractors 
+internal requirements?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+188
+Administration
+Book II: Contract General 
+Provisions
+38
+Where the delivery schedule, performance milestones or acceptance of work is not 
+possible due to the mechanism of delivery of the software, are liquidated damages able 
+to be removed from the Contract?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+189
+Administration
+Book II: Contract General 
+Provisions
+39
+Is Purchaser able to include additional effects of termination in order to cater for the 
+specific manner in which software is delivered?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+190
+Administration
+Book II: Contract General 
+Provisions
+40
+Kindly provide information as to whether the Termination for convenience can be 
+removed under any circumstances?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+191
+Administration
+Book II: Contract General 
+Provisions
+44
+Can any law other that that of the Kingdom of Belgium be considered?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+192
+Administration
+Book II: Contract Special 
+Provisions
+37.1
+Kindly provide additional details regarding the Purchasers ‘unlimited rights to use’ the 
+software for NATO, NATO Nations and NATO Operations to permit system equipment 
+recovery?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+193
+Administration
+Solicitation Cover Letter
+Enclosure 3
+will an updated version of the “Final Bidders List”  (Enclosure 3 - 01 Solicitation Cover 
+Letter) that includes also the late approvals will be distributed widely as an amended 
+document?
+No, it will not be updated.
+No
+3
+N/A
+194
+Administration
+Book II: Contract Special 
+Provisions
+Clause 37 – Rights in 
+Technical Data
+The clause grants NATO unrestricted rights to technical data and software. Could you 
+confirm whether pre-existing IP and proprietary tools developed outside the scope of 
+this contract remain the contractor’s property? Will NATO accept a license model for 
+deliverables instead of full ownership?
+It only applies to data and software resulting directly from the
+performance of the related Task Orders when awarded. Not at this IDIQ award 
+level.
+No
+3
+N/A
+195
+Administration
+Book II: Contract Special 
+Provisions
+Clause 32 – Security
+The clause requires NATO SECRET clearance for all personnel. Could NATO clarify 
+whether this requirement applies to all roles, including remote support staff, or only to 
+personnel accessing NATO premises or classified systems?
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. For 
+Security Clearances, please refer to BOOK I Section 1.3. Bidders are expected to 
+possess Security Clearance for personnel and facilities before contract signature.
+No
+3
+N/A
+196
+Price
+Book II: Contract Special 
+Provisions
+Clause 11 – Pricing
+The clause states pricing will be determined at the Task Order level and may include 
+cost-reimbursement models. Could NATO confirm whether contractors can propose 
+fixed-price models for all task orders, and whether cost-plus arrangements are 
+mandatory for certain work types?
+Provisions will not be negotiated at this award level. Pricing models will be 
+determined at Task Order level in advance of release. Supplier may review to 
+provide bid or not at the Task Order level accordingly.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+15
+197
+Administration
+Book II: Contract Special 
+Provisions
+Clause 39 – Limitations 
+on Use or Disclosure of 
+Purchaser Furnished 
+Information
+Could NATO clarify whether subcontractors must sign NATO-specific confidentiality 
+agreements, and if so, will NATO provide a standard template?
+No specific agreement is required at this IDIQ award level. The requirement may 
+be reviewed at Task Order level depending on the specific Project.
+No
+3
+N/A
+198
+Administration
+Book I: General Bidding 
+Instructions
+Section 4.5 - 
+Evaluation Step 3: 
+Determination of 
+Apparent Successful 
+Bidder
+Please advise on the anticipated timeline for (a) contract awards to successful bidders 
+under this solicitation, and (b) issuance of the first Task Orders under the CSDM 
+framework.
+The contract award to successful bidders will be depending on the evaluation 
+process after bid closure. First Task Order release will depend on the internal 
+requirement release under the specific Category awared, no certain timeline 
+could be provided at this time. 
+No
+3
+N/A
+199
+Administration
+Book I: General Bidding 
+Instructions
+Section 3.5.3.1.4.3
+The acceptable customer types for Corporate Experience References include "IT." Please 
+confirm whether telecommunications companies (e.g., national telecom providers) are 
+considered an acceptable customer type for CER evaluation purposes.
+Yes, it will be accepted.
+No
+3
+N/A
+200
+Administration
+Book I: General Bidding 
+Instructions
+Section 3.5.3.1.4.3
+Please confirm whether companies within the Defense Industrial Base (e.g., 
+manufacturers subject to CMMC compliance requirements for military contracts) 
+qualify under an acceptable customer type for CER evaluation purposes.
+Yes, it will be accepted.
+No
+3
+N/A
+201
+Administration
+Book II: Contract Special 
+Provisions
+Section 17 - Security
+Section 17 requires security clearances to be obtained within 30 calendar days of 
+contract award. If a Contractor's clearance application is in progress but not yet 
+complete within the 30-day window, will the Purchaser consider an extension, or will 
+this result in contract termination?
+Bidders are expected to possess Security Clearance for personnel and facilities 
+before contract signature. Otherwise, on-boarding process later on may be 
+considered after the confirmation of Security Clearance.
+No
+3
+N/A
+202
+Administration
+Book I: General Bidding 
+Instructions
+Section 3.5.3.1 - 
+Corporate Experience
+If a single past contract demonstrates experience across multiple categories (e.g., a 
+project involving both SIEM deployment and vulnerability management), may the 
+Bidder reference that contract in CER forms for more than one category?
+Yes, as long as separate CER is provided for each Category and referencing 
+related requirements of the related Category.
+No
+3
+N/A
+203
+Administration
+Book I: Administrative 
+Certificates
+ANNEX A.8 - List of 
+Proposed Key 
+Personnel
+ANNEX A.8 requires a "List of Proposed Key Personnel" but does not specify which 
+positions are mandatory. Please clarify which Key Personnel positions are required to 
+be listed (e.g., Project Manager, Technical Lead, etc.).
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2.
+No
+3
+N/A
+204
+Choose an 
+option.
+Book I: General Bidding 
+Instructions
+Section 4.4.4.1.2
+The evaluation criteria state that experience should "showcase coverage of the majority 
+of the scope at the category level." Please clarify what percentage or proportion of 
+scope coverage constitutes "majority" for evaluation purposes.
+Please refer to Book I Section 4. During the evaluation phase, Purchaser may 
+also request further clarification and information in accordance with the CER 
+form provided by the Bidder.
+No
+3
+N/A
+205
+Administration
+Book II: Contract Special 
+Provisions
+37.1
+In this context, does "disclose" include a right to disclose information/data to a 
+competitor of the contractor? 
+Please refer to Article 30 of General Provisions
+No
+3
+N/A
+206
+Administration
+Book II: Contract General 
+Provisions
+28.1
+Does the access referred to in clause 28.1 only include access to information and areas 
+related to the performance of the contract/assignments? That is, the purchaser should 
+not be granted access to other parts of the contractor’s operations.
+Yes
+No
+3
+N/A
+207
+Administration
+Book II: Contract General 
+Provisions
+30.3
+Will the contractor have the right to use general know-how, acquired through the 
+performance of the contract/assignments, in other operations/assignments?
+Yes
+No
+3
+N/A
+208
+Administration
+Book I: General Bidding 
+Instructions
+3.3.1
+It is written "the complete electronic bid shall consist of three distinct and separate 
+volumes described in the following subparagraphs."  In the subparagraphs it is only 
+mentioned Volume 1 and Volume 2?   Our interpretation is that there are only two 
+distinct and separate volumes to be submitted, can you confirm this?
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical 
+No
+3
+N/A
+209
+Technical
+Book II: Statement of Work
+2.3
+With reference to SOW-005.B it seems that a part of the sentence is missing, can the 
+NCI Agency please clarify.
+Nothing affecting the structure of the document. Specific SOW will be 
+developedat task order level through this document and all details will be 
+included within at Task Order level.
+No
+3
+N/A
+210
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+Can the NCI Agency please confirm that a Bidder can qualify for multiple Lot 1 
+categories using the same underlying corporate experience, provided that a separate 
+Corporate Experience Reference Form is submitted for each category and clearly 
+aligned with the relevant scope?
+Yes, as long as separate CER is provided for each Category and referencing 
+related requirements of the related Category.
+No
+3
+N/A
+211
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+3.5.2
+With reference to Book I, Section 3.5.2, can the NCI Agency please confirm that this 
+requirement is intended to be fulfilled, at bid stage, through the submission of Category-
+specific Corporate Experience Reference (CER) forms only?
+Yes, please refer to Book I Section for the requirements.
+No
+3
+N/A
+212
+Administration
+Book II: Contract Special 
+Provisions
+32
+Could you please clarify whether holding a NATO SECRET security clearance is a 
+mandatory condition for submitting a bid?
+Bidders are expected to possess Security Clearance for the proposed personnel 
+and facilities before contract signature.
+No
+3
+N/A
+213
+Administration
+Book II: Contract Special 
+Provisions
+Article 4.5.
+The scope of the Orders will become clear later on and it could combine different 
+Contract types. As a result, the Purchasier reserves the right to incorporate additional 
+terms and conditions to support the selected Contract type on Order level. Based on 
+the scope specifications of an Order, however, Contractors might be required to use 
+some of their pre-existing IPR to deliver the awarded scope. In such cases it might be 
+the case that a more detiled and specific IPR provisions are needed to secure the best 
+interest of the Purchiser and the Contractor. Thus, is NATO's intent to provide such 
+additional terms and conditions re IPRs on Order level as well, if needed?   
+Yes, if any further additions/requirements to be included, it will be considered 
+at Task Order level.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+16
+214
+Administration
+Book II: Contract Special 
+Provisions
+Article 10
+Based on the systematic analysis of Articles 4, 7, 9 and 10 of the Contract Special 
+Provisions (CSP), our understanding is that NATO intends to award Orders to 
+Contractors under one or more Contract types trough any of the competiotion methods 
+listed in Article 10 CSP which comply with NATO's procurement policy and procedures, 
+where Contractors are not obligated to authomatically and in advance accept all 
+possible Orders issued by the Purchiser, but rather:
+i. Orders are awarded and implemented only after mutual confirmation of 
+specifications of scope, delivery obligations, commercial terms and applicable risk 
+allocation between the Purchiser and the Contractor as a result of competition and 
+award process; and
+ii. during the competition and award process, the Contractors are given sufficiently 
+detiled specifications of the scope of the Order as well as an opportunity to ask 
+qiestions and recieve clarifications; and
+iii. that is not manatory for a Contractor to participate in all the competition and award 
+processes for Orders published by the Purchiser.
+Is our understanding correct?
+Yes all the mentioned 3 items are interpreted correctly. Just for the 
+participation, please also rnote Section 13 of Contract Special Provisions, Off-
+Ramping Clause.
+No
+3
+N/A
+215
+Administration
+Book II: Contract Special 
+Provisions
+Article 19
+There is a limitation of liability provision capping Contractor's liability for damages 
+arising from any contractual breach to the amount paid or payable under the Contract. 
+However, Contractor's work will be procured on Order-by-Order basis. Also, different 
+Contractors could provide services under the same Contract type and, according to 
+Article 4.5 of Contract Special Provisions (CSP), an Order could combine diferent 
+Contract types. Thus, is NATO's intention then to limit Contractor's liability for any 
+contractual breaches to the amount paid or payable under each Order?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+216
+Administration
+Book II: Contract Special 
+Provisions
+Article 21.2.3
+Our undersnading is that Contractors shall deliver against agreed scope specifications 
+with the Purchiser and thus Purchiser's requirements should be met. However, if in the 
+cource of the delivery, Purchiser's requirements change, then a change to the 
+specifications need to be agreed and as a result the Contractor needs to be reimbursed 
+for the cost related to the change (if any). However, the provision of Article 21.2.3. is 
+rather unclear in that context. Therefore, could NATO confirm that in case the Purchiser 
+revises the scope specification of an awarded Order, then the Contractor will have the 
+option to revise the price in line with that change?
+Yes, this may be applicable at the implementation of the Task Order.
+No
+3
+N/A
+217
+Administration
+Book II: Contract General 
+Provisions
+Article 8
+There is requirement for the Contractor to provide a performance guarantee of 10% of 
+the total Contract price. However, the work under diferent Contract categories will be 
+procured on Order-by-Order basis during a period of 5 or more years and potentially by 
+different Contractors. Is NATO's intention then to request a performance guarantee of 
+10% of the total price of the relevant Order?  
+No guarantee is required at this IDIQ award level as there is no commited award 
+value. If applied, It would be at the Task Order level.  See question 50.
+No
+3
+N/A
+218
+Administration
+Book II: Contract General 
+Provisions
+Article 9
+In Article 2.1.1.7 of the Bidding Instructions "Participating Country" is defined as "any of 
+the 32 NATO Nations contributing to the project [...]". In Section 2.27 of the Contract 
+General Provisions (CGP) the definition is as follows: " A NATO member country that 
+participates in financing the effort.". However, Section 9.1 CGP stipulates that "the 
+Participating Countries are the twenty-eight (28) Member Nations of the North Atlantic 
+Treaty Organisation". According to the order of precendence provisons, however, the 
+Bidding Instructions do not take precedence over any other documents. Thus, is NATO's 
+intention to update the definition to "Participating Country" of Article 9 CGP with the 
+definition in Article 2.1.1.7 of the Bidding Instructions? 
+There are 32 participating countries. The outdated number does not apply.
+No
+3
+N/A
+219
+Administration
+Book II: Contract General 
+Provisions
+Article 30.4
+Third Party IPR, including COTS and open-source software, could be used by the 
+Contractor for the provision of cyber security capabilities, tools, and services through 
+the Orders under the diferrent IDIQ Contract types. Such IPR are usually licensed under 
+the relevant Third Party's standard terms and conditions or end user licensing 
+agreements (EULA). The Contract would therefore need amending to place an 
+obligation on the Purchaser to comply with the standard terms and/ or the EULA and 
+that if there was any conflict between the latter and the provisions contained in the 
+Contract then the provisions contained in the standard terms/ EULA would take 
+priority. The Contractor also accepts no liability for any failure of the software and the 
+Purchaser's remedy should rest under the warranty and associated provisions 
+contained in the standard terms/ EULA. Thus, would NATO be willing to amend the 
+Contract to reflect this position?  
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+220
+Technical
+Book I: General Bidding 
+Instructions
+4.4.5.
+Will the bidder be involved in the process of contacting the referenced POC, to help 
+ensure effective communication and successful engagement?
+No, it may not be.
+No
+3
+N/A
+221
+Administration
+Book II: Contract Special 
+Provisions
+8.1.4.1
+Please confirm whether this statement applies exclusively to the Contractor’s ongoing 
+work and does not restrict off-ramping from future work under Section 13.2.
+Yes
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+17
+222
+Administration
+Book I: General Bidding 
+Instructions
+2.3.2
+Please confirm whether bids must be submitted exclusively by the respective National 
+CIS Security Agency on behalf of the supplier, or if bidding companies are permitted to 
+submit directly to the specified email address?
+This is already clarified and updated under Amendment-1 released. All 
+communication should be directly via Bidder to the e-mail address: 
+RFP
+‑
+CO
+‑
+424296
+‑
+CSDM@ncia.nato.int 
+No
+3
+N/A
+223
+Administration
+Book I: General Bidding 
+Instructions
+3.3.1
+Please confirm if the bid should include a third volume, since only Volumes 1 and 2 are 
+detailed in the documentation.
+Pricing is not requested, therefore this part does not apply. Since Pricing is not 
+requested, you will need to submit only two distinct and separate volumes. 
+Volume 1 Administration and Volume 2 Technical 
+No
+3
+N/A
+224
+Administration
+Book I: General Bidding 
+Instructions
+3.5.2
+Should it be understood that there are additional technical requirements in the RFP 
+SOW that are considered when evaluating the references? Section D.3. [0183] in SOW 
+does not detail any. Could you please specify what requirements this statement in Book 
+I refers to?
+There are no additional requirements. It refers as a reference at Task Order 
+level. Please refer to Book I Section 3, to cover all requirements.
+No
+3
+N/A
+225
+Administration
+Book II: Contract General 
+Provisions
+27
+Article 27.14 and 27.16 provide for corrective actions and potential cost recovery by the 
+Purchaser in the event of non-compliance.
+- Could the Purchaser confirm whether any penalties or cost recovery under this clause 
+(e.g., for failure to correct defects) are subject to the overall liability cap defined in 
+Article 19 of the Special Provisions? 
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+226
+Administration
+Book II: Contract General 
+Provisions
+21
+- Could the Purchaser confirm that Clause 21 GP governs the conformity of all 
+deliverables and services under the Contract, including both tangible deliverables
+(hardware, documentation) and intangible services (e.g., professional services)?
+- If there are any additional provisions that apply specifically to professional services
+(e.g., personnel-based services), could the Purchaser please identify them and clarify 
+how they interact with Clause 21 GP?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+227
+Administration
+Book II: Contract General 
+Provisions
+6
+- Could the Purchaser confirm that this refers to laws applicable to the Contractor in its
+capacity as an IT services provider, and that any additional NATO-specific regulations 
+will be expressly identified in the contract or communicated during performance?
+- Could the Purchaser also confirm that any NATO security regulations (which may not 
+be directly applicable to the Contractor under national law) will be formally notified to 
+the Contractor either in the tender documentation or during contract execution?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+228
+Administration
+Book II: Contract General 
+Provisions
+28
+Article 28 GP provides for audit and inspection rights.
+- Could the Purchaser confirm that, to the extent possible, audits will be limited to one 
+(1) per 12-month period and will be conducted in a manner that avoids disruption to
+the Contractor’s operations?
+- Could the Purchaser confirm that audits will not include access to:
+(i) shared client environments (e.g., multi-tenant data centers), or
+(ii) Contractor’s confidential or privileged internal information?
+- Could the Purchaser further confirm that audits will be limited to verifying compliance 
+with contractual obligations and will not constitute an “open book” audit of the 
+Contractor’s internal cost structure?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+229
+Administration
+Book II: Contract General 
+Provisions
+10
+Clause 10 GP and related provisions refer to subcontractors and their obligations.
+- Could the Purchaser confirm that standard software vendors (e.g., COTS software 
+providers) who do not perform services or custom development under the contract are 
+not considered “Subcontractors” for the purposes of flow-down obligations, security 
+clearance, or audit access?
+Yes, correct.
+No
+3
+N/A
+230
+Administration
+Book II: Contract General 
+Provisions
+13
+Article13.3 requires the Contractor to maintain adequate property control records of 
+Purchaser Furnished Property (PFP) in accordance with sound industrial practice and 
+security regulations.
+- Could the Purchaser confirm that he will define the expected level of property control
+measures based on the nature and classification of the PFP provided, and that the 
+Contractor’s proposed measures will be assessed against those expectations?
+- Would the Purchaser accept that such property control measures be agreed post-
+award via a Project Change Request (PCR), or is the Contractor expected to describe 
+these measures in the bid? If the latter, could the Purchaser please provide further 
+guidance on the expected scope and level of detail?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+231
+Administration
+Book II: Contract General 
+Provisions
+14.2.
+Clause 14.2 allows the Facility Representative to determine whether administrative and 
+technical facilities provided to Contractor personnel will be free of charge or subject to 
+fees.
+- Could the Purchaser confirm whether any charges are currently foreseen for access to
+NATO facilities under this Contract? If so, could the Purchaser specify the nature and 
+amount of such charges?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+18
+232
+Administration
+Book II: Contract General 
+Provisions
+14.3.
+Article 14.3 places the burden of proof on the Contractor to demonstrate that damage 
+to Purchaser facilities was not caused by his personnel or subcontractors.
+- Could the Purchaser confirm that any compensation for such damage would be 
+subject to the liability limitations set out in Article 9 of the Special Provisions?
+- Furthermore, could the Purchaser consider aligning the burden of proof with standard 
+legal principles under Belgian law, whereby the claimant (i.e., NATO) must demonstrate 
+fault and causation? The current clause appears to reverse this burden, which may be 
+unreasonable in practice, especially where the Contractor must prove a negative (i.e., 
+absence of fault).
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+233
+Administration
+Book II: Contract General 
+Provisions
+16
+Article 16.7 states that failure to agree to a requested adjustment shall be treated as a 
+dispute, and Clause 16.9 implies that the Contractor must proceed with the change 
+even before agreement on scope or pricing.
+- Could the Purchaser confirm whether the following principles would be acceptable:
+(i) A change order may not be unreasonably refused by the Contractor. Lack of technical 
+feasibility or availability of resources shall be valid grounds for refusal. In such cases, 
+the parties will engage in good faith discussions.
+(ii) A change order shall only be executed after the parties have agreed on the scope, 
+pricing, and schedule adjustments, unless the change is minor or administrative in 
+nature.
+(iii) The Contractor may initiate a change request not only in the cases expressly listed 
+in the Contract, but also in any situation where it is commercially reasonable to do so 
+(e.g., to mitigate risk, improve efficiency, or address unforeseen circumstances)?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+234
+Administration
+Book II: Contract General 
+Provisions
+21
+Article 21.6 states that failure to timely accept or reject the Work does not relieve the 
+Contractor of responsibility, but it does not address the consequences of Purchaser 
+delay.
+- Could the Purchaser confirm that the Contractor will not be liable for any delays, 
+damages, costs, or liabilities resulting from the Purchaser’s failure to accept or reject 
+the Work within the time specified in the Contract?
+- Furthermore, could the Purchaser confirm that if such delay in acceptance or rejection 
+results in increased effort or impacts the contractual delivery schedule, the Contractor 
+will be entitled to submit a Project Change Request (PCR) for equitable adjustment of 
+charges and/or schedule?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+235
+Administration
+Book II: Contract General 
+Provisions
+27
+Article 27.1 defines “Work” but does not explicitly address whether it includes 
+hardware or firmware.
+- Could the Purchaser confirm whether the term “Work” includes hardware and 
+firmware that is either:
+(i) resold under the contract, or
+(ii) incorporated into deliverables?
+- Could the Purchaser also confirm that the warranty under Clause 27 does not apply 
+to:
+(i) any Commercial Off-The-Shelf (COTS) hardware or firmware provided under the 
+contract or incorporated in the deliverables, and
+(ii) any NATO-furnished property?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+236
+Administration
+Book II: Contract General 
+Provisions
+31
+Article 31.1 outlines warranty obligations for software.
+- Could the Purchaser confirm that this warranty applies only to software developed 
+specifically for NATO under the contract, and not to COTS software provided under 
+third-party license terms?
+- Could the Purchaser confirm that this warranty does not apply to NATO-furnished 
+software or systems?
+- Could the Purchaser also confirm that the definition of “Software” under this clause 
+excludes cloud-based solutions such as Software-as-a-Service (SaaS) or infrastructure 
+services?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+237
+Administration
+Book II: Contract General 
+Provisions
+35
+Article 35.1 restricts assignment of the contract without prior written consent.
+- Could the Purchaser confirm that the Contractor is permitted to assign its right to 
+receive payments (e.g., for factoring purposes), provided that the identity of the 
+factoring entity is disclosed in advance?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+19
+238
+Administration
+Book II: Contract General 
+Provisions
+38
+Article 38.1 states that liquidated damages (LDs) are “in lieu of actual damages.”
+- Could the Purchaser confirm that any LDs paid under this clause are subject to the 
+general liability cap set out in Article 9 of the Special Provisions?
+Article 38.1.2 allows LDs to accrue if acceptance is not obtained “within a reasonable 
+time after work is delivered,” even if no acceptance deadline is defined. This creates 
+ambiguity.
+- Could the Purchaser confirm that:
+(i) this clause will be deleted or revised to define a clear and objective trigger for LD 
+accrual, and
+(ii) such trigger will be based solely on events within the Contractor’s control?
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+239
+Administration
+Book II: Contract General 
+Provisions
+39
+Article 39.1 allows termination for various breaches.
+- Could the Purchaser confirm that termination under this clause will only be exercised 
+in the event of a material breach, in line with Belgian contract law?
+Article 39.5 allows NATO to procure similar services upon termination.
+- Could the Purchaser confirm that:
+(i) any excess costs incurred by NATO in such procurement will be subject to the liability 
+cap in Article 19 SP,
+(ii) such costs will only be recoverable if NATO has formally notified the Contractor of its 
+intent to procure similar services, and
+(iii) NATO would consider limiting such excess cost recovery to 5% of the Contractor’s 
+initial price for the affected services, in line with market practice? 
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+240
+Administration
+Book II: Contract Special 
+Provisions
+15
+• Payment term precedence. Special Provisions §15.12 states payment within 30 days 
+of receipt of a properly prepared invoice, whereas GP §25.7 prescribes 60 days. Could 
+the Purchaser confirm that the 30 day term in §15 prevails for CSDM Lot 1 Task Orders 
+and supersedes GP §25.7, and whether a 30 day term from invoice date rather than 
+acceptance can be considered at TO level where deliverable acceptance is 
+instantaneous (e.g., services)? 
+• Evidence of acceptance. §15.5 requires evidence of Purchaser acceptance attached to 
+invoices. Could the Purchaser confirm that PSA/FSA minutes or signed Deliverable 
+Acceptance Reports (DAR) from the TO constitute sufficient evidence, and that e 
+signatures are acceptable? 
+• No paper invoices & addresses. §15.11 disallows paper invoices; §15.10 provides the 
+email address for AP. Please confirm that the AP email in §15.10 remains the sole valid 
+repository for TO invoicing, and that country specific AP channels will not be introduced 
+post award. 
+Please refer to order of precedence. If concerns persist, may be evaluated at 
+Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+241
+Administration
+Book II: Contract Special 
+Provisions
+19
+• Liability cap & exclusions. Please confirm that the overall cap (total amount 
+paid/payable) applies except for gross negligence/willful misconduct/fraud, 
+injury/death, indemnities, and penalties, and that neither party is liable for 
+consequential/indirect damages (lost profits, revenue, use) per §19.3. Kindly clarify how 
+§19.4 (third party claims) interacts with the cap. 
+General provisions will not be negotiated at this award level. If concerns persist, 
+may be evaluated at Task Order level relying on the nature of the specific 
+project.
+No
+3
+N/A
+242
+Administration
+Book II: Contract Special 
+Provisions
+12 & 13
+• 33% participation metric. Please define how the 33% bid participation threshold 
+(rolling 18 months) is calculated—i.e., whether the denominator includes all TO 
+solicitations issued to our Lot (full competition, limited subsets, accelerated techniques, 
+sole source exceptions); and confirm the rule when total opportunities < 3. 
+Please refer to Section 13 of Contract Sepcial Provisions. Off-ramping will not be 
+considered when the total opportunities are under 3.
+No
+3
+N/A
+243
+Administration
+Book II: Contract Special 
+Provisions
+32
+• Security baselines and access. Please confirm the base IDIQ classification is NATO 
+UNCLASSIFIED unless TOs specify higher, NATO SECRET clearance is required for 
+unescorted access (§32.3), and that NR CIS handling minimums (Appendix B.6.4) apply 
+to Contractor CIS storing/processing NR information, not to unrelated corporate 
+systems. 
+Yes, correct.
+No
+3
+N/A
+244
+Administration
+Book II: Contract Special 
+Provisions
+18
+• Residency & DDR. Please confirm Purchaser Data must be processed exclusively within 
+NATO member nations in explicitly approved cloud regions, with prior written consent 
+for any residency changes (§18.7), and that DDR procedures under §18.12–§18.17 
+(notification, appeals, interim measures, minimisation, subcontractor instructions) 
+apply to all supply chain entities processing Purchaser Data. 
+Yes, correct.
+No
+3
+N/A
+245
+Administration
+Book II: Contract Special 
+Provisions
+40
+• Scope & timelines. Please confirm the 72 hour reporting obligation applies to 
+incidents affecting contractor CIS that store/process/transmit NATO Information or 
+affect the Contractor’s ability to perform, and not to wholly unrelated systems; and 
+confirm obligations for malware samples (upon request), media preservation (≥90 
+days), access to additional information, and damage assessment data per §40.4–§40.7. 
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+246
+Administration
+Book II: Contract Special 
+Provisions
+29
+• Naming & approval timing. Please confirm whether the Project Manager and 
+Technical Lead must be named/approved at IDIQ award or only at TO award; and 
+reaffirm the substitution rules (equivalent qualifications, no cost to Purchaser, right to 
+reject) and timelines under §29.4–§29.10. 
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. These 
+two roles is requested under Administrative Certificates Annex A.8 at IDIQ 
+award level.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+20
+247
+Administration
+Book II: Contract Special 
+Provisions
+41
+• Arbitration framework. Please confirm PCA Rules (2012) apply, seat Brussels, 
+arbitrators from NATO member states with nationality constraints (§41.3), proceedings 
+in English or French, and preservation of NATO privileges/immunities (§41.8); and 
+whether confidentiality under §41.6 extends to all associated filings save for legal duty 
+exceptions. 
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+248
+Administration
+Book II: Contract Special 
+Provisions
+38.1.
+Under Article 38.1., the Contractor is required to adhere to the NCI Agency Supplier 
+Code of Conduct.
+As a publicly listed company, IBM maintains a robust internal Code of Conduct and 
+corporate policies (see IBM BCG: https://www.ibm.com/investor/governance/business-
+conduct-guidelines and IBM Policies: 
+https://w3.ibm.com/#/results?language=en&location=ie&page=all&q=policies) 
+- Could the Purchaser confirm that compliance with IBM’s Code of Conduct and 
+policies, which meet or exceed the principles outlined in the NCI Agency Supplier Code 
+of Conduct, will be deemed sufficient for compliance with Article 38.1.? 
+Provisions will not be negotiated at this award level. If concerns persist, may be 
+evaluated at Task Order level relying on the nature of the specific project.
+No
+3
+N/A
+249
+Administration
+Book II: Statement of Work
+B.6.2
+As part of required milestones, accreditation of solution by NATO need to take place. 
+How long it is expected that accreditation may take and if accreditation takes longer, 
+beyond control of contracting party, will NATO postpone PSA date to allow proper 
+delivery?
+It will be consdiered at Task Order level.
+No
+3
+N/A
+250
+Administration
+Book II: Contract Special 
+Provisions
+12.3
+Please confirm whether the status of being an existing supplier under the IDIQ Contract 
+does not preclude the supplier from submitting bids for categories in which it did not 
+previously participate during any on
+‑
+ramping phase.
+On-ramping is to add new IDIQ Contractors to this IDIQ Contract if required as 
+described in Contract Special Provisions Section 12. It does not affect already 
+awarded Suppliers.
+No
+3
+N/A
+251
+Administration
+Book I: Administrative 
+Certificates
+List of Proposed Key 
+Personnel
+Please specify whether personnel listed as Key Personnel must be available at the start 
+date or it will be accepted to propose other candidate(s) meeting all the requirements 
+per different TO competitions?
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. These 
+two roles is requested under Administrative Certificates Annex A.8 at IDIQ 
+award level. At each Task Order level afterwards, alternative Key Personnel may 
+also be provided according to project specific requirements.
+No
+3
+N/A
+252
+Price
+Book II: Prospective Contract
+Price
+Given that pricing is excluded at IDIQ award stage, will: Any rate cards, cost ceilings, or 
+pricing principles be pre-defined for TO competitions?
+No, there will be spcific pricing competition at Task Order level.
+No
+3
+N/A
+253
+Technical
+Book II: Prospective Contract
+Task Order 
+Competition Model
+ Will TOs be competed as Lowest-priced technically compliant or other evaluation type?
+Please refer to Contract Sepcial Provisions Section 10.3.
+No
+3
+N/A
+254
+Price
+Book II: Prospective Contract
+Task Order Award 
+Frequency & Volume
+Is the Purchaser able to provide: Estimated number of TOs per year? Expected value 
+ranges or duration bands?
+No, it will depend on the requirements to be released under related Categories.
+No
+3
+N/A
+255
+Technical
+Book II: Prospective Contract
+Removal from 
+Marketplace
+Book II references removal of under-performing or non-participating Contractors.
+What are the objective criteria and governance process for removal from the CSDM?
+Please refer to Contract Sepcial Provisions Section 13.
+No
+3
+N/A
+256
+Technical
+Book II: Prospective Contract
+Task Order 
+Competition Model
+For Task Orders competed under the CSDM framework, can the Purchaser confirm 
+whether all Contractors awarded within the relevant Category will be invited to 
+compete for each Task Order, and whether Task Order awards will be made on a best-
+value basis, or another defined evaluation method?”
+Please refer to Contract Sepcial Provisions Section 10.
+No
+3
+N/A
+257
+Technical
+Book II: Prospective Contract
+Task Order 
+Competition Model
+Can the Purchaser confirm whether Contractors awarded under the CSDM framework 
+are required to submit a response to every Task Order competition for which they are 
+solicited, and whether declining or not responding to Task Orders may be considered 
+non-participation or grounds for removal from the framework?
+There is no obligation to bid at Task Order level. However, please note Section 
+13 of Contract Special Provisions, Off-Ramping Clause
+No
+3
+N/A
+258
+Technical
+Book II: Prospective Contract
+Task Order place of 
+performance
+Can the Purchaser indicate whether certain Categories or types of Task Orders are 
+expected to be predominantly remote, and whether on-site presence will be mandatory 
+for all awarded Contractors regardless of Task Order scope
+Presence requirement will depend on the specific Task Order requirements.
+No
+3
+N/A
+259
+Price
+Book II: Prospective Contract
+Contract Volume & 
+Ceiling
+The Solicitation describes the IDIQ framework as having “no inherent monetary value,” 
+while the Book II Contract Signature Page specifies an “IDIQ Contract Ceiling Price: EUR 
+500M.”
+Can the Purchaser confirm whether the EUR 500M ceiling applies:
+cumulatively across all awarded Contractors, or
+per Lot, or
+per Contractor?
+There is no monetary award obligated with the IDIQ Award. 500M ceiling 
+applies to the cummulative value across all Categories and Task Orders to be 
+awarded to all Contractors.
+No
+3
+N/A
+260
+Price
+Book II: Prospective Contract
+Performance 
+Guarantee 
+Applicability
+The Contract General Provisions require a performance guarantee equal to 10% of the 
+total contract price, while the IDIQ minimum order value is EUR 200 per Contractor. 
+Can the Purchaser clarify:
+whether a performance guarantee is required at the framework level, or
+whether performance guarantees apply only at the Task Order level, based on Task 
+Order value?
+It applies at the Task Order level with the awarded amount at the specific Task 
+Order.
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+21
+262
+Technical
+Book I: General Bidding 
+Instructions
+Technical Volume, CER
+For Section 3.5.3.1.4.3, can the Purchaser confirm whether the elements described in 
+the associated bullet points are expected to be addressed entirely within the Corporate 
+Experience Reference (CER) document itself, or whether additional elaboration is 
+expected elsewhere in the Technical Volume?
+No additional document than CER is expected. Only one (1) CER per Category 
+will be accepted. Within a single CER, the experience may be extended to cover 
+the scope with supporting projetcs within the page limit defined.  We expect the 
+document to be within 2 pages except for the two tables on the front page. 2 
+Pages limit applies for the titles under CER, "1. Referenced Contract Summary" 
+and the "2. Technical and Managmeent Relevance to Proposed Effort" sections 
+except for the Tables in the 1st page introduced.
+No
+3
+N/A
+263
+Technical
+Book I: Project-Specific Bidding 
+Instructions
+CER
+For the Corporate Experience Reference (CER) required per Category, can the Purchaser 
+confirm whether each CER is expected to be based on one single, specific contract or 
+project with one customer, as suggested by the CER template (contract title, reference 
+number, period, value, and point of contact), and whether the aggregation of 
+experience from multiple contracts or different customers within a single CER is not 
+permitted?
+Within a single CER, the experience may be extended to cover the scope with 
+supporting multiple projetcs within the page limit defined. 
+No
+3
+N/A
+264
+Technical
+Book I: Project-Specific Bidding 
+Instructions
+CER
+When submitting an offer as a consortium, can the Purchaser confirm how Corporate 
+Experience References (CERs) should be presented, specifically whether:
+a single CER per Category is to be submitted by the consortium (through the consortium 
+leader), referencing a single contract delivered by one consortium member; or
+separate CERs are expected from individual consortium members for the same 
+Category.
+ At this stage, we are intending to make multiple initial awards under each 
+Category for Single Bidders. Consortiums may also be formed at Task Order 
+level. 
+No
+3
+N/A
+265
+Technical
+Book I: Bidding Sheets
+CER
+The Corporate Experience Reference (CER) template specifies that the document “must 
+not exceed two (2) pages.”
+Can the Purchaser confirm whether the first page containing reference and contact 
+details (e.g. agency name, point of contact, contract information) counts toward the 
+two-page limit, or whether the two-page limit applies only to the narrative sections 
+(“Referenced Contract Summary” and “Technical and Management Relevance to 
+Proposed Effort”)?
+We expect the document to be within 2 pages except for the two tables on the 
+front page. 2 Pages limit applies for the titles under CER, "1. Referenced Contract 
+Summary" and the "2. Technical and Managmeent Relevance to Proposed 
+Effort" sections except for the Tables in the 1st page introduced.
+No
+3
+N/A
+266
+Technical
+Book I: Bidding Sheets
+CER
+The Corporate Experience Reference (CER) template indicates that a separate CER is to 
+be submitted for each Category being applied for.
+Can the Purchaser confirm whether only one (1) CER per Category is permitted and 
+evaluated, or whether the submission of more than one CER for the same Category 
+would be accepted and considered during evaluation?
+Only one (1) CER per Category will be accepted. Within a single CER, the 
+experience may be extended to cover the scope with supporting projetcs within 
+the page limit defined.  
+No
+3
+N/A
+267
+Administration
+Book II: Contract Special 
+Provisions
+Clause 32 Security
+Can the customer confirm the onboarding process if we are successful on gaining entry 
+to the NATO Framework at all three classification levels. This would include method of 
+communication for both Voice and Data. 
+Yes
+No
+3
+N/A
+268
+Administration
+Book II: Contract Special 
+Provisions
+Clause 9 Task/Delivery 
+Ordering Procedure
+Clause 10 
+Task/Delivery Order 
+Competition and 
+Award Procedures
+Can the customer confirm the number of Task Orders issued within  a year so that we 
+can project our resourcing plan to meet the quantity? 
+No specific information is available at this time. It will be depending on internal 
+requirements and related Categories.
+No
+3
+N/A
+269
+Administration
+Book I: Project-Specific Bidding 
+Instructions
+Annex C Corporate 
+Experience Reference 
+(CER),
+Book I – Section 
+3.5.3.1
+Can the customer confirm if our references are freely availably for all bidders to see?
+No, it will not be available to any Bidder.
+No
+3
+N/A
+270
+Technical
+Book I: General Bidding 
+Instructions
+Section 4.4.4
+Can the Authority confirm whether references from the Transporation domain (eg 
+railways, aviation etc.) and from the Critical Infrastructure domain (utilities, etc.) may 
+be accepted, given their comparably complex technical, operational and regulatory 
+environment? 
+We expect to observe the experience under any of the following areas; 
+government, banking/financial, IT, intelligence, military, law enforcement, 
+international organizations or academia. Howver, if the related experiences 
+mentioned may provide similar experience and expertise with all requirements 
+being met, it will be evaluated. 
+No
+3
+N/A
+271
+Administration
+Book II: Contract Special 
+Provisions
+32
+Could you please clarify whether holding a NATO SECRET security clearance is a 
+mandatory condition for submitting a bid?
+Bidders are expected to possess Security Clearance for personnel and facilities 
+before contract signature.
+No
+3
+N/A
+272
+Technical
+Book I: General Bidding 
+Instructions
+3.3.9.3. & 3.6.1.2.
+1 PDF file per Category requires a name extension for each Category to the requested 
+standard naming RFP-CO-424296-CSDM-Company Name – Vol 2 - Technical. Would You 
+agree we extend the Technical filenames with "Category x" ?
+Yes, Technical submission title may be extended with the Category applied for, 
+for each of the CERs to be provided.
+No
+3
+N/A
+273
+Administration
+Book I: General Bidding 
+Instructions
+2.1.1.1.
+What is the process of officially adding consortium members as part of our RFP 
+framework bid?
+Bidders are expected to be awarded individually at this Framework Award level. 
+Therefore, related experience provided should cover the demonstrated 
+capability including sub-contractors utilized.Related awarded Bidders may also 
+utilize sub-contractors at Task Order level.
+No
+3
+N/A
+274
+Administration
+Book II: Contract General 
+Provisions
+10.3
+Are we able to use trusted subcontractors and/or consortium members' case studies to 
+complete the CER documents? 
+Bidders are expected to be awarded individually at this Framework Award level. 
+Therefore, related experience provided should cover the demonstrated 
+capability including sub-contractors utilized.Related awarded Bidders may also 
+utilize sub-contractors at Task Order level.
+No
+3
+N/A
+275
+Administration
+Book II: Contract General 
+Provisions
+10.3
+Do potential consortium members or key subcontractors need to have passed NEO 
+eligibility checks and gain a Declaration of Elgibility prior to the bid being submited? 
+Bidders are expected to be awarded individually at this Framework Award level. 
+No
+3
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+22
+276
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.3.
+CERs are required to be "the same as, or substantially similar to, the detailed functional 
+category". Each category has several (6-11) subcategories, covering a broad spectrum of 
+technical scope and activities. Would it be considered relevant a CER covering just 1 or 
+2 subcategories within 1 category?
+Please refer to Book I Section 4, majority will be expected. During the evaluation 
+phase, Purchaser may also request further clarification and information in 
+accordance with the CER form provided by the Bidder.
+No
+3
+N/A
+277
+Technical
+SOW
+The documentation refers to a Statement of Work describing the specific scope of 
+required services within individual categories. Could you please advise how we may 
+obtain the full text of this SoW, or indicate where it is made available to potential 
+suppliers?
+There will be a specific SOW for each Task Order. Therefore, for this IDIQ Award 
+no further details will be provided
+No
+4
+N/A
+278
+Technical
+Book I: Administrative 
+Certificates
+Annex A.8 List of 
+Proposed Key 
+Personnel
+Book II,SoW, Section 
+2.5
+The documents mention two key roles — Project Manager (PM) and Technical Lead (TL) 
+— for which information and security clearance status are required.
+Could you please specify the required level of security clearance for these roles?
+Please refer to SOW Section 2.5 for Key Personel. Two roles are listed as "Key 
+Personnel", namely Project Manager in 2.5.1 and Technical Lead in 2.5.2. For 
+Security Clearances, please refer to BOOK I Section 1.3.
+No
+4
+N/A
+279
+Technical
+SOW
+If this information is not part of the SoW, could you please clarify whether any specific 
+geographical coverage is required?
+In particular, is it necessary for the Supplier to be operational in all NATO member 
+countries in order to provide on-site services?
+Geographical coverage, after IDIQ award it will be defined separately for each 
+Task Order according to the requirement of the specific project.
+No
+4
+N/A
+280
+Technical
+Book II: Contract Special 
+Provisions
+2.3
+There is stated: "The Contractor shall deliver in accordance with the Contract 
+requirements, and against the prices specified in the Task Order Schedule of Supplies 
+and Services (SSS), the items or services identified in Task Orders (TOs, or Orders) issued 
+from time to time by the Purchaser, in the manner and at the time and location 
+specified in the Task Order." --> Can you give us the different manners of delivery 
+possible?
+It will be specified at each Task Order according to specific project requirements. 
+This is not to be defined at IDIQ Award Level.
+No
+4
+N/A
+281
+Technical
+Book II: Contract Special 
+Provisions
+4.2.1
+There is stated: "Task Orders may be issued on a: 
+Firm-Fixed-Price (FFP) basis, including FFP with economic price adjustment or FFP with 
+incentive provisions." --> How do you see economic price adjustments? 
+It will be specified at each Task Order according to specific project requirements. 
+This is not to be defined at IDIQ Award Level.
+No
+4
+N/A
+282
+Technical
+Book II: Contract Special 
+Provisions
+4.2.1
+There is stated: "Task Orders may be issued on a: 
+Firm-Fixed-Price (FFP) basis, including FFP with economic price adjustment or FFP with 
+incentive provisions." --> What in case of exceptional price increases?
+Any exceptional situation may be reviewed and Task Order implementation 
+level. This is not to be defined at IDIQ Award Level.
+No
+4
+N/A
+283
+Technical
+Book II: Contract Special 
+Provisions
+4.2.1
+There is stated: "Task Orders may be issued on a: 
+Firm-Fixed-Price (FFP) basis, including FFP with economic price adjustment or FFP with 
+incentive provisions." --> What is meant by incentive provisions? Can you give us 
+examples?
+It will be specified at each Task Order according to specific project requirements. 
+This is not to be defined at IDIQ Award Level.
+No
+4
+N/A
+284
+Technical
+Book II: Contract Special 
+Provisions
+4.2.3
+There is stated: "Task Orders may be issued on a: Cost-Reimbursement basis, including 
+Cost-Plus-Fixed-Fee, Cost-Plus-Incentive-Fee, or Cost-Plus-Award-Fee." --> Can you 
+please further clarify these terms?
+It will be specified at each Task Order according to specific project requirements.
+No
+4
+N/A
+285
+Technical
+Book II: Contract Special 
+Provisions
+4.5
+There is stated: "The Purchaser reserves the right to incorporate at the Task or Delivery 
+Order level any additional terms and conditions necessary to support the selected 
+Contract type. This includes clauses associated with Time-and-Materials, Labor-Hour, 
+and Cost-Reimbursement arrangements." --> Is it possible to provide us with a list of all 
+possible T&C's? 
+It will be specified at each Task Order according to specific project requirements.
+No
+4
+N/A
+286
+Technical
+Book II: Contract Special 
+Provisions
+9.4.4
+There is stated: "In the event of a conflict between the requirements of the task order 
+and the Contractor's approved task plan, the task order shall prevail." --> How is it 
+possible that there would be still a conflict if the task plan is approved?
+An approved task plan does not override the task order. Clause 9.4.4 exists to 
+preserve contractual clarity and ensure the task order remains the governing 
+document.
+No
+4
+N/A
+287
+Technical
+Book II: Contract Special 
+Provisions
+11.2
+There is stated: "The Purchaser reserves the right to request cost or pricing data, as 
+appropriate, for individual Task/Delivery Orders in accordance with applicable NATO 
+procurement policy and procedures." --> What is the NATO procurement policy and 
+procedures?
+https://www.ncia.nato.int/business/procurement/documents-resources/npp.aspx
+No
+4
+N/A
+288
+Technical
+Book II: Contract Special 
+Provisions
+11.2
+There is stated: "The Purchaser reserves the right to request cost or pricing data, as 
+appropriate, for individual Task/Delivery Orders in accordance with applicable NATO 
+procurement policy and procedures." --> Can you list the kind of cost and pricing data 
+that you may request? 
+It will be specified at each Task Order according to specific project requirements 
+if required.
+No
+4
+N/A
+289
+Administration
+Book II: Contract Special 
+Provisions
+42.2.2
+Chapter 42.2.2 lists: For contractor CIS storing, processing, or transmitting NATO 
+RESTRICTED Information the security requirements specified in SoW clause, 
+“Safeguarding of NATO Restricted Information” as mandated in NATO’s Security 
+Committee reference document number, AC/35-D/2003-REV5, dated 13 May 2015, 
+entitled, “Directive on Classified Project and Industrial Security” shall apply. Please 
+provide the referenced document.
+You may access through, https://archives.nato.int/,  or if not possible you may 
+request a copy through your delegation.
+No
+5
+N/A
+290
+Administration
+Book II: Contract Special 
+Provisions
+42.2.3
+Chapter 42.3 lists: For contractor CIS storing, processing, or transmitting NATO 
+UNCLASSIFIED Information that are not part of a cloud computing service or IT service 
+or system operated on behalf of NATO, the Contractor shall apply the minimum 
+mandatory security measures as prescribed for NU controls for national systems in the 
+NATO’s Consultation, Command and Control
+Board (C3B) reference document number AC/322-D/0048-REV3 (INV) dated 18 
+November 2019, entitled, “Technical and Implementation Directive on CIS Security”.  
+Please provide the referenced document.
+You may request a copy through your delegation.
+No
+5
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+23
+291
+Administration
+Book II: Contract Special 
+Provisions
+42.2.3
+"Refers to document "04 RFP-CO-424296-CSDM Lot 1 Contract Special Provisions, 
+Amendment 3” The document  on page 28 refers to document number AC/322D/0048-
+REV3 (INV) dated 18 November 2019, entitled, “Technical and Implementation Directive 
+on CIS Security”. We kindly request clarification indicating which document out of RFP 
+package (please indicate document name and page number) contains aforementioned 
+clause.
+You may request a copy through your delegation.
+No
+5
+N/A
+292
+Administration
+Book II: Contract General 
+Provisions
+Order of Precedence
+Is it possible for Vendor specific EULAs to be incorporated as an attachment to the 
+General Contract Provisions, if the EULA follows last in the precedence provision?
+No, it is not possible.
+No
+5
+N/A
+293
+Technical
+Book I: General Bidding 
+Instructions
+1.3.3.
+Given the limited availability of personnel with active NATO Secret clearance, can the 
+Government confirm whether individuals holding an active U.S. Top Secret or Top 
+Secret/SCI clearance may be proposed for Key Personnel positions, with the 
+understanding that NATO Secret clearance would be initiated upon contract award and 
+completed in accordance with applicable NATO security regulations?
+For the Key Personnel requested in accordance to SOW Section 2.5 for Key 
+Personel, Project Manager and Technical Lead, please refer to BOOK I Section 
+1.3 regarding Security Clearances.
+No
+6
+N/A
+294
+Administration
+Book I: Administrative 
+Certificates
+Annex A.8 
+For Annex A.8 (List of Proposed Key Personnel), please confirm whether contingent 
+(new) hires may be proposed as Key Personnel. 
+It will be accepted as long as hiring is completed and requirements are met at 
+contract award.
+No
+6
+N/A
+295
+Technical
+Book I: General Bidding 
+Instructions
+3.5.3.1.4.3
+In reference to the response indicating that projects may be used as CER provided the 
+respective outcomes are completed, could the Government please clarify the types of 
+evidence considered acceptable to demonstrate completion of such outcomes for 
+ongoing projects, particularly in cases where the underlying contracts or deliverables 
+are classified or otherwise restricted from disclosure?
+If there are unclarities regarding the completion, Purchaser may contact the POC 
+provided or clarification request may be sent to the Bidder.
+No
+6
+N/A
+296
+Administration
+Book II: Contract Special 
+Provisions
+32
+We kindly request clarification regarding the requirement for security clearance at the 
+moment of contract signature. Several bidders had assumed that the security clearance 
+would only be required once task orders are issued. 
+The Security Clearance requirements are clearly provided in Book I Section 1.3. 
+The proposed personnel will be required to possess a security clearance of 
+NATO SΞCRET for the performance of the prospective contract. As referred in 
+Book I Section 1.3.6, Bidders are advised that contract signature will not be 
+delayed in order to allow the processing of NATO SΞCRET security clearances for 
+personnel or facilities and, should the otherwise successful Bidder not be in a 
+position to accept the offered contract within 30 calendar days due to the fact 
+that its personnel or facilities do not possess the appropriate security 
+clearance(s), the Purchaser may determine the Bidder’s offer to be non-
+compliant.
+No
+6
+N/A
+297
+Administration
+Book I: Administrative 
+Certificates
+Annex A.8 List of 
+Proposed Key 
+Personnel
+Book II,SoW, Section 
+2.5
+In the case of a Prime/Subco engegement, should both the Prime and Subco complete 
+the Annex A.8 List of proposed Key Personnel? Or should only the Prime foresee this?
+Prime Contractor will be sufficient at this award level.
+No
+6
+N/A
+298
+Administration
+Book II: Contract Special 
+Provisions
+18 Data Sovereignty
+In order to insure full compliancy, could you provide the list of data that are considered 
+as the Purchaser Data?
+This will be specified at each Task Order level, relying on the specific Project 
+requirements.
+No
+6
+N/A
+299
+Administration
+Book II: Contract Special 
+Provisions
+24 Access To 
+Purchaser’s Premises 
+Access to the Purchaser’s premises can have an impact to make an on-site intervention. 
+Can we make a remark to the proposed time to make an intervention/repair etc at the 
+task order level?
+If such an access is required, it will be stated at the Task Order level. Further 
+review agreement will be made at Task Order level. It is not required for the IDIQ 
+Award.  
+No
+6
+N/A
+300
+Administration
+Book II: Contract Special 
+Provisions
+25 Contractor’s COTS 
+Responsibility 
+We understand that as far as COTS are concerned, we can list the applicable vendor 
+COTS T&C’s (for eg software licences)? Can you confirm that it is also applicable to the 
+COTS EULA’s?
+This may reviewed at Task Order level. No further information will be required 
+at this IDIQ Award.
+No
+6
+N/A
+301
+Administration
+Book II: Contract Special 
+Provisions
+11.2
+There is stated: "The Purchaser reserves the right to request cost or pricing data, as 
+appropriate, for individual Task/Delivery Orders in accordance with applicable NATO 
+procurement policy and procedures." Can you provide an example of the granularity 
+you may request regarding the cost and pricing data?
+Price and Cost details will be specific to each Task Order and will be clearly 
+stated at the initiation of each Task Order solicitation.
+No
+6
+N/A
+302
+Administration
+Book I: Administrative 
+Certificates
+Annex A.6
+In situations where a Bidder anticipates the possible use of AI technologies in the future 
+performance of call
+‑
+off Orders under the CSDM Framework, but is currently unable to 
+specify which AI technologies may be used due to the absence of defined requirements 
+or scope, how should the Bidder appropriately complete Annex A.6 (Declaration of Use 
+of Artificial Intelligence) at this framework
+‑
+tender stage?
+For the CSDM IDIQ Award, please provide the related information specific to the 
+preparation of only the CSDM Proposal. No further information is required at 
+this level. If there are AI Technologies to be utilized in Task Order Bids after the 
+CSDM IDIQ Award, it will be reviewed at that specific Task Order Level. 
+No
+6
+N/A
+NATO UNCLASSIFIED
+NATO UNCLASSIFIED
+24

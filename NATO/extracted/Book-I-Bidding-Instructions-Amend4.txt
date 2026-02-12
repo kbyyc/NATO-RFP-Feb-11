@@ -1,0 +1,1118 @@
+E  d K  h E  >  ^ ^ / & /   
+ 
+W Ă Ő Ğ ͮϭ
+E  d K  h E  >  ^ ^ / & /   
+ 
+ 
+RFP-CO-424296-CSDM  
+REQUEST FOR PROPOSAL 
+ 
+Cyber Security Dynamic Marketplace Lot 1 
+ 
+ 
+ 
+ 
+ 
+BOOK I 
+BIDDING INSTRUCTIONS 
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹ ŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϮ
+E  d K  h E  >  ^ ^ / & /  
+TABLE OF CONTENTS
+SECTION 1
+INTRODUCTION.......................................................................................... 3
+1.1.
+Purpose and Scope ................................................................................................... 3
+1.2.
+Governing Rules, Eligibility, and Exclusion Provisions .............................................. 3
+1.3.
+Security, Security Evaluation and IFB distribution ..................................................... 4
+1.4.
+Documentation........................................................................................................... 4
+SECTION 2
+GENERAL BIDDING INFORMATION ......................................................... 6
+2.1.
+Definitions .................................................................................................................. 6
+2.2.
+Eligibility and Origin of Equipment and Services........................................................ 7
+2.3.
+Bid Delivery and Bid Closing...................................................................................... 7
+2.4.
+Requests for Extension of Bid Closing Date .............................................................. 8
+2.5.
+Purchaser’s Point of Contact...................................................................................... 8
+2.6.
+RFP Questions and Answers..................................................................................... 9
+2.7.
+Requests for Waivers and Deviations...................................................................... 10
+2.8.
+Amendment of the RFP............................................................................................ 10
+2.9.
+Cancellation of RFP ................................................................................................. 10
+2.10.
+Modification and Withdrawal of Bids ........................................................................ 10
+2.11.
+Electronic Transmission of Information and Data .................................................... 11
+2.12.
+Notice to Bidders of Contract Distribution and Disclosure of Information ................ 11
+SECTION 3
+BID PREPARATION INSTRUCTIONS...................................................... 12
+3.1.
+General ....................................................................................................................12
+3.2.
+Language of Bid....................................................................................................... 12
+3.3.
+Bid Volume Content and Marking ............................................................................ 13
+3.4.
+Volume 1: Administration ......................................................................................... 14
+3.5.
+Volume 2: Technical................................................................................................. 14
+3.6.
+Bidder’s Checklist..................................................................................................... 15
+SECTION 4
+BID EVALUATION AND CONTRACT AWARD........................................ 17
+4.1.
+General ....................................................................................................................17
+4.2.
+Award Approach and Bid Evaluation Factors........................................................... 17
+4.3.
+Evaluation Step 1: Administrative Compliance......................................................... 18
+4.4.
+Evaluation Step 2: Technical Evaluation .................................................................. 19
+4.5.
+Evaluation Step 3: Determination of Apparent Successful Bidder ........................... 20
+PRESCRIBED ADMINISTRATIVE FORMS AND CERTIFICATES .......... 21
+QUESTIONS AND ANSWERS FORM ...................................................... 22
+CORPORATE EXPERIENCE REFERENCE (CER).................................. 23
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϯ
+E  d K  h E  >  ^ ^ / & /  
+SECTION 1
+INTRODUCTION
+1.1.
+Purpose and Scope
+1.1.1. The Cyber Security Dynamic Marketplace (CSDM) is a multiple-award Indefinite 
+Delivery/Indefinite Quantity (IDIQ) framework designed to provide NATO with faster, more 
+flexible, and more effective access to cyber security capabilities, tools, and services.  
+1.1.2. The Contract established after this competition, will be an Indefinite Delivery Indefinite 
+Quantity (IDIQ) agreement for the procurement of cyber security capabilities, tools, and 
+services across the following categories;
+1.1.2.1.
+Category 1: Identity, Credential, and Access Management (ICAM)
+1.1.2.2.
+Category 2: Endpoint Protection and Detection (EPP)
+1.1.2.3.
+Category 3: Network and Perimeter Security
+1.1.2.4.
+Category 4: Cloud Security
+1.1.2.5.
+Category 5: Threat Detection & Analytics Platforms
+1.1.2.6.
+Category 6: Vulnerability & Exposure Management
+1.1.2.7.
+Category 7: Digital Forensics & Evidence Platforms
+1.1.2.8.
+Category 8: Professional Services
+1.1.3. Multiple awards will be made in each of the categories. There is no limitation on the 
+number of awards resulting from this solicitation to establish the initial CSDM. All Offerors 
+meeting the stated solicitation qualifications will be eligible for award. A single Offeror may 
+qualify for one or more Category.
+1.1.4. Under the CSDM, the Purchaser will select contractors, within above mentioned 
+categories (functional domains).  Afterwards, Task Orders will be released according to future 
+NCIA requirements among the selected contractors. The Contractor shall deliver outcomes, 
+under this contract, under task orders (TO).
+1.1.5. The evaluation and award of this contract, as specified under this document, will be 
+based on based on the Bidders demonstrated levels of capability, experience, expertise and 
+compliance with requirements of this solicitation package. 
+1.1.6. The prospective contract will be governed by Book II, Part II (Contract Special 
+Provisions), and Part III (Contract General Provisions).
+1.2.
+Governing Rules, Eligibility, and Exclusion Provisions
+1.2.1. This Request for Proposal (RFP) is issued in accordance with the PO(2025)0198,
+Procurement Policy for NATO Common Funding.
+1.2.2. Bidding is restricted to companies from a Participating Country (as defined under 
+section 2.1) that are nominated by their delegation and for which a Declaration of 
+Eligibility has been issued through their respective national authorities
+1.2.3. Evaluation Method (Qualification-Based Technical Evaluation)
+1.2.3.1.
+The Purchaser intends to evaluate proposals and award the IDIQ Framework 
+without conducting discussions. Bidders are therefore expected to submit their most complete 
+and responsive proposals by the Bid Closing Date, addressing all mandatory technical, 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϰ
+E  d K  h E  >  ^ ^ / & /   
+organisational, and compliance requirements set out in Section 3 and Section 4. 
+ 
+1.2.3.2. 
+The Purchaser reserves the right to conduct clarifications, communications, or 
+limited discussions with any Bidder if such exchanges are deemed necessary to confirm 
+compliance, correct minor errors, or otherwise serve the Purchaser’s interests. These 
+exchanges will not constitute full negotiations, nor will they permit substantive revision of 
+proposals. 
+ 
+1.2.3.3. 
+Pricing is not requested or evaluated for the purposes of award of this IDIQ 
+Framework. Awards will be made solely on the basis of demonstrated technical capability, 
+organisational capacity, certifications and compliance with the solicitation requirements. 
+Pricing and additional technical criteria will be evaluated exclusively at the Task Order level 
+after the award and establishment of the CSDM IDIQ Marketplace. 
+ 
+1.3. 
+Security, Security Evaluation and IFB distribution 
+ 
+1.3.1. This RFQ only contains NATO UNCLASSIFIED material.  
+ 
+1.3.2. The successful Bidders for the IDIQ award will be required to handle and store 
+classified material to the level of NATO RΞSTRICTED 
+ 
+1.3.3.  The proposed personnel will be required to possess a security clearance of NATO 
+SΞCRET for the performance of the prospective contract. 
+ 
+1.3.4. Orders issued under the framework may require handling and storage of NATO 
+information at higher NATO classification levels, and in some cases access to Class II 
+Security areas. Such requirements will be specified in the individual Order competition, 
+and only suppliers holding the necessary facility and personnel clearances at that time 
+will be eligible for award of those Orders. 
+ 
+1.3.5. The successful Bidder shall have the appropriate facility and personnel clearances at 
+the date of contract signature. Should the successful Bidder be unable to perform the 
+contract due to the fact that the facility/security clearances have not been provided by 
+their respective national security agency, this lack of clearance shall not be (i) the basis 
+for a claim of adjustment or an extension of schedule, or (ii) considered a mitigating 
+circumstance in the case of an assessment of Liquidated Damages or a determination 
+of Termination For Default by the Purchaser under the prospective contract.  
+ 
+1.3.6. Bidders are advised that contract signature will not be delayed in order to allow the 
+processing of NATO SΞCRET  security clearances for personnel or facilities and, 
+should the otherwise successful Bidder not be in a position to accept the offered 
+contract within 30 calendar days due to the fact that its personnel or facilities do not 
+possess the appropriate security clearance(s), the Purchaser may determine the 
+Bidder’s offer to be non-compliant. 
+ 
+1.4. 
+Documentation 
+ 
+1.4.1. All documentation – including the RFP itself, all applicable documents and any 
+reference documents provided by the Purchaser – are solely to be used for the purpose 
+of preparing a response to this RFP. They are to be safeguarded at the appropriate 
+level according to their classification and it is understood that the Purchaser used its 
+best effort to warrant the quality and accuracy of the provided reference documents.  
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϱ
+E  d K  h E  >  ^ ^ / & /  
+END OF SECTION 1
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϲ
+E  d K  h E  >  ^ ^ / & /  
+SECTION 2
+GENERAL BIDDING INFORMATION
+2.1.
+Definitions
+2.1.1. In addition to the definitions and acronyms set forth in the prospective contract (Book 
+II – Part II) and the NCI Agency Contract General Provisions (Book II – Part III), the 
+following terms and acronyms, as used in this RFP shall have the meanings specified 
+below:
+2.1.1.1
+“Bidder”: a firm, consortium, or joint venture, which submits an offer in response to 
+this RFP. Bidders are at liberty to constitute themselves into any form of contractual 
+arrangements or legal entity they desire, bearing in mind that in consortium-type 
+arrangements, a single judicial personality shall be established to represent that 
+legal entity. A legal entity, such as an individual, partnership or corporation, herein 
+referred to as the “Principal Contractor”, shall represent all members of the 
+consortium with the NCI Agency and/or NATO. The Principal Contractor shall be 
+vested with full power and authority to act on behalf of all members of the consortium 
+within the prescribed powers stated in an irrevocable Power of Attorney issued to 
+the Principal Contractor by all members associated with the consortium. Evidence 
+of authority to act on behalf of the consortium by the Principal Contractor shall be 
+enclosed and sent with the Bid. Failure to furnish proof of authority may be a reason 
+for the bid being declared non-compliant.
+2.1.1.2
+“Compliance”: strict conformity to the requirements and standards specified in this 
+RFP.
+2.1.1.3
+“Contractor”: the awardee(s) of this RFP, which shall be responsible for the 
+fulfilment of the requirements established in the contract.
+2.1.1.4
+“Clarification Request”: a documented process during the evaluation phase, 
+whereby the Purchaser may seek to clarify an ambiguity, an omission deemed 
+unintentional, or a mistake that cannot be resolved through the scrutiny of the bid. 
+The Purchaser may submit Clarification Requests to the Bidder at any time during 
+the evaluation, as set out in paragraph 4.1.3.
+2.1.1.5
+“Letter of Intent” Letters produced by the nations that clearly identifies the 
+candidate cryptographic products to be made available to NATO, and expected 
+completion of National evaluation. 
+2.1.1.6
+“Firm of a Participating Country”: a firm legally constituted or chartered under the 
+laws of, and geographically located in, or falling under the jurisdiction of a 
+Participating Country.
+2.1.1.7
+“Participating Country”: any of the 32 NATO Nations contributing to the project, 
+namely (in alphabetical order): Albania, Belgium, Bulgaria, Canada, Croatia, 
+Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, 
+Italy, Latvia, Lithuania, Luxembourg, Montenegro, The Netherlands, North 
+Macedonia, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain,
+Sweden, Republic of Turkiye, The United Kingdom and The United States. 
+2.1.1.8
+“Purchaser”: The Purchaser is defined as the NCI Agency or its legal successor.
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϳ
+E  d K  h E  >  ^ ^ / & /  
+2.1.1.9
+“Questions and Answers”: a documented process to provide given information in 
+a more detailed way to allow better understanding and resolve any ambiguity. 
+Bidders may submit questions and answers to the Purchaser during the bidding 
+process in accordance with the instructions set out in paragraph 2.6.
+2.2.
+Eligibility and Origin of Equipment and Services
+2.2.1. As stated in paragraph 1.2 and 2.1.1.7, only firms from a Participating Country are 
+eligible to engage in this RFP process.
+2.2.2. In addition, all Contractors, subcontractors and manufacturers, at any tier, must be from 
+Participating Countries.
+2.2.3. None of the work, including project design, labour and services shall be performed 
+other than by firms from and within Participating Countries.
+2.2.4. No materials or items of equipment down to and including identifiable sub-assemblies 
+shall be manufactured or assembled by a firm other than from and within a Participating 
+Country.
+2.2.5. Unless otherwise authorized by the terms of the prospective contract, the Intellectual 
+Property Rights to all design documentation and related system operating software 
+shall reside in NATO member countries, and no license fees or royalty charges shall 
+be paid by the Contractor to firms, individuals or governments other than within the 
+NATO member community.
+2.3.
+Bid Delivery and Bid Closing
+2.3.1. The closing date and time for the electronic submission of bids in response to this RFP
+is 26 February 2026, 12:00 hours Central European Time (CET) and is herein 
+referred to as the “Bid Closing Date”.
+2.3.2. Bids shall be submitted to the following emailDGGUHVV
+RFP-CO-424296-CSDM@ncia.nato.int
+2.3.3. Any bid received at the Purchaser email address after the exact date and time indicated 
+in paragraph 2.3.1 is “late” and may not be eligible for award.
+2.3.4. Bids submitted electronically may be considered late unless the Bidder is able to show
+that it completed the entire transmission of the bid before the Bid Closing Date indicated 
+in paragraph 2.3.1.
+2.3.5. Consideration of Late Bid
+2.3.5.1.
+The Purchaser considers that it is the responsibility of the Bidder to ensure that the 
+bid submission arrives by the specified closing date and time. A late bid may be
+considered under the following circumstances:
+2.3.5.1.1.
+A contract has not already been awarded to this RFP, and the Purchaser 
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϴ
+E  d K  h E  >  ^ ^ / & /  
+determines that accepting the late bid would not unduly delay the procurement, 
+or
+2.3.5.1.2.
+The bid was sent to the correct email address specified in paragraph 2.3.2
+above; and
+2.3.5.1.3.
+the delay was due solely to the fault of the Purchaser, or
+2.3.5.1.4.
+It was the only bid received.
+2.3.6. Receipt of an Unreadable Electronic Bid
+2.3.6.1.
+If a bid sent to the Purchaser is unreadable to the degree that conformance to the 
+essential requirements of the RFP cannot be ascertained, or due to electronic files 
+that are encrypted or which contain passwords (contrary to the instructions in 
+paragraph 3.3.3 below), the Point of Contact indicated in paragraph 2.5.1 below 
+shall immediately notify the Bidder that the bid will be rejected unless the Bidder
+provides clear and convincing evidence:
+2.3.6.1.1.
+of the content of the bid as originally submitted; and
+2.3.6.1.2.
+that the unreadable condition of the bid was caused by Purchaser software or 
+hardware error, malfunction, or other Purchaser mishandling.
+2.3.6.2.
+A bid that fails to conform to the above requirements may be declared non-
+compliant and may not be evaluated further by the Purchaser.
+2.3.6.3.
+If it is discovered, during either the administrative, price or technical evaluation, that 
+the Bidder has submitted an unreadable electronic bid, the Bidder may be 
+determined to have submitted a non-compliant bid.
+2.4.
+Requests for Extension of Bid Closing Date
+2.4.1. The Bidder is informed that requests for extension to the Bid Closing Date for this RFP
+shall be submitted via email to the Point of Contact indicated in paragraph 2.5.1 below
+under the following condition:
+2.4.1.1.
+only through the delegation of the country of origin of the firm which has been invited 
+to bid or by that country’s embassy, and
+2.4.1.2.
+no later than fourteen (14) calendar days prior to the established Bid Closing Date. 
+Bidders are advised to submit their request in sufficient time as to allow their 
+respective NATO delegation or embassy to deliver the formal request to the 
+Purchaser within this time limit.
+2.5.
+Purchaser’s Point of Contact
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϵ
+E  d K  h E  >  ^ ^ / & /  
+2.5.1. The Purchaser Point of Contact for all information concerning this RFP is:
+Burak Oguz Senior Contracting Officer
+(PDLO5)3&2&6'0#QFLDQDWRLQW 
+2.5.2. All correspondence related to this RFP, including the actual bid submission, shall be
+sent to the email address specified above.
+2.6.
+RFP Questions and Answers
+2.6.1. Bidders, at the earliest stage possible during the course of the solicitation period, are 
+encouraged to ask questions of an administrative, contractual, price, or technical nature 
+pertaining to this RFP.
+2.6.2. All questions shall be submitted via email (no phone calls) to the Point of Contact 
+identified in paragraph 2.5.1 above, using the Questions and Answers Form provided 
+at ANNEX B of this Book I.
+2.6.3. Such questions shall be submitted no later than twenty (20) calendar days prior to 
+the stated Bid Closing Date. The Purchaser is under no obligation to answer questions 
+submitted after this time. Questions must address the totality of the concerns of the 
+Bidder, as the Bidder will not be permitted to revisit areas of the RFP for additional 
+questions, except as noted in paragraph 2.6.4 below.
+2.6.4. Additional questions are limited only to the information provided as answers by the 
+Purchaser. Such additional requests shall arrive no later than fourteen (14) calendar 
+days before the established Bid Closing Date.
+2.6.5. It is the responsibility of the Bidders to ensure that all questions submitted bear no 
+name, mark, logo or any other form or sign that may lead to reveal the Bidders’ identity 
+in the language constituting the question itself. This prescription is not applicable to the 
+mode used for the transmission of the questions (i.e. email or form by which the 
+question is forwarded).
+2.6.6. The Purchaser declines all responsibilities associated to any and all circumstances 
+regardless of the nature or subject matter arising from the Bidders’ failure or inability to 
+abide to the prescription in paragraph 2.6.5 above.
+2.6.7. Except as provided above, all questions will be answered by the Purchaser and the 
+questions and answers (but not the identity of the questioner) will be issued in writing
+(via email) to all prospective Bidders. Bidders shall immediately inform the Purchaser 
+in the event that their submitted questions are not reflected in the answers published.
+2.6.8. Where the extent of the changes implied by the response to a question is of such a 
+magnitude that the Purchaser deems it necessary to issue revised documentation, the 
+Purchaser will do so by the means of the issuance of a formal RFP amendment in 
+accordance with paragraph 2.8.
+2.6.9. The Purchaser may provide for a re-wording of questions where it considers the original 
+language ambiguous, unclear, subject to different interpretation or revelatory of the 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϬ
+E  d K  h E  >  ^ ^ / & /   
+Bidder’s identity. 
+ 
+2.6.10. The Purchaser reserves the right to reject questions clearly devised or submitted for 
+the purpose of artificially obtaining an extension of the solicitation time (i.e. questions 
+re-submitted using different wording where such wording does not change the essence 
+of the question being requested). 
+ 
+2.6.11. The published responses issued by the Purchaser will be regarded as the authoritative 
+interpretation of the RFP. Any amendment to the language of the RFP included in the 
+answers will be issued as an RFP amendment and shall be incorporated by the Bidder 
+in its submission. 
+ 
+2.7. 
+Requests for Waivers and Deviations 
+ 
+2.7.1. Bidders are informed that requests for alteration to, waivers, or deviations from the 
+terms and conditions of this RFP will not be considered after the questions and answers 
+process. Requests for alterations to the other requirements, terms or conditions of the 
+RFP may only be considered as part of the RFP questions and answers process set 
+forth in paragraph 2.6. 
+ 
+2.7.2. Requests for alterations to the specifications, terms and conditions of the prospective 
+contract, which are included in a bid as submitted, may be regarded by the Purchaser 
+as a qualification or condition of the bid and may be grounds for a determination of non-
+compliance. 
+ 
+2.8. 
+Amendment of the RFP 
+ 
+2.8.1. The Purchaser may amend the RFP at any time prior to the Bid Closing Date. Any and 
+all changes will be transmitted to all Bidders by an official amendment designated as 
+such and signed by the Purchaser. This process may be part of the questions and 
+answers process set forth in paragraph 2.6 or may be an independent action on the 
+part of the Purchaser. 
+ 
+2.8.2. The Purchaser will consider the potential impact of amendments on the ability of 
+prospective Bidders to prepare a bid within the allotted time. The Purchaser may extend 
+the Bid Closing Date at its discretion and such extension will be set forth in the 
+amendment. 
+ 
+2.8.3. All such RFP amendments issued by the Purchaser shall be acknowledged by the 
+Bidder in its bid by completing the “Acknowledgement of Receipt of RFP Amendments” 
+certificate at ANNEX A.2. Failure to acknowledge receipt of all amendments may be 
+grounds to determine the bid to be administratively non-compliant. 
+ 
+2.9. 
+Cancellation of RFP 
+ 
+2.9.1. The Purchaser may cancel, suspend or withdraw for re-issue at a later date this RFP 
+at any time prior to contract award. No legal liability on the part of the Purchaser for 
+payment of any sort shall arise and in no event will any Bidder have cause for action 
+against the Purchaser for the recovery of costs incurred in connection with the 
+preparation and submission of a bid in response to this RFP. 
+ 
+2.10. Modification and Withdrawal of Bids 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϭ
+E  d K  h E  >  ^ ^ / & /   
+ 
+2.10.1. Bids, once submitted, may be modified by Bidders, but only to the extent that the 
+modifications are in writing, conform to the requirements of the RFP, and are received 
+by the Purchaser prior to the exact time and date established for bid closing. Such 
+modifications shall be considered as an integral part of the submitted bid. 
+ 
+2.10.2. Modifications to bids that arrive after the Bid Closing Date will be considered as late 
+modifications and will be processed in accordance with the procedure set forth in 
+paragraph 2.3.5 concerning "Late Bids". Except that, unlike a late bid, the Purchaser 
+will retain the modification until a selection is made. A modification to a late bid will not 
+be considered in the evaluation and selection process. If the Bidder submitting the 
+modification is determined to be the successful Bidder on the basis of the unmodified 
+bid, the modification may then be opened. If the modification makes the terms of the 
+bid more favourable to the Purchaser, the modified bid may be used as the basis of 
+contract award. The Purchaser, however, reserves the right to award a contract to the 
+successful Bidder on the basis of the bid submitted and disregard the late modification. 
+ 
+2.10.3. A Bidder may withdraw its bid at any time prior to Bid Closing Date without penalty. In 
+order to do so, an authorized agent or employee of the Bidder must provide a statement 
+of the firm's decision to withdraw the bid, submitted to the Purchaser Point of Contact 
+set out in Section 2.5.1. 
+ 
+2.11. Electronic Transmission of Information and Data 
+ 
+2.11.1. The Purchaser will communicate answers to questions and amendments to this RFP 
+to the prospective Bidders as soon as practicable. 
+ 
+2.11.2. Bidders are advised that the Purchaser will rely exclusively on email communication to 
+manage all correspondence related to this RFP, including RFP amendments and 
+questions. 
+ 
+2.11.3. Bidders are cautioned that electronic transmission of documentation which contains 
+classified information (NATO RΞSTRICTED, NATO CONFIDΞNTIAL, NATO SΞCRET) 
+is not allowed.  
+ 
+2.11.4. In cases when the Bidders Clarification Requests or Answers to these Clarification 
+Requests 
+include 
+classified 
+information 
+(NATO 
+RΞSTRICTED 
+or 
+NATO 
+CONFIDΞNTIAL, NATO SΞCRET), they will be transmitted via the Bidders’ National 
+Delegation to NATO.  
+ 
+ 
+2.12. Notice to Bidders of Contract Distribution and Disclosure of Information 
+ 
+2.12.1. The resulting contract may be subject to release to (i) NATO Resource Committees 
+through the NATO Office of Resources for audit purposes (including audits carried out 
+using third party companies (see Book II, Special Provisions Article entitled “Notice of 
+Authorized Disclosure of Information for Mandated NATO Third Party Audit by 
+Resource Committees”, and (ii) to the Purchaser’s customer holding a Service Level 
+Agreement with the NCI Agency related to this requirement, upon request from that 
+Purchaser’s customer. 
+ 
+END OF SECTION 2
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϮ
+E  d K  h E  >  ^ ^ / & /   
+SECTION 3 
+BID PREPARATION INSTRUCTIONS 
+ 
+3.1. 
+General 
+ 
+3.1.1. Bids shall be prepared in accordance with the instructions set forth herein. Failure to 
+comply with these instructions may result in the bid being declared non-compliant. 
+ 
+3.1.2. Bidders shall prepare a complete bid, which comprehensively addresses all 
+requirements stated herein. The bid shall demonstrate the Bidder's understanding of 
+this RFP. 
+ 
+3.1.3. The contract resulting from this competition will be an IDIQ. For each 
+category(functional domain) listed below, a separate award will be granted;  
+ 
+3.1.3.1. 
+Category 1: Identity, Credential, and Access Management (ICAM) 
+3.1.3.2. 
+Category 2: Endpoint Protection and Detection (EPP) 
+3.1.3.3. 
+Category 3: Network and Perimeter Security 
+3.1.3.4. 
+Category 4: Cloud Security 
+3.1.3.5. 
+Category 5: Threat Detection & Analytics Platforms 
+3.1.3.6. 
+Category 6: Vulnerability & Exposure Management 
+3.1.3.7. 
+Category 7: Digital Forensics & Evidence Platforms 
+3.1.3.8. 
+Category 8: Professional Services 
+ 
+3.1.4. A Bidder may apply to one or more categories according to its capability, experience 
+and expertise.  
+ 
+3.1.5. A Bidder may be awarded to one or more categories according to its capability, 
+experience and expertise. 
+ 
+3.1.6. The initial awards will be made on the basis of demonstrated capability and compliance 
+with the requirements of the solicitation; no pricing is required at this level. 
+ 
+3.1.7. Although the Purchaser may request clarification of the bid, it is not required to do so 
+and may make its determination on the content of the bid as written. Therefore, Bidders 
+shall assume that inconsistencies, omissions, errors, lack of detail and other qualitative 
+deficiencies in the submitted bid will have a negative impact on the final rating. 
+ 
+3.1.8. Partial bids and bids containing conditional statements will be declared non-compliant, 
+unless expressly allowed under this RFP. 
+ 
+3.1.9. Bidders are advised that the Purchaser reserves the right to incorporate the successful 
+bid in whole or in part by reference in the resulting contract. 
+ 
+3.1.10. All documentation submitted as part of the bid shall be classified at a level not higher 
+than “NATO UNCLASSIFIED”. 
+ 
+3.2. 
+Language of Bid 
+ 
+3.2.1. All notices and communications regarding this RFP shall be written and conducted in 
+English. 
+ 
+3.2.2. All bids shall be submitted in English. 
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϭϯ
+E  d K  h E  >  ^ ^ / & /  
+3.3.
+Bid Volume Content and Marking
+3.3.1. The complete electronic bid shall consist of tZR distinct and separate volumes 
+described in the following subparagraphs. Detailed requirements for the structure and 
+content of each of these volumes are contained in these Bidding Instructions.
+3.3.1.1.
+Volume 1: Administration (paragraph 3.4)
+3.3.1.2.
+Volume 2: Technical (paragraph 3.5)
+3.3.2. “Arial” fonts in size 11 shall be used for normal text, and “Arial Narrow” fonts not smaller 
+than size 10 for tables and graphics.
+3.3.3. File Size: Emails submitted in response to this RFP shall be less than 10 MB in size 
+per email with no encryption or password protection to the file.
+3.3.4. Page Limit: The submitted bid shall be in accordance with the page limit set out in the 
+Bidder’s Checklist in paragraph 3.6.
+3.3.5. The bid shall be consolidated into as few emails as possible and sent to the email
+address stated in paragraph 2.5.1.
+3.3.6. The email shall have the following subject line: RFP-CO-424296-CSDM Bid for {Insert 
+Company Name}.
+3.3.7. In the event the bid must be submitted in multiple emails to stay under the size limit 
+stated in paragraph 3.3.3, the Bidder shall add “Email 1 of 2”, “Email 2 of 2” as 
+necessary to the subject line of the email.
+3.3.8. “Company Name” – in the subject line of the email, and in the names of the individual 
+files, the name of the Bidder shall be abbreviated to no more than 10 characters. For 
+example, if a company’s name is “Computer and Technology Research Company”, the 
+company name could be shortened to “CTRC” in the email and file names.
+3.3.9. Acceptable File Formats
+3.3.9.1.
+Unless otherwise directed, files shall be submitted in Adobe PDF format.
+3.3.9.2.
+The Purchaser will NOT accept hard copies of bid, CDs, thumb drives or zip files.
+3.3.9.3.
+The individual electronic files sent by email shall have the naming convention listed 
+in the table below. In the event the documents must be split into more than one file 
+(to ensure the size of the email stays within the limit stated in paragraph 3.3.3), the 
+Bidder shall add “Part 1 of 2”, “Part 2 of 2” as necessary to the file names. 
+Volume 1 Administration
+RFP-CO-424296-CSDM-Company Name – Vol 1 -
+Admin
+Volume 2 Technical
+RFP-CO-424296-CSDM-Company Name – Vol 2 -
+Technical
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+W Ă Ő Ğ ͮϭϰ
+E  d K  h E  >  ^ ^ / & /  
+3.4.
+Volume 1: Administration
+3.4.1. Quantity:
+3.4.1.1.
+One (1) merged PDF file containing all of the Certificates specified in paragraph
+3.6.1, signed in the original or electronically by an authorized representative of the 
+Bidder. No alternative versions of certificates will be recognised and may lead to 
+non-compliance;
+3.4.1.2.
+Even if the Bidder is willing to apply for more than one(1) category, only One (1) 
+merged PDF file containing all completed and signed Certificates specified in 
+3.4.1.1 will be sufficient for Administrative evaluation. 
+3.5.
+Volume 2: Technical
+3.5.1. Quantity:
+3.5.1.1.
+One (1) PDF file of Corporate Experience Reference (CER) form per Category 
+applied for specified in paragraph 3.6.1.2;
+3.5.2. It is of utmost importance that Bidders respond to all of the technical requirements 
+contained in the RFP SOW (including all annexes) and all the Bidding Instructions, not 
+only with an affirmation of compliance but also with an explanation of how each 
+requirement will be met. A simple copy/paste of the requirements from the RFP into a 
+bid will not constitute sufficient grounds of compliance and may lead to a determination 
+of non-compliance.
+3.5.3. Volume 2 (Technical) shall include:
+3.5.3.1.
+Corporate Experience
+3.5.3.1.1.
+Bidder shall provide a separate Corporate Experience, with Corporate 
+Experience Reference (CER) Form provided in ANNEX C, for each category, listed in SOW 
+Section 3, that the Bidder would like to apply. 
+3.5.3.1.2.
+Bidder will be evaluated for only the categories for which Corporate Experience 
+form has been provided for. Bidders may apply to one or more categories and a separate CER 
+form shall be provided for each category applied for. For each CER form submitted, the 
+maximum page limit is two (2) pages/categoryH[FHSWIRUWKH7DEOHVLQWKHVWSDJHRIWKH
+IRUPLQWURGXFHG
+3.5.3.1.3.
+For each category within SOW Section 3 that the Bidder would like to apply, 
+the Bidder shall describe and demonstrate the relevant corporate experience for one (1) 
+recent contract completed within the last three (3) years for which the Bidder, as a prime 
+or sub-contractor, that has delivered the same as, or substantially similar to, the detailed 
+functional category. The related experience may have initiated earlier but should have been 
+completed within the last three (3) years from the date of submission of the bid in 
+response to this solicitation.  
+3.5.3.1.4.
+For the CER form(s) submission, the Bidder shall:
+3.5.3.1.4.1.
+Ensure each CER form shall include details of the referenced contract, the 
+customer, the start date and end date of the Contract and a point of contact for verification 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϱ
+E  d K  h E  >  ^ ^ / & /   
+purposes.  
+ 
+ 
+3.5.3.1.4.2. 
+Provide a high level description of the referenced experience, in CER Section1 
+3.5.3.1.4.3. 
+Describe similar experience to the solicited requirement, in CER Section 2, for 
+the related functional category, the Bidder should exhibit the relevant experience according 
+to SOW Section 3. 
+x 
+Experience shall cover support to any of the following customer types; 
+government, banking/financial, IT, intelligence, military, law enforcement, 
+international organizations or academia. 
+x 
+Experience shall showcase coverage of the majority of the scope at the related 
+category level in accordance with SOW Section 3, ensuring a comprehensive 
+understanding of the associated technical requirements and objectives.  
+x 
+Bidders shall provide clear, detailed examples of their previous work that align 
+with the categories to support their claims of expertise.  
+x 
+Bidders shall demonstrate their capability in delivering projects using the phased 
+approach outlined in the SOW [SECTION 2.3].  
+x 
+Bidders shall include successful execution of Phase 1 - Discovery and Planning, 
+which involves refining solution requirements and developing a detailed plan for 
+implementation; Phase 2 - Implementation, which focuses on executing tasks to 
+achieve specific capabilities and objectives; and, optionally, Phase 3 - Operations, 
+which involves ongoing service delivery or support. 
+x 
+For each phase, bidders shall provide evidence of their ability to manage and 
+deliver projects effectively, including examples of deliverables, methodologies, 
+and outcomes achieved. 
+x 
+Bidders are encouraged to clearly articulate their approach to managing the 
+phased delivery of cybersecurity capabilities, including lessons learned, risk 
+management strategy, and how their expertise has contributed to successful 
+outcome provided. 
+3.6. 
+Bidder’s Checklist 
+ 
+3.6.1. The tables below provide an overview of all items to be delivered by the Bidder as part 
+of this bid. Bidders are invited to use these tables to verify the completeness of their 
+bid. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϲ
+E  d K  h E  >  ^ ^ / & /   
+ 
+3.6.1.1. 
+Volume 1: Administration 
+ 
+# 
+Item (Refer to the “05 RFP-CO-424296-CSDM 
+Lot 1, Book I Annex A, Administrative 
+Certificates” to complete)  
+Quantity and 
+Format  
+Requirements and 
+Evaluation Criteria 
+(RFP Reference) 
+1.              
+ANNEX A.1: Certificate of Legal Name of 
+Bidder 
+ 1 merged PDF file 
+containing all 
+completed and 
+signed 
+administrative 
+documents 
+Section 3.4 
+2.              
+ANNEX A.2: Acknowledgement of Receipt of 
+Solicitation Amendments (if applicable) 
+3.              
+ANNEX A.3: Certificate of Independent 
+Determination 
+4.              
+ANNEX A.4: Certificate of Origin of Supplies 
+and Services 
+5.              
+ANNEX A.5: Disclosure of Involvement of 
+Former NCIA Employment 
+6.              
+ANNEX A.6: Declaration of Use of Artificial 
+Intelligence 
+7.              
+ANNEX A.8: List of Proposed Key Personnel 
+8.              
+ANNEX A.11: Self-Attestation - Compliance 
+with Safeguarding NATO Information Control 
+ 
+ 
+3.6.1.2. 
+Volume 2: Technical 
+ 
+ 
+# 
+Item 
+Quantity and 
+Format 
+Maximum Limit 
+Requirements 
+and Evaluation 
+Criteria (RFQ 
+Reference) 
+1 
+Corporate Experience Reference (CER) 
+Form 
+1 PDF file per 
+Category 
+2 Pages / 
+Category 
+3.5.3.1, 4.4.4 
+ 
+ 
+ 
+ 
+END OF SECTION 3 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϳ
+E  d K  h E  >  ^ ^ / & /   
+SECTION 4 
+BID EVALUATION AND CONTRACT AWARD 
+ 
+4.1. 
+General 
+ 
+ 
+4.1.1. The evaluation of bids and the determination as to the compliance or technical 
+adequacy of the supplies and services offered will be based only on that information 
+furnished by the Bidder and contained in its bid. The Purchaser shall not be responsible 
+for locating or securing any information which is not included in the bid or included only 
+by reference. Bidders are therefore invited not to include documents by reference, as 
+those will not be taken into account. 
+ 
+4.1.2. To ensure that sufficient information is available, the Bidder shall furnish with its bid all 
+information appropriate to provide a complete information according to the 
+requirements of this RFP. The information provided shall be to a level of detail 
+necessary for the Purchaser to determine whether the offer meets the technical, 
+administrative and contractual requirements of this RFP. 
+ 
+4.1.3. The Purchaser, at its own discretion, reserves the right to request clarification of the 
+bid at any time during the evaluation and the Bidder shall provide sufficient detailed 
+information in connection with such requests as to permit the Purchaser to make a final 
+assessment of the bid. Receiving such Clarification Request(s) shall by no means 
+construe an impending award. The sole purpose of such Clarification Requests will be 
+to resolve ambiguities in the bid and to permit the Bidder to state its intentions regarding 
+certain statements contained therein. The Clarification Request stage is not to elicit 
+additional information from the Bidder that was not contained in the original submission 
+or to allow the Bidder to supplement cursory answers or omitted aspects of the bid. The 
+Bidder is not permitted any cardinal alteration of its bid at any time. 
+ 
+4.1.4. The Bidder’s prompt response to the Purchaser’s Clarification Requests is important 
+and therefore failure to provide the requested clarifications within the time-limits set 
+forth in the specific Clarification Requests (minimum 24 hours next working day) may 
+cause the bid to be deemed non-compliant. 
+ 
+4.1.5. The Purchaser reserves the right, during the evaluation and selection process, to verify 
+any statements made concerning experience and facilities, by making a physical 
+inspection of the Bidder's facilities and capital assets and by interviewing proposed key 
+personnel. Physical inspections and interviews shall also apply to assertions in the bid 
+made on behalf of proposed subcontractors. The Bidder shall be responsible for 
+providing access to its own or subcontractors' facilities and personnel. 
+ 
+4.2. 
+Award Approach and Bid Evaluation Factors 
+ 
+4.2.1. The awards for the creation of Cyber Security Dynamic Marketplace (CSDM) will 
+depend on the  evaluation to identify and select Bidders who demonstrate the 
+capabilities, experience and expertise required.  The initial awards will be made on the 
+basis of demonstrated capability and compliance with the requirements of the 
+solicitation. Pricing will be evaluated at the Task Order level in addition to other 
+technical Task Order level requirements after the award and establishment of the 
+CSDM IDIQ Marketplace. 
+ 
+4.2.2. During the evaluation process, Purchaser may request further information or 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϴ
+E  d K  h E  >  ^ ^ / & /   
+clarification regarding the proposals received within a structured dialogue procedure. 
+This may include the request for refinement of proposals, requesting clarification of 
+technical proposal or else to be conducted in a fair and equal manner. 
+ 
+4.2.3. CSDM Marketplace will be created for each of the Categories described in SOW 
+Section 3 and the Bidders may apply to one or more categories relying on their 
+capabilities, experience and provided the fact that necessary bid documentation is 
+provided as described in Section 3 of this Bidding Instructions. 
+ 
+4.2.4. The evaluation will be done in a three-step process, as described below: 
+4.2.4.1. 
+Step 1: Administrative Compliance 
+4.2.4.1.1. 
+Volume 1 (Administration) will be reviewed for compliance with the mandatory 
+administrative requirements specified in paragraph 4.3. Bids not meeting all of the 
+mandatory administrative requirements may be determined to be non-compliant and 
+not considered for further evaluation. 
+4.2.4.2. 
+Step 2: Technical Compliance 
+4.2.4.2.1. 
+Volume 3 (Technical) will be evaluated in accordance with paragraph 4.4 
+4.2.4.3. 
+Step 3: Determination of Apparent Successful Bidders 
+4.2.4.3.1. 
+Upon completion of the administrative and technical evaluations, award 
+determination for each Category in accordance with SOW Section 3 will be made.  
+ 
+4.3. 
+Evaluation Step 1: Administrative Compliance 
+ 
+4.3.1. Bids will be reviewed for compliance with the formal requirements for bid submission 
+as stated in this RFP and the content of Volume 1 (Administration). The evaluation of 
+Volume 1 (Administration) will be made on its completeness, conformity and 
+compliance to the requested information. This evaluation is made to determine if a bid 
+complies with the requirements of the Bidding Instructions and prospective contract. 
+Specifically, the following requirements shall be verified: 
+ 
+4.3.1.1. 
+The bid was received by the Bid Closing Date and Time stated in paragraph 2.3.1; 
+ 
+4.3.1.2. 
+The bid is composed and marked properly as stated in paragraph 3.3; 
+ 
+4.3.1.3. 
+Volume 1 (Administration) contains the documentation listed in paragraph 3.8.1.1 
+and complies with the formal requirements established in paragraph 3.3; 
+ 
+4.3.1.4. 
+The Bidder has not taken exception to the terms and conditions of the prospective 
+contract or has not qualified or otherwise conditioned its bid on a modification or 
+alteration of the terms and conditions or the language of the SOW. 
+ 
+4.3.2. Receipt of an unreadable electronic Bid 
+4.3.2.1. 
+If a bid received by email is unreadable to the degree that conformance to the 
+essential requirements of the solicitation cannot be ascertained, the Point of Contact in 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϭϵ
+E  d K  h E  >  ^ ^ / & /   
+paragraph 2.5.1 shall immediately notify the Bidder that the bid will be rejected unless the 
+Bidder provides clear and convincing evidence: 
+4.3.2.1.1. 
+Of the content of the bid as originally submitted; and, 
+4.3.2.1.2. 
+That the unreadable condition of the bid was caused by Purchaser software or 
+hardware error, malfunction, or other Purchaser mishandling 
+ 
+4.3.3. A bid that fails to conform to the above requirements may be declared non-compliant 
+and may not be evaluated further by the Purchaser. 
+ 
+4.3.4. Bids that are determined to be administratively compliant will proceed to Evaluation 
+Step 2, Technical Evaluation.  
+ 
+4.3.5. Notwithstanding paragraph 4.3.4, if it is later discovered during the administrative, 
+price, or technical evaluation that the Bidder has taken exception to the terms and 
+conditions of the prospective contract, or has qualified and/or otherwise conditioned its 
+bid on a modification or alteration of the terms and conditions or the language of the 
+SOW, the Bidder may be determined to have submitted a non-compliant bid at the time 
+of discovery. 
+ 
+4.4. 
+Evaluation Step 2: Technical Evaluation 
+ 
+4.4.1. Upon the administrative compliance of the bids as described above, Volume 2 
+(Technical) will be evaluated to confirm compliance with the following technical criteria 
+associated with the respective sections of Volume 2 (Technical).  
+ 
+4.4.2. Bidders will be evaluated for all the categories applied for with a separate CER form 
+provided for each category. 
+ 
+4.4.3. This step is to determine whether the Bidder incorporates the required capability, 
+experience and expertise. 
+ 
+4.4.4. Corporate Experience: 
+4.4.4.1. 
+The Purchaser will evaluate the Bidder’s Corporate Experience, provided in 
+3.5.3.1 based on the following three (3) aspects: 
+4.4.4.1.1. 
+Recency: This is a measure of the elapsed time from when the Corporate 
+Experience referenced work last occurred to the date of bid submission. The Purchaser will 
+not consider any referenced Corporate Experience, which ended longer than Three (3) years 
+from bid submission. The related experience may have initiated earlier but should have been 
+completed within the last three (3) years. 
+ 
+4.4.4.1.2. 
+Relevancy: Relevancy is a measure of the extent of similarity between the 
+service/support effort, complexity, or other comparable attributes of corporate experience 
+examples and the category description within SOW Section 3; and a measure of the likelihood 
+that the past performance is an indicator of future performance. 
+x 
+The Purchaser will evaluate the relevancy of the Bidder’s Corporate Experience 
+based on the submitted experience described in Section 2 of the submitted CER 
+forms. 
+x 
+If the Bidder’s referenced experience does not demonstrate the scope described in 
+SOW Section 3, the Purchaser will determine it to be non-relevant. Experience 
+E  d K  h E  >  ^ ^ / & /   
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+
+
+W Ă Ő Ğ ͮϮϬ
+E  d K  h E  >  ^ ^ / & /   
+should showcase coverage of the majority of the scope at the category level, 
+ensuring a comprehensive understanding of the technical requirements and 
+objectives. However, instances where the Bidder’s experience addresses only 
+specific aspects of the scope may still be considered acceptable, depending on the 
+alignment of those aspects with this dynamic marketplace goals and subject to 
+evaluation.  
+4.4.4.1.3. 
+The Purchaser will not consider any non-relevant Corporate Experience 
+References for evaluation purposes. 
+4.4.4.1.4. 
+Quality: The Purchaser will evaluate the quality of the Bidder’s Corporate 
+Experience based on the submitted outcomes described in Section 3 of the submitted CER 
+forms. 
+4.4.5. The Purchaser reserves the right to contact the referenced POC, provided in each 
+Bidder-submitted CER form, to confirm accuracy of the submission. 
+4.4.5.1. 
+If after several attempts, the Purchaser is unable to contact the POC and 
+verify the Bidder’s experience, the bid submission may be determined Non-Compliant. 
+4.4.5.2. 
+Note: It is the Bidder’s responsibility to ensure to provide accessible POCs for 
+the Purchaser’s evaluation purposes. 
+4.4.6. After the recency, relevancy, and quality of the Bidder’s CER forms have been 
+determined, the Purchaser will determine Technically Compliant/Non-Compliant Ratings, for 
+Corporate Experience. During the evaluation phase, Purchaser may request further 
+clarification and information in accordance with the CER form provided by the Bidder. 
+ 
+4.5. 
+Evaluation Step 3: Determination of Apparent Successful Bidder 
+ 
+4.5.1. Upon conclusion and approval of the administrative and technical evaluation results, 
+the Bidders will be awarded under each functional category separately.  
+ 
+4.5.2. A Bidder may be awarded for multiple categories if the Bidder has provided required 
+solicitation requirements for more than one (1) category and found to be compliant after 
+both administrative and technical evaluation for the categories applied. 
+ 
+4.5.3. Prior to confirmation of award(s), the Purchaser may invite the Bidder(s) with the 
+apparent successful bids to one or more rounds of pre-award discussions. These 
+discussions shall aim at clarifying and confirming, within the boundaries of the RFP 
+documents, any remaining topics and results in the preparation of the final contractual 
+documents. 
+ 
+4.5.4. Upon the successful completion of these pre-award discussions, to the Purchaser’s full 
+satisfaction, confirmation of final bid compliance will be noted. 
+ 
+4.5.5. The Purchaser will deliver the final set of contractual documents to the Bidder(s) for 
+their signature. 
+ 
+4.5.6. The Purchaser reserves the discretion to evaluate proposals and issue awards in a 
+manner determined to be in the Purchaser's best interest with respect to prioritization 
+of offers for evaluation, and award issuance in batches and/or on a rolling basis.  
+END OF SECTION 4
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹ ŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+ŶŶĞǆ ʹ ĚŵŝŶŝƐƚƌĂƚŝǀĞĞƌƚŝĨŝĐĂƚĞƐ
+W Ă Ő Ğ ͮϮϭ
+E  d K  h E  >  ^ ^ / & /  
+Prescribed Administrative Forms and Certificates
+The Administrative Forms and Certificates are provided separately as a fillable PDF form.
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹ ŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+ŶŶĞǆ ʹ ŽƌƉŽƌĂƚĞǆƉĞƌŝĞŶĐĞZĞĨĞƌĞŶĐĞ&Žƌŵ
+W Ă Ő Ğ ͮϮϮ
+E  d K  h E  >  ^ ^ / & /  
+Questions and Answers Form
+The Questions and Answers Form is provided separately as an Excel Workbook.
+E  d K  h E  >  ^ ^ / & /  
+Z&WͲKͲϰϮϰϮϵϲͲ^D
+ŽŽŬ/ʹ ŝĚĚŝŶŐ/ŶƐƚƌƵĐƚŝŽŶƐ
+ŶŶĞǆ ʹ ŽƌƉŽƌĂƚĞǆƉĞƌŝĞŶĐĞZĞĨĞƌĞŶĐĞ&Žƌŵ
+W Ă Ő Ğ ͮϮϯ
+E  d K  h E  >  ^ ^ / & /  
+Corporate Experience Reference (CER)
+The CER Form is provided separately as a Word Workbook
